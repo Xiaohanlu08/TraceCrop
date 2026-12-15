@@ -21,6 +21,7 @@ sources={
     "hrbench4k":("DreamMr/HR-Bench","83b9013d6293b85dc507e87199ca52517536939c",["hr_bench_4k.parquet"])}
 
 def download(url,path,expected=None,git_sha=None):
+    assert expected or git_sha,"Source metadata must advertise a checksum"
     path.parent.mkdir(parents=True,exist_ok=True)
     part=path.with_suffix(path.suffix+".partial")
     for attempt in range(4):
@@ -50,7 +51,13 @@ def dataset(name):
     transport=transport_alias.get(repo,repo)
     session=requests.Session()
     session.mount("https://",HTTPAdapter(max_retries=Retry(total=4,backoff_factor=1,status_forcelist=[429,500,502,503,504])))
-    response=session.get(f"{endpoint}/api/datasets/{transport}?blobs=true",timeout=45)
+    metadata_url=f"{endpoint}/api/datasets/{transport}/revision/{revision}?blobs=true"
+    response=session.get(metadata_url,timeout=45)
+    if not response.ok:
+        # Some mirrors do not serve revision metadata. HEAD is acceptable
+        # only when its identity still equals the frozen revision below.
+        metadata_url=f"{endpoint}/api/datasets/{transport}?blobs=true"
+        response=session.get(metadata_url,timeout=45)
     response.raise_for_status()
     info_response=response.json()
     assert info_response["sha"]==revision
@@ -58,7 +65,8 @@ def dataset(name):
     folder=cache/name
     folder.mkdir(exist_ok=True)
     provenance={"original_repository":"https://huggingface.co/datasets/"+repo,"revision":revision,"transport_endpoint":endpoint,
-        "source_files":[],"official_revision_prefix_independently_checked_in_dataset_browser":True}
+        "transport_repository":transport,"metadata_url":metadata_url,"source_files":[],
+        "revision_review":"Pinned during original protocol review; full metadata identity enforced on each retrieval"}
     for file in files:
         info=by_path[file]
         expected=info.get("lfs",{}).get("sha256") or info.get("lfs",{}).get("oid")

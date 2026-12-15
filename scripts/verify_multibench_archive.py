@@ -40,5 +40,9 @@ included_roots={PurePosixPath(p).parts[0] for p in seen}
 required={p for p in expected if PurePosixPath(p).parts[0] in included_roots}
 assert required==seen,("Missing archive entries",len(required-seen))
 assert seen,"Empty archive"
+archive_digest=hashlib.sha256()
+with open(args.archive,"rb") as stream:
+    for chunk in iter(lambda:stream.read(1024*1024),b""):
+        archive_digest.update(chunk)
 print(json.dumps({"status":"passed","files":len(seen),"roots":sorted(included_roots),
-    "archive_sha256":hashlib.file_digest(open(args.archive,"rb"),"sha256").hexdigest()},indent=2))
+    "archive_sha256":archive_digest.hexdigest()},indent=2))
