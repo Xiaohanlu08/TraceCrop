@@ -1,0 +1,9 @@
+{
+  "samples": 1001,
+  "status": "passed",
+  "finite_attention_maps": true,
+  "crop_sizes_verified": true,
+  "recorded_visual_budget_verified": true,
+  "limitation": "budget uses recorded model hooks; complete processor tensors were not saved by this runner",
+  "numerical_equivalence_to_uncached_path": false
+}

@@ -1,0 +1,18 @@
+{
+  "sample_interval_seconds": 1,
+  "polls": 381,
+  "sampled_peak_process_memory_mib": {
+    "final_v4_cache_shard0": 12538.0,
+    "final_v4_cache_shard1": 10402.0,
+    "final_v4_cache_shard2": 10396.0,
+    "final_v4_cache_shard4": 11766.0,
+    "final_v4_cache_shard3": 10896.0,
+    "final_v4_budget_shard0": 12858.0,
+    "final_v4_budget_shard3": 11896.0,
+    "final_v4_budget_shard4": 12914.0,
+    "final_v4_budget_shard1": 11082.0,
+    "final_v4_budget_shard2": 11080.0
+  },
+  "scope": "nvidia-smi process memory including CUDA context and allocator reserve",
+  "limitation": "sampled maximum is a lower bound on instantaneous peak; not torch max_memory_allocated"
+}

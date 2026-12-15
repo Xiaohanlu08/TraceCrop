@@ -1,6 +1,6 @@
 # Independent iteration results
 
-All results below are actual Qwen2.5-VL-3B inference, with unchanged weights and independent MMF TextVQA scoring. Intervals resample image groups, not individual questions. V4 has a positive independent501 result; larger frozen validation is pending, and localization/total-compute claims remain unsupported.
+All results below are actual Qwen2.5-VL-3B inference, with unchanged weights and independent MMF TextVQA scoring. Intervals resample image groups, not individual questions. V4 improves over original on independent501 and1001 subsets; localization, superiority over simple full-image reading, and total-compute savings remain unsupported.
 
 | Frozen candidate | Evaluation | Original ViCrop | Candidate | Difference (pp) |
 |---|---|---:|---:|---:|
@@ -11,8 +11,10 @@ All results below are actual Qwen2.5-VL-3B inference, with unchanged weights and
 | V3 same frozen policy | fresh independent 501 | 74.5709 | 74.9102 | +0.3393 |
 | V4 cache-fixed | second fresh independent 501 | 72.0160 | 76.9461 | +4.9301 |
 | V3 same frozen policy, secondary | second fresh independent 501 | 72.0160 | 76.4870 | +4.4711 |
+| V4 unchanged | larger independent1001 | 77.0529 | 80.3297 | +3.2767 |
+| V3 unchanged, comparator | larger independent1001 | 77.0529 | 80.6793 | +3.6264 |
 
-V4's second-fresh501 95% interval is [+1.9688,+7.8185] pp. Its +0.4591 pp over the simple V3 reader is not established (interval crosses zero). The current implementation is slower. See [complete V4 validation](CACHE_V4_VALIDATION501.md); a separate1001-question validation with two prespecified contrasts is running without parameter changes.
+V4's second-fresh501 95% interval is [+1.9688,+7.8185]pp. Its larger1001 corrected97.5% interval is [+0.8151,+5.7350]pp. Superiority over simple V3 is not established on either set. The current implementation is slower. See [501 validation](CACHE_V4_VALIDATION501.md) and [larger1001 validation](FINAL_VALIDATION1001.md).
 
 V1/V2/V3 were fixed before reserve results were unblinded; the reserve analysis uses a three-candidate family correction. V3 reserve 95% interval is [-1.3298, 4.5480] pp; familywise 98.33% interval is [-2.0270, 5.4447]. Its fresh-501 95% interval is [-3.1919, 3.8400]. Neither establishes an accuracy gain. The 81-question development results were used for selection and are not confirmation evidence.
 

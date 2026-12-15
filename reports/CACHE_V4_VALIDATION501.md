@@ -19,4 +19,4 @@ The original controller's SIGTERM failure and partial trace were preserved. A po
 
 Source predictions, scores, artifact SHA256 inventories, assembly proof and paired contrasts are in `fresh501_cache_v4/` and `fresh501_budget_v4/`. Code was frozen before inference at parent configuration SHA256 `38d10f30a57abef125d2f3fee3dbb4a416ef31fadc433b59ff6c04ff09efcc6a`.
 
-Larger validation is registered on another 1001 questions / 648 images, excluding all prior image IDs and content hashes. Same V4 and fixed3N policies, no retuning. Two prespecified contrasts are V4 minus original and V4 minus simple budget reader, with a two-contrast family correction (97.5% individual intervals). Results remain pending.
+Larger validation completed on another1001 questions /648 images without retuning. V4 improved over original by+3.2767pp, corrected97.5% interval[+0.8151,+5.7350], while not exceeding the simpler budget reader. See [complete1001 report](FINAL_VALIDATION1001.md).
