@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/saccharomycetes/mllms_know.git",
+  "commit": "a64c5d5a0ece793a2f7dc96e926d283a199033c1",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "model_revision": null,
+  "method": "rel_att",
+  "model_revision_status": "not yet downloaded or verified"
+}
