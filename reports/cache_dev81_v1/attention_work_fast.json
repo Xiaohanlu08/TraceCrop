@@ -1,0 +1,2686 @@
+{
+  "samples": 81,
+  "scope": "dense LLM prefill Q*K pairs per layer; excludes vision/MLP/projections/decode; not total FLOPs",
+  "template_expansion_verified_against_actual_processor_ids": true,
+  "mean_pairs": {
+    "vicrop": 278128.4691358025,
+    "cache_native": 117883.93827160494,
+    "cache_adaptive": 292028.7530864198,
+    "cache_fixed": 520006.5802469136
+  },
+  "records": [
+    {
+      "sample_id": "34736",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 259115,
+          "question_length": 269,
+          "general_length": 273,
+          "final_length": 335,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 107115,
+          "question_length": 269,
+          "general_length": 273,
+          "final_length": 335,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 297771,
+          "question_length": 467,
+          "general_length": 471,
+          "final_length": 569,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 489990,
+          "question_length": 644,
+          "general_length": 648,
+          "final_length": 710,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "34737",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 289683,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 375,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 127683,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 375,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 280467,
+          "question_length": 471,
+          "general_length": 471,
+          "final_length": 537,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 498354,
+          "question_length": 648,
+          "general_length": 648,
+          "final_length": 714,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "34810",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 262757,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 338,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 110007,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 338,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 278901,
+          "question_length": 470,
+          "general_length": 471,
+          "final_length": 536,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 496257,
+          "question_length": 647,
+          "general_length": 648,
+          "final_length": 713,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "35135",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 272219,
+          "question_length": 277,
+          "general_length": 279,
+          "final_length": 343,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 112987,
+          "question_length": 277,
+          "general_length": 279,
+          "final_length": 343,
+          "reused_prefix_length": 256
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 277339,
+          "question_length": 469,
+          "general_length": 471,
+          "final_length": 535,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 519724,
+          "question_length": 664,
+          "general_length": 666,
+          "final_length": 730,
+          "reused_prefix_length": 643
+        }
+      }
+    },
+    {
+      "sample_id": "35290",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 298211,
+          "question_length": 277,
+          "general_length": 279,
+          "final_length": 379,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 129763,
+          "question_length": 277,
+          "general_length": 279,
+          "final_length": 379,
+          "reused_prefix_length": 256
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 277339,
+          "question_length": 469,
+          "general_length": 471,
+          "final_length": 535,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 538587,
+          "question_length": 677,
+          "general_length": 679,
+          "final_length": 743,
+          "reused_prefix_length": 656
+        }
+      }
+    },
+    {
+      "sample_id": "35291",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 279731,
+          "question_length": 283,
+          "general_length": 279,
+          "final_length": 349,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 118963,
+          "question_length": 283,
+          "general_length": 279,
+          "final_length": 349,
+          "reused_prefix_length": 256
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 286771,
+          "question_length": 475,
+          "general_length": 471,
+          "final_length": 541,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 551763,
+          "question_length": 683,
+          "general_length": 679,
+          "final_length": 749,
+          "reused_prefix_length": 656
+        }
+      }
+    },
+    {
+      "sample_id": "35713",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 262757,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 338,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 110007,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 338,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 278901,
+          "question_length": 470,
+          "general_length": 471,
+          "final_length": 536,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 496257,
+          "question_length": 647,
+          "general_length": 648,
+          "final_length": 713,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "35714",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 267669,
+          "question_length": 276,
+          "general_length": 273,
+          "final_length": 342,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 113919,
+          "question_length": 276,
+          "general_length": 273,
+          "final_length": 342,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 285189,
+          "question_length": 474,
+          "general_length": 471,
+          "final_length": 540,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 504669,
+          "question_length": 651,
+          "general_length": 648,
+          "final_length": 717,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "35865",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 292941,
+          "question_length": 288,
+          "general_length": 291,
+          "final_length": 354,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 120081,
+          "question_length": 288,
+          "general_length": 291,
+          "final_length": 354,
+          "reused_prefix_length": 268
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 322565,
+          "question_length": 511,
+          "general_length": 514,
+          "final_length": 577,
+          "reused_prefix_length": 491
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 576581,
+          "question_length": 703,
+          "general_length": 706,
+          "final_length": 769,
+          "reused_prefix_length": 683
+        }
+      }
+    },
+    {
+      "sample_id": "35866",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 292941,
+          "question_length": 288,
+          "general_length": 291,
+          "final_length": 354,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 120081,
+          "question_length": 288,
+          "general_length": 291,
+          "final_length": 354,
+          "reused_prefix_length": 268
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 322565,
+          "question_length": 511,
+          "general_length": 514,
+          "final_length": 577,
+          "reused_prefix_length": 491
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 576581,
+          "question_length": 703,
+          "general_length": 706,
+          "final_length": 769,
+          "reused_prefix_length": 683
+        }
+      }
+    },
+    {
+      "sample_id": "35876",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 328899,
+          "question_length": 293,
+          "general_length": 295,
+          "final_length": 395,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 141219,
+          "question_length": 293,
+          "general_length": 295,
+          "final_length": 395,
+          "reused_prefix_length": 272
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 334539,
+          "question_length": 521,
+          "general_length": 523,
+          "final_length": 587,
+          "reused_prefix_length": 500
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 592587,
+          "question_length": 713,
+          "general_length": 715,
+          "final_length": 779,
+          "reused_prefix_length": 692
+        }
+      }
+    },
+    {
+      "sample_id": "36059",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 262757,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 338,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 110007,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 338,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 278901,
+          "question_length": 470,
+          "general_length": 471,
+          "final_length": 536,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 496257,
+          "question_length": 647,
+          "general_length": 648,
+          "final_length": 713,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "36075",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 298211,
+          "question_length": 277,
+          "general_length": 279,
+          "final_length": 379,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 129763,
+          "question_length": 277,
+          "general_length": 279,
+          "final_length": 379,
+          "reused_prefix_length": 256
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 277339,
+          "question_length": 469,
+          "general_length": 471,
+          "final_length": 535,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 519724,
+          "question_length": 664,
+          "general_length": 666,
+          "final_length": 730,
+          "reused_prefix_length": 643
+        }
+      }
+    },
+    {
+      "sample_id": "36076",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 275957,
+          "question_length": 280,
+          "general_length": 279,
+          "final_length": 346,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 115957,
+          "question_length": 280,
+          "general_length": 279,
+          "final_length": 346,
+          "reused_prefix_length": 256
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 282037,
+          "question_length": 472,
+          "general_length": 471,
+          "final_length": 538,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 526177,
+          "question_length": 667,
+          "general_length": 666,
+          "final_length": 733,
+          "reused_prefix_length": 643
+        }
+      }
+    },
+    {
+      "sample_id": "36078",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 314570,
+          "question_length": 277,
+          "general_length": 279,
+          "final_length": 400,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 140746,
+          "question_length": 277,
+          "general_length": 279,
+          "final_length": 400,
+          "reused_prefix_length": 256
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 277339,
+          "question_length": 469,
+          "general_length": 471,
+          "final_length": 535,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 519724,
+          "question_length": 664,
+          "general_length": 666,
+          "final_length": 730,
+          "reused_prefix_length": 643
+        }
+      }
+    },
+    {
+      "sample_id": "36079",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 273461,
+          "question_length": 278,
+          "general_length": 279,
+          "final_length": 344,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 113973,
+          "question_length": 278,
+          "general_length": 279,
+          "final_length": 344,
+          "reused_prefix_length": 256
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 278901,
+          "question_length": 470,
+          "general_length": 471,
+          "final_length": 536,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 521871,
+          "question_length": 665,
+          "general_length": 666,
+          "final_length": 731,
+          "reused_prefix_length": 643
+        }
+      }
+    },
+    {
+      "sample_id": "36105",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 288389,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 374,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 126639,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 374,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 278901,
+          "question_length": 470,
+          "general_length": 471,
+          "final_length": 536,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 496257,
+          "question_length": 647,
+          "general_length": 648,
+          "final_length": 713,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "36121",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 266435,
+          "question_length": 275,
+          "general_length": 273,
+          "final_length": 341,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 112935,
+          "question_length": 275,
+          "general_length": 273,
+          "final_length": 341,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 307587,
+          "question_length": 473,
+          "general_length": 471,
+          "final_length": 575,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 502560,
+          "question_length": 650,
+          "general_length": 648,
+          "final_length": 716,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "36122",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 270149,
+          "question_length": 278,
+          "general_length": 273,
+          "final_length": 344,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 115899,
+          "question_length": 278,
+          "general_length": 273,
+          "final_length": 344,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 288357,
+          "question_length": 476,
+          "general_length": 471,
+          "final_length": 542,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 508899,
+          "question_length": 653,
+          "general_length": 648,
+          "final_length": 719,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "36219",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 262757,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 338,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 110007,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 338,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 278901,
+          "question_length": 470,
+          "general_length": 471,
+          "final_length": 536,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 496257,
+          "question_length": 647,
+          "general_length": 648,
+          "final_length": 713,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "36220",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 261539,
+          "question_length": 271,
+          "general_length": 273,
+          "final_length": 337,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 109039,
+          "question_length": 271,
+          "general_length": 273,
+          "final_length": 337,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 277339,
+          "question_length": 469,
+          "general_length": 471,
+          "final_length": 535,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 494164,
+          "question_length": 646,
+          "general_length": 648,
+          "final_length": 712,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "36351",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 299525,
+          "question_length": 278,
+          "general_length": 279,
+          "final_length": 380,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 130821,
+          "question_length": 278,
+          "general_length": 279,
+          "final_length": 380,
+          "reused_prefix_length": 256
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 327771,
+          "question_length": 479,
+          "general_length": 480,
+          "final_length": 602,
+          "reused_prefix_length": 457
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 518993,
+          "question_length": 663,
+          "general_length": 664,
+          "final_length": 729,
+          "reused_prefix_length": 641
+        }
+      }
+    },
+    {
+      "sample_id": "36352",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 272219,
+          "question_length": 277,
+          "general_length": 279,
+          "final_length": 343,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 112987,
+          "question_length": 277,
+          "general_length": 279,
+          "final_length": 343,
+          "reused_prefix_length": 256
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 286852,
+          "question_length": 478,
+          "general_length": 480,
+          "final_length": 544,
+          "reused_prefix_length": 457
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 516852,
+          "question_length": 662,
+          "general_length": 664,
+          "final_length": 728,
+          "reused_prefix_length": 641
+        }
+      }
+    },
+    {
+      "sample_id": "36426",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 277469,
+          "question_length": 266,
+          "general_length": 267,
+          "final_length": 368,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 122529,
+          "question_length": 266,
+          "general_length": 267,
+          "final_length": 368,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 268901,
+          "question_length": 438,
+          "general_length": 439,
+          "final_length": 540,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 483693,
+          "question_length": 638,
+          "general_length": 639,
+          "final_length": 704,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "36511",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 266435,
+          "question_length": 275,
+          "general_length": 273,
+          "final_length": 341,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 112935,
+          "question_length": 275,
+          "general_length": 273,
+          "final_length": 341,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 307587,
+          "question_length": 473,
+          "general_length": 471,
+          "final_length": 575,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 502560,
+          "question_length": 650,
+          "general_length": 648,
+          "final_length": 716,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "36512",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 267669,
+          "question_length": 276,
+          "general_length": 273,
+          "final_length": 342,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 113919,
+          "question_length": 276,
+          "general_length": 273,
+          "final_length": 342,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 285189,
+          "question_length": 474,
+          "general_length": 471,
+          "final_length": 540,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 504669,
+          "question_length": 651,
+          "general_length": 648,
+          "final_length": 717,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "36538",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 269869,
+          "question_length": 276,
+          "general_length": 277,
+          "final_length": 342,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 112643,
+          "question_length": 276,
+          "general_length": 277,
+          "final_length": 342,
+          "reused_prefix_length": 254
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 308121,
+          "question_length": 475,
+          "general_length": 476,
+          "final_length": 577,
+          "reused_prefix_length": 453
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 513261,
+          "question_length": 659,
+          "general_length": 660,
+          "final_length": 725,
+          "reused_prefix_length": 637
+        }
+      }
+    },
+    {
+      "sample_id": "36617",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 286222,
+          "question_length": 285,
+          "general_length": 286,
+          "final_length": 351,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 118691,
+          "question_length": 285,
+          "general_length": 286,
+          "final_length": 351,
+          "reused_prefix_length": 263
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 318033,
+          "question_length": 506,
+          "general_length": 507,
+          "final_length": 572,
+          "reused_prefix_length": 484
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 557031,
+          "question_length": 689,
+          "general_length": 690,
+          "final_length": 755,
+          "reused_prefix_length": 667
+        }
+      }
+    },
+    {
+      "sample_id": "36618",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 326721,
+          "question_length": 283,
+          "general_length": 286,
+          "final_length": 406,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 144725,
+          "question_length": 283,
+          "general_length": 286,
+          "final_length": 406,
+          "reused_prefix_length": 263
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 314697,
+          "question_length": 504,
+          "general_length": 507,
+          "final_length": 570,
+          "reused_prefix_length": 484
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 552597,
+          "question_length": 687,
+          "general_length": 690,
+          "final_length": 753,
+          "reused_prefix_length": 667
+        }
+      }
+    },
+    {
+      "sample_id": "36662",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 263979,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 339,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 110979,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 339,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 280467,
+          "question_length": 471,
+          "general_length": 471,
+          "final_length": 537,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 498354,
+          "question_length": 648,
+          "general_length": 648,
+          "final_length": 714,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "36663",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 265205,
+          "question_length": 274,
+          "general_length": 273,
+          "final_length": 340,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 111955,
+          "question_length": 274,
+          "general_length": 273,
+          "final_length": 340,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 282037,
+          "question_length": 472,
+          "general_length": 471,
+          "final_length": 538,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 500455,
+          "question_length": 649,
+          "general_length": 648,
+          "final_length": 715,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "36786",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 293926,
+          "question_length": 291,
+          "general_length": 286,
+          "final_length": 357,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 124817,
+          "question_length": 291,
+          "general_length": 286,
+          "final_length": 357,
+          "reused_prefix_length": 263
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 328137,
+          "question_length": 512,
+          "general_length": 507,
+          "final_length": 578,
+          "reused_prefix_length": 484
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 570429,
+          "question_length": 695,
+          "general_length": 690,
+          "final_length": 761,
+          "reused_prefix_length": 667
+        }
+      }
+    },
+    {
+      "sample_id": "36787",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 288774,
+          "question_length": 287,
+          "general_length": 286,
+          "final_length": 353,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 120717,
+          "question_length": 287,
+          "general_length": 286,
+          "final_length": 353,
+          "reused_prefix_length": 263
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 321385,
+          "question_length": 508,
+          "general_length": 507,
+          "final_length": 574,
+          "reused_prefix_length": 484
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 561481,
+          "question_length": 691,
+          "general_length": 690,
+          "final_length": 757,
+          "reused_prefix_length": 667
+        }
+      }
+    },
+    {
+      "sample_id": "36981",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 254669,
+          "question_length": 268,
+          "general_length": 267,
+          "final_length": 334,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 108025,
+          "question_length": 268,
+          "general_length": 267,
+          "final_length": 334,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 271989,
+          "question_length": 440,
+          "general_length": 439,
+          "final_length": 542,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 487837,
+          "question_length": 640,
+          "general_length": 639,
+          "final_length": 706,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "36982",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 255875,
+          "question_length": 269,
+          "general_length": 267,
+          "final_length": 335,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 125619,
+          "question_length": 269,
+          "general_length": 267,
+          "final_length": 371,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 250715,
+          "question_length": 441,
+          "general_length": 439,
+          "final_length": 507,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 489915,
+          "question_length": 641,
+          "general_length": 639,
+          "final_length": 707,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "37000",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 278469,
+          "question_length": 282,
+          "general_length": 279,
+          "final_length": 348,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 117957,
+          "question_length": 282,
+          "general_length": 279,
+          "final_length": 348,
+          "reused_prefix_length": 256
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 285189,
+          "question_length": 474,
+          "general_length": 471,
+          "final_length": 540,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 549557,
+          "question_length": 682,
+          "general_length": 679,
+          "final_length": 748,
+          "reused_prefix_length": 656
+        }
+      }
+    },
+    {
+      "sample_id": "37001",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 270981,
+          "question_length": 276,
+          "general_length": 279,
+          "final_length": 342,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 112005,
+          "question_length": 276,
+          "general_length": 279,
+          "final_length": 342,
+          "reused_prefix_length": 256
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 275781,
+          "question_length": 468,
+          "general_length": 471,
+          "final_length": 534,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 536405,
+          "question_length": 676,
+          "general_length": 679,
+          "final_length": 742,
+          "reused_prefix_length": 656
+        }
+      }
+    },
+    {
+      "sample_id": "37212",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 253467,
+          "question_length": 267,
+          "general_length": 267,
+          "final_length": 333,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 107067,
+          "question_length": 267,
+          "general_length": 267,
+          "final_length": 333,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 247763,
+          "question_length": 439,
+          "general_length": 439,
+          "final_length": 505,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 485763,
+          "question_length": 639,
+          "general_length": 639,
+          "final_length": 705,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "37213",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 252269,
+          "question_length": 266,
+          "general_length": 267,
+          "final_length": 332,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 106113,
+          "question_length": 266,
+          "general_length": 267,
+          "final_length": 332,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 246293,
+          "question_length": 438,
+          "general_length": 439,
+          "final_length": 504,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 483693,
+          "question_length": 638,
+          "general_length": 639,
+          "final_length": 704,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "37287",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 305874,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 396,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 138624,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 396,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 304299,
+          "question_length": 471,
+          "general_length": 471,
+          "final_length": 573,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 498354,
+          "question_length": 648,
+          "general_length": 648,
+          "final_length": 714,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "37374",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 270981,
+          "question_length": 276,
+          "general_length": 279,
+          "final_length": 342,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 112005,
+          "question_length": 276,
+          "general_length": 279,
+          "final_length": 342,
+          "reused_prefix_length": 256
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 275781,
+          "question_length": 468,
+          "general_length": 471,
+          "final_length": 534,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 536405,
+          "question_length": 676,
+          "general_length": 679,
+          "final_length": 742,
+          "reused_prefix_length": 656
+        }
+      }
+    },
+    {
+      "sample_id": "37393",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 299411,
+          "question_length": 293,
+          "general_length": 291,
+          "final_length": 359,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 125211,
+          "question_length": 293,
+          "general_length": 291,
+          "final_length": 359,
+          "reused_prefix_length": 268
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 318555,
+          "question_length": 505,
+          "general_length": 503,
+          "final_length": 571,
+          "reused_prefix_length": 480
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 556247,
+          "question_length": 687,
+          "general_length": 685,
+          "final_length": 753,
+          "reused_prefix_length": 662
+        }
+      }
+    },
+    {
+      "sample_id": "37506",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 262757,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 338,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 110007,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 338,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 278901,
+          "question_length": 470,
+          "general_length": 471,
+          "final_length": 536,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 496257,
+          "question_length": 647,
+          "general_length": 648,
+          "final_length": 713,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "37507",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 268907,
+          "question_length": 277,
+          "general_length": 273,
+          "final_length": 343,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 114907,
+          "question_length": 277,
+          "general_length": 273,
+          "final_length": 343,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 286771,
+          "question_length": 475,
+          "general_length": 471,
+          "final_length": 541,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 506782,
+          "question_length": 652,
+          "general_length": 648,
+          "final_length": 718,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "37614",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 263979,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 339,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 110979,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 339,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 280467,
+          "question_length": 471,
+          "general_length": 471,
+          "final_length": 537,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 498354,
+          "question_length": 648,
+          "general_length": 648,
+          "final_length": 714,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "37681",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 251075,
+          "question_length": 265,
+          "general_length": 267,
+          "final_length": 331,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 105163,
+          "question_length": 265,
+          "general_length": 267,
+          "final_length": 331,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 244827,
+          "question_length": 437,
+          "general_length": 439,
+          "final_length": 503,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 481627,
+          "question_length": 637,
+          "general_length": 639,
+          "final_length": 703,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "37682",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 252269,
+          "question_length": 266,
+          "general_length": 267,
+          "final_length": 332,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 106113,
+          "question_length": 266,
+          "general_length": 267,
+          "final_length": 332,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 246293,
+          "question_length": 438,
+          "general_length": 439,
+          "final_length": 504,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 483693,
+          "question_length": 638,
+          "general_length": 639,
+          "final_length": 704,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "37830",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 253467,
+          "question_length": 267,
+          "general_length": 267,
+          "final_length": 333,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 107067,
+          "question_length": 267,
+          "general_length": 267,
+          "final_length": 333,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 247763,
+          "question_length": 439,
+          "general_length": 439,
+          "final_length": 505,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 485763,
+          "question_length": 639,
+          "general_length": 639,
+          "final_length": 705,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "37831",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 297314,
+          "question_length": 269,
+          "general_length": 267,
+          "final_length": 392,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 136518,
+          "question_length": 269,
+          "general_length": 267,
+          "final_length": 392,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 250715,
+          "question_length": 441,
+          "general_length": 439,
+          "final_length": 507,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 489915,
+          "question_length": 641,
+          "general_length": 639,
+          "final_length": 707,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "38103",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 274707,
+          "question_length": 279,
+          "general_length": 279,
+          "final_length": 345,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 114963,
+          "question_length": 279,
+          "general_length": 279,
+          "final_length": 345,
+          "reused_prefix_length": 256
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 280467,
+          "question_length": 471,
+          "general_length": 471,
+          "final_length": 537,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 542963,
+          "question_length": 679,
+          "general_length": 679,
+          "final_length": 745,
+          "reused_prefix_length": 656
+        }
+      }
+    },
+    {
+      "sample_id": "38146",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 268907,
+          "question_length": 277,
+          "general_length": 273,
+          "final_length": 343,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 114907,
+          "question_length": 277,
+          "general_length": 273,
+          "final_length": 343,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 310891,
+          "question_length": 475,
+          "general_length": 471,
+          "final_length": 577,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 506782,
+          "question_length": 652,
+          "general_length": 648,
+          "final_length": 718,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "38147",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 267669,
+          "question_length": 276,
+          "general_length": 273,
+          "final_length": 342,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 113919,
+          "question_length": 276,
+          "general_length": 273,
+          "final_length": 342,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 285189,
+          "question_length": 474,
+          "general_length": 471,
+          "final_length": 540,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 504669,
+          "question_length": 651,
+          "general_length": 648,
+          "final_length": 717,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "38156",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 301755,
+          "question_length": 293,
+          "general_length": 295,
+          "final_length": 359,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 123867,
+          "question_length": 293,
+          "general_length": 295,
+          "final_length": 359,
+          "reused_prefix_length": 272
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 334539,
+          "question_length": 521,
+          "general_length": 523,
+          "final_length": 587,
+          "reused_prefix_length": 500
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 592587,
+          "question_length": 713,
+          "general_length": 715,
+          "final_length": 779,
+          "reused_prefix_length": 692
+        }
+      }
+    },
+    {
+      "sample_id": "38157",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 303061,
+          "question_length": 294,
+          "general_length": 295,
+          "final_length": 360,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 124901,
+          "question_length": 294,
+          "general_length": 295,
+          "final_length": 360,
+          "reused_prefix_length": 272
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 336257,
+          "question_length": 522,
+          "general_length": 523,
+          "final_length": 588,
+          "reused_prefix_length": 500
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 594881,
+          "question_length": 714,
+          "general_length": 715,
+          "final_length": 780,
+          "reused_prefix_length": 692
+        }
+      }
+    },
+    {
+      "sample_id": "38227",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 249885,
+          "question_length": 264,
+          "general_length": 267,
+          "final_length": 330,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 104217,
+          "question_length": 264,
+          "general_length": 267,
+          "final_length": 330,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 243365,
+          "question_length": 436,
+          "general_length": 439,
+          "final_length": 502,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 479565,
+          "question_length": 636,
+          "general_length": 639,
+          "final_length": 702,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "38228",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 252269,
+          "question_length": 266,
+          "general_length": 267,
+          "final_length": 332,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 106113,
+          "question_length": 266,
+          "general_length": 267,
+          "final_length": 332,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 283286,
+          "question_length": 438,
+          "general_length": 439,
+          "final_length": 561,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 483693,
+          "question_length": 638,
+          "general_length": 639,
+          "final_length": 704,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "38254",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 260325,
+          "question_length": 270,
+          "general_length": 273,
+          "final_length": 336,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 108075,
+          "question_length": 270,
+          "general_length": 273,
+          "final_length": 336,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 275781,
+          "question_length": 468,
+          "general_length": 471,
+          "final_length": 534,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 492075,
+          "question_length": 645,
+          "general_length": 648,
+          "final_length": 711,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "38255",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 262757,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 338,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 110007,
+          "question_length": 272,
+          "general_length": 273,
+          "final_length": 338,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 278901,
+          "question_length": 470,
+          "general_length": 471,
+          "final_length": 536,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 496257,
+          "question_length": 647,
+          "general_length": 648,
+          "final_length": 713,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "38263",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 307003,
+          "question_length": 297,
+          "general_length": 295,
+          "final_length": 363,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 128027,
+          "question_length": 297,
+          "general_length": 295,
+          "final_length": 363,
+          "reused_prefix_length": 272
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 341435,
+          "question_length": 525,
+          "general_length": 523,
+          "final_length": 591,
+          "reused_prefix_length": 500
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 601787,
+          "question_length": 717,
+          "general_length": 715,
+          "final_length": 783,
+          "reused_prefix_length": 692
+        }
+      }
+    },
+    {
+      "sample_id": "38264",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 304371,
+          "question_length": 295,
+          "general_length": 295,
+          "final_length": 361,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 125939,
+          "question_length": 295,
+          "general_length": 295,
+          "final_length": 361,
+          "reused_prefix_length": 272
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 337979,
+          "question_length": 523,
+          "general_length": 523,
+          "final_length": 589,
+          "reused_prefix_length": 500
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 597179,
+          "question_length": 715,
+          "general_length": 715,
+          "final_length": 781,
+          "reused_prefix_length": 692
+        }
+      }
+    },
+    {
+      "sample_id": "38279",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 303061,
+          "question_length": 294,
+          "general_length": 295,
+          "final_length": 360,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 124901,
+          "question_length": 294,
+          "general_length": 295,
+          "final_length": 360,
+          "reused_prefix_length": 272
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 336257,
+          "question_length": 522,
+          "general_length": 523,
+          "final_length": 588,
+          "reused_prefix_length": 500
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 594881,
+          "question_length": 714,
+          "general_length": 715,
+          "final_length": 780,
+          "reused_prefix_length": 692
+        }
+      }
+    },
+    {
+      "sample_id": "38280",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 303061,
+          "question_length": 294,
+          "general_length": 295,
+          "final_length": 360,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 124901,
+          "question_length": 294,
+          "general_length": 295,
+          "final_length": 360,
+          "reused_prefix_length": 272
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 361889,
+          "question_length": 522,
+          "general_length": 523,
+          "final_length": 624,
+          "reused_prefix_length": 500
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 594881,
+          "question_length": 714,
+          "general_length": 715,
+          "final_length": 780,
+          "reused_prefix_length": 692
+        }
+      }
+    },
+    {
+      "sample_id": "38311",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 291781,
+          "question_length": 288,
+          "general_length": 289,
+          "final_length": 354,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 120743,
+          "question_length": 288,
+          "general_length": 289,
+          "final_length": 354,
+          "reused_prefix_length": 266
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 327081,
+          "question_length": 514,
+          "general_length": 515,
+          "final_length": 580,
+          "reused_prefix_length": 492
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 423303,
+          "question_length": 593,
+          "general_length": 594,
+          "final_length": 659,
+          "reused_prefix_length": 571
+        }
+      }
+    },
+    {
+      "sample_id": "38312",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 291781,
+          "question_length": 288,
+          "general_length": 289,
+          "final_length": 354,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 120743,
+          "question_length": 288,
+          "general_length": 289,
+          "final_length": 354,
+          "reused_prefix_length": 266
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 327081,
+          "question_length": 514,
+          "general_length": 515,
+          "final_length": 580,
+          "reused_prefix_length": 492
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 423303,
+          "question_length": 593,
+          "general_length": 594,
+          "final_length": 659,
+          "reused_prefix_length": 571
+        }
+      }
+    },
+    {
+      "sample_id": "38315",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 289683,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 375,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 110979,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 339,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 304299,
+          "question_length": 471,
+          "general_length": 471,
+          "final_length": 573,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 498354,
+          "question_length": 648,
+          "general_length": 648,
+          "final_length": 714,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "38316",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 263979,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 339,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 110979,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 339,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 280467,
+          "question_length": 471,
+          "general_length": 471,
+          "final_length": 537,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 498354,
+          "question_length": 648,
+          "general_length": 648,
+          "final_length": 714,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "38469",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 287496,
+          "question_length": 286,
+          "general_length": 286,
+          "final_length": 352,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 119702,
+          "question_length": 286,
+          "general_length": 286,
+          "final_length": 352,
+          "reused_prefix_length": 263
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 319707,
+          "question_length": 507,
+          "general_length": 507,
+          "final_length": 573,
+          "reused_prefix_length": 484
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 559254,
+          "question_length": 690,
+          "general_length": 690,
+          "final_length": 756,
+          "reused_prefix_length": 667
+        }
+      }
+    },
+    {
+      "sample_id": "38470",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 282424,
+          "question_length": 282,
+          "general_length": 286,
+          "final_length": 348,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 115682,
+          "question_length": 282,
+          "general_length": 286,
+          "final_length": 348,
+          "reused_prefix_length": 263
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 313035,
+          "question_length": 503,
+          "general_length": 507,
+          "final_length": 569,
+          "reused_prefix_length": 484
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 550386,
+          "question_length": 686,
+          "general_length": 690,
+          "final_length": 752,
+          "reused_prefix_length": 667
+        }
+      }
+    },
+    {
+      "sample_id": "38928",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 292058,
+          "question_length": 265,
+          "general_length": 267,
+          "final_length": 388,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 132238,
+          "question_length": 265,
+          "general_length": 267,
+          "final_length": 388,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 244827,
+          "question_length": 437,
+          "general_length": 439,
+          "final_length": 503,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 481627,
+          "question_length": 637,
+          "general_length": 639,
+          "final_length": 703,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "38929",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 258299,
+          "question_length": 271,
+          "general_length": 267,
+          "final_length": 337,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 110923,
+          "question_length": 271,
+          "general_length": 267,
+          "final_length": 337,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 253683,
+          "question_length": 443,
+          "general_length": 439,
+          "final_length": 509,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 494083,
+          "question_length": 643,
+          "general_length": 639,
+          "final_length": 709,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "39025",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 253467,
+          "question_length": 267,
+          "general_length": 267,
+          "final_length": 333,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 107067,
+          "question_length": 267,
+          "general_length": 267,
+          "final_length": 333,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 247763,
+          "question_length": 439,
+          "general_length": 439,
+          "final_length": 505,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 485763,
+          "question_length": 639,
+          "general_length": 639,
+          "final_length": 705,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "39119",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 263979,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 339,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 110979,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 339,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 280467,
+          "question_length": 471,
+          "general_length": 471,
+          "final_length": 537,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 498354,
+          "question_length": 648,
+          "general_length": 648,
+          "final_length": 714,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "39151",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 331659,
+          "question_length": 295,
+          "general_length": 295,
+          "final_length": 397,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 143435,
+          "question_length": 295,
+          "general_length": 295,
+          "final_length": 397,
+          "reused_prefix_length": 272
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 337979,
+          "question_length": 523,
+          "general_length": 523,
+          "final_length": 589,
+          "reused_prefix_length": 500
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 597179,
+          "question_length": 715,
+          "general_length": 715,
+          "final_length": 781,
+          "reused_prefix_length": 692
+        }
+      }
+    },
+    {
+      "sample_id": "39152",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 303061,
+          "question_length": 294,
+          "general_length": 295,
+          "final_length": 360,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 124901,
+          "question_length": 294,
+          "general_length": 295,
+          "final_length": 360,
+          "reused_prefix_length": 272
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 361889,
+          "question_length": 522,
+          "general_length": 523,
+          "final_length": 624,
+          "reused_prefix_length": 500
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 594881,
+          "question_length": 714,
+          "general_length": 715,
+          "final_length": 780,
+          "reused_prefix_length": 692
+        }
+      }
+    },
+    {
+      "sample_id": "39281",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 265205,
+          "question_length": 274,
+          "general_length": 273,
+          "final_length": 340,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 111955,
+          "question_length": 274,
+          "general_length": 273,
+          "final_length": 340,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 282037,
+          "question_length": 472,
+          "general_length": 471,
+          "final_length": 538,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 500455,
+          "question_length": 649,
+          "general_length": 648,
+          "final_length": 715,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "39282",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 263979,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 339,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 110979,
+          "question_length": 273,
+          "general_length": 273,
+          "final_length": 339,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 280467,
+          "question_length": 471,
+          "general_length": 471,
+          "final_length": 537,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 498354,
+          "question_length": 648,
+          "general_length": 648,
+          "final_length": 714,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "39474",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 305685,
+          "question_length": 296,
+          "general_length": 295,
+          "final_length": 362,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 144549,
+          "question_length": 296,
+          "general_length": 295,
+          "final_length": 398,
+          "reused_prefix_length": 272
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 365481,
+          "question_length": 524,
+          "general_length": 523,
+          "final_length": 626,
+          "reused_prefix_length": 500
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 599481,
+          "question_length": 716,
+          "general_length": 715,
+          "final_length": 782,
+          "reused_prefix_length": 692
+        }
+      }
+    },
+    {
+      "sample_id": "39475",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 304371,
+          "question_length": 295,
+          "general_length": 295,
+          "final_length": 361,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 125939,
+          "question_length": 295,
+          "general_length": 295,
+          "final_length": 361,
+          "reused_prefix_length": 272
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 337979,
+          "question_length": 523,
+          "general_length": 523,
+          "final_length": 589,
+          "reused_prefix_length": 500
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 597179,
+          "question_length": 715,
+          "general_length": 715,
+          "final_length": 781,
+          "reused_prefix_length": 692
+        }
+      }
+    },
+    {
+      "sample_id": "39545",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 265205,
+          "question_length": 274,
+          "general_length": 273,
+          "final_length": 340,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 111955,
+          "question_length": 274,
+          "general_length": 273,
+          "final_length": 340,
+          "reused_prefix_length": 250
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 282037,
+          "question_length": 472,
+          "general_length": 471,
+          "final_length": 538,
+          "reused_prefix_length": 448
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 500455,
+          "question_length": 649,
+          "general_length": 648,
+          "final_length": 715,
+          "reused_prefix_length": 625
+        }
+      }
+    },
+    {
+      "sample_id": "39573",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 252269,
+          "question_length": 266,
+          "general_length": 267,
+          "final_length": 332,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 106113,
+          "question_length": 266,
+          "general_length": 267,
+          "final_length": 332,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 246293,
+          "question_length": 438,
+          "general_length": 439,
+          "final_length": 504,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 483693,
+          "question_length": 638,
+          "general_length": 639,
+          "final_length": 704,
+          "reused_prefix_length": 616
+        }
+      }
+    },
+    {
+      "sample_id": "39574",
+      "methods": {
+        "vicrop": {
+          "prefill_dense_qk_pairs_per_layer": 252269,
+          "question_length": 266,
+          "general_length": 267,
+          "final_length": 332,
+          "reused_prefix_length": 0
+        },
+        "cache_native": {
+          "prefill_dense_qk_pairs_per_layer": 106113,
+          "question_length": 266,
+          "general_length": 267,
+          "final_length": 332,
+          "reused_prefix_length": 244
+        },
+        "cache_adaptive": {
+          "prefill_dense_qk_pairs_per_layer": 246293,
+          "question_length": 438,
+          "general_length": 439,
+          "final_length": 504,
+          "reused_prefix_length": 416
+        },
+        "cache_fixed": {
+          "prefill_dense_qk_pairs_per_layer": 483693,
+          "question_length": 638,
+          "general_length": 639,
+          "final_length": 704,
+          "reused_prefix_length": 616
+        }
+      }
+    }
+  ]
+}
