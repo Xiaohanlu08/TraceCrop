@@ -1,0 +1,23 @@
+{
+  "samples": 501,
+  "scope": "method wall time includes localization, generation and trace writes; excludes shared native input sizing",
+  "legacy_score_field": "marginal_generation_seconds in scores.json is a legacy label and is NOT generation-only time for this cache runner",
+  "limitations": "fixed method order; shared-server contention; no FLOPs or latency equivalence established",
+  "methods": {
+    "vicrop": {
+      "mean_method_wall_seconds": 1.1867635368877008,
+      "median_method_wall_seconds": 1.1095740161836147,
+      "mean_cumulative_visual_prefill_tokens": 779.4790419161677
+    },
+    "selected": {
+      "mean_method_wall_seconds": 1.6455600393040035,
+      "median_method_wall_seconds": 1.5221583507955074,
+      "mean_cumulative_visual_prefill_tokens": 681.5668662674651
+    },
+    "cache_native": {
+      "mean_method_wall_seconds": 1.4329067513406157,
+      "median_method_wall_seconds": 1.3361336197704077,
+      "mean_cumulative_visual_prefill_tokens": 306.85828343313375
+    }
+  }
+}

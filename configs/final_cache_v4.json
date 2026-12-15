@@ -1,0 +1,22 @@
+{
+  "phase": "larger-frozen-cache-v4-validation",
+  "methods": [
+    {
+      "name": "vicrop",
+      "kind": "baseline"
+    },
+    {
+      "name": "selected",
+      "kind": "cache_fixed"
+    }
+  ],
+  "parent_policy_sha256": "38d10f30a57abef125d2f3fee3dbb4a416ef31fadc433b59ff6c04ff09efcc6a",
+  "policy_unchanged": true,
+  "selection_sha256": "1d49017812ff2c6ee92f03ccea21ccbc02ed2598a2a962ac8ad1b69999f872f7",
+  "prespecified_contrasts": [
+    "cache_fixed minus original ViCrop",
+    "cache_fixed minus fixed 3N budget_direct"
+  ],
+  "family_size": 2,
+  "no_additional_parameter_selection": true
+}

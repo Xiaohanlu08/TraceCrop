@@ -1,6 +1,6 @@
 # Independent iteration results
 
-All results below are actual Qwen2.5-VL-3B inference, with unchanged weights and independent MMF TextVQA scoring. Intervals resample image groups, not individual questions. No candidate has yet demonstrated a stable accuracy improvement.
+All results below are actual Qwen2.5-VL-3B inference, with unchanged weights and independent MMF TextVQA scoring. Intervals resample image groups, not individual questions. V4 has a positive independent501 result; larger frozen validation is pending, and localization/total-compute claims remain unsupported.
 
 | Frozen candidate | Evaluation | Original ViCrop | Candidate | Difference (pp) |
 |---|---|---:|---:|---:|
@@ -9,6 +9,10 @@ All results below are actual Qwen2.5-VL-3B inference, with unchanged weights and
 | V2 question-last-token layer34 | reserve 369 | 83.0623 | 81.6531 | -1.4092 |
 | V3 fixed 3N single full-image pass | reserve 369 | 83.0623 | 84.6341 | +1.5718 |
 | V3 same frozen policy | fresh independent 501 | 74.5709 | 74.9102 | +0.3393 |
+| V4 cache-fixed | second fresh independent 501 | 72.0160 | 76.9461 | +4.9301 |
+| V3 same frozen policy, secondary | second fresh independent 501 | 72.0160 | 76.4870 | +4.4711 |
+
+V4's second-fresh501 95% interval is [+1.9688,+7.8185] pp. Its +0.4591 pp over the simple V3 reader is not established (interval crosses zero). The current implementation is slower. See [complete V4 validation](CACHE_V4_VALIDATION501.md); a separate1001-question validation with two prespecified contrasts is running without parameter changes.
 
 V1/V2/V3 were fixed before reserve results were unblinded; the reserve analysis uses a three-candidate family correction. V3 reserve 95% interval is [-1.3298, 4.5480] pp; familywise 98.33% interval is [-2.0270, 5.4447]. Its fresh-501 95% interval is [-3.1919, 3.8400]. Neither establishes an accuracy gain. The 81-question development results were used for selection and are not confirmation evidence.
 
@@ -16,15 +20,15 @@ V3 fresh-501 cumulative visual prefill tokens average 686.9860 versus 780.8583 f
 
 Raw predictions, independent scores, isolation probes and SHA256 artifact inventories accompany the corresponding report directories. Larger attention/crop tensors remain in the local and remote output archives; inventory hashes identify them. Inference cannot open annotation files under the Landlock policy; scoring occurs separately.
 
-## Cache development (V4, not confirmed)
+## Cache development and validation (V4)
 
 Global-prefix KV reuse is implemented as a separate candidate. A 100-question diagnostic produced 97 identical boxes, 94 identical literal answers and 97 identical MMF-normalized answers versus the original path. BF16 numerical differences therefore prevent a claim of lossless equivalence. The original implementation remains a separately executed control.
 
-The development comparison includes native-resolution caching, adaptive crop with increased global budget, and a fixed small crop with increased global budget. Actual visual prefill is asserted at no more than 3N per candidate. A new 501-question set excludes all previously cached and first fresh-validation image IDs; candidates must be frozen before its inference. No performance on that set is available here.
+The development comparison includes native-resolution caching, adaptive crop with increased global budget, and a fixed small crop with increased global budget. Actual visual prefill is asserted at no more than 3N per candidate. The independent501 set excludes all previously cached and first fresh-validation image IDs. Its policy was frozen before inference; results are reported above.
 
-Completed dev81 scores: original 83.8272, cache-native 83.8272, cache-adaptive 83.3333, cache-fixed 86.5432. Cache-fixed was frozen before fresh inference. It averages 1.954s method wall time versus original 1.319s, so fewer visual tokens have not translated into faster execution. A CPU reconstruction of dense LLM prefill attention work is being recorded separately.
+Completed dev81 scores: original 83.8272, cache-native 83.8272, cache-adaptive 83.3333, cache-fixed 86.5432. Cache-fixed was frozen before fresh inference. It averages 1.954s method wall time versus original 1.319s, so fewer visual tokens have not translated into faster execution. Full pixel-processing and saved-grid/tokenizer reconstructions of dense LLM prefill attention work agree exactly for all81 questions.
 
-Inspection of development wins and losses exposed a correct answer with a blank localized region. The higher-resolution global image remains visible, so this is not evidence that the crop located the answer. Development-only blank and opposite-location crop interventions are running at the same visual budget; they do not alter the frozen independent candidate.
+Inspection of development wins and losses exposed a correct answer with a blank localized region. The higher-resolution global image remains visible, so this is not evidence that the crop located the answer. Development-only blank and opposite-location crop interventions were evaluated at the same visual budget; they did not alter the frozen independent candidate.
 
 The intervention is now complete: targeted 86.5432, black 86.4198, mirrored 88.1481. Targeted-minus-black interval crosses zero. Dense LLM prefill attention-work proxy for cache-fixed is approximately 1.87 times original. See [crop/compute audit](CROP_CAUSALITY_AUDIT.md); neither a localization improvement nor equal total compute is established.
 

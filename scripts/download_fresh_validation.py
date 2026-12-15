@@ -20,8 +20,10 @@ parser=argparse.ArgumentParser()
 parser.add_argument("cached_images",type=Path)
 parser.add_argument("--output-name",default="fresh_validation500")
 parser.add_argument("--seed",type=int,default=20261217)
+parser.add_argument("--min-questions",type=int,default=500)
 parser.add_argument("--exclude-selection",type=Path,action="append",default=[])
 args=parser.parse_args()
+assert args.min_questions>0
 assert Path(args.output_name).name==args.output_name
 root=Path(__file__).resolve().parents[1]
 output=root/"data"/args.output_name
@@ -47,14 +49,14 @@ selected_images=[]
 for key in keys:
     selected.extend(groups[key])
     selected_images.append(key)
-    if len(selected)>=500:
+    if len(selected)>=args.min_questions:
         break
-assert len(selected)>=500
+assert len(selected)>=args.min_questions
 selected.sort(key=lambda row:row["question_id"])
 url="https://dl.fbaipublicfiles.com/textvqa/images/train_val_images.zip"
 selection={"phase":"fresh-independent-validation","seed":args.seed,
     "selected_questions":len(selected),"selected_images":len(selected_images),"excluded_cached_images":len(excluded),
-    "selection":"shuffle unseen official-val image groups; include all questions in each selected group until >=500",
+    "selection":f"shuffle unseen official-val image groups; include all questions in each selected group until >={args.min_questions}",
     "annotation_sha256":hashlib.sha256(annotation.read_bytes()).hexdigest(),"image_archive_url":url,
     "question_ids":[str(row["question_id"]) for row in selected],"image_ids":selected_images,
     "additional_exclusion_sha256":[hashlib.sha256(p.read_bytes()).hexdigest() for p in args.exclude_selection],

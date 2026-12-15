@@ -1,0 +1,9 @@
+{
+  "samples": 501,
+  "status": "passed",
+  "localization_forward_calls": 0,
+  "new_answers_actually_generated": true,
+  "native_and_baseline_views_match": true,
+  "cumulative_visual_budget_not_exceeded": true,
+  "runner_sha256": "c310be9f0c3fb1813ea640049ddd08e8e090173e4d9fdb4f0b64a4d47767a906"
+}
