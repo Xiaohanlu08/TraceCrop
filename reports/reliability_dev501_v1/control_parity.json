@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "expanded_dev501_native_original_and_fixed3N_answers_and_visual_budgets_exact": true,
+  "expanded_dev501_original_attention_maps_exact": true,
+  "dev81_original_and_layer34_controls_exact": true,
+  "predictions_sha256": "f707e48b4d42b50b1e86949079445cb4d301e00824f9e0b313cf13f455efb9ca",
+  "timing_limitation": "Shared reference processor tensors are reused by the original control; method ledger excludes some shared setup and is NOT a comparable end-to-end latency benchmark.",
+  "memory_limitation": "Shared-run peak accounting includes resident common input tensors; not isolated method process peaks."
+}

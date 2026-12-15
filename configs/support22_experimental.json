@@ -1,0 +1,36 @@
+{
+  "phase": "development-selected-single-layer-soft-support-candidate",
+  "status": "experimental; no independent confirmation and no novelty claim",
+  "layers": [
+    22
+  ],
+  "fusion_layers": [
+    22
+  ],
+  "description": "Fixed gate0.25+0.75*visual_support; match original crop geometry; no learned parameters",
+  "development_scores_sha256": "6eac7fa58f5c1fc69280aa63809064218a34fd5785b9c81beceedf9ece04ee56",
+  "reliability_module_sha256": "d9750527dfb5a0811c5e5b4ebdcb0c461c515ff709063a55178acb1325cefe4a",
+  "methods": [
+    {
+      "name": "direct",
+      "kind": "direct"
+    },
+    {
+      "name": "vicrop",
+      "kind": "baseline"
+    },
+    {
+      "name": "gated22",
+      "kind": "reliable",
+      "mode": "mean",
+      "support": true,
+      "layers": [
+        22
+      ]
+    },
+    {
+      "name": "budget_direct",
+      "kind": "budget_direct"
+    }
+  ]
+}

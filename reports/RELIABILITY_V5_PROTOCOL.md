@@ -32,3 +32,5 @@ The81-question original dev set checks implementation and repeats original contr
 Selection, if justified, uses expanded-dev501 only. Adaptive weighting must show improvement over original and uniform7; a gated candidate additionally needs evidence beyond gated-uniform/gated22/support-only. Passing small development scores is insufficient to claim a mechanism or novelty. Any carried-forward policy must be frozen before an untouched evaluation; no new test is consumed merely to make a negative dev candidate look better. New layered fusion must ultimately compete with fixed3N full-image reading and related methods under a common evaluation/cost protocol.
 
 Raw maps, image support, per-question weights/distances, crops, actual answers, failures and manifests are preserved. No training, annotation-guided inference, oracle layer selection or hidden test-time answer selection.
+
+Completion: both fixed development runs are complete; see RELIABILITY_V5_RESULTS.md. Adaptive weighting did not pass the stated module controls, so it is not carried into an untouched test. The single-layer soft-support ablation is retained as an experimental engineering candidate only.
