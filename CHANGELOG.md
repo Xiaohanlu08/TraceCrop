@@ -5,4 +5,13 @@
 - 新项目命名 TraceCrop，独立于 MMCOT 和原始 ViCrop。
 - 复用并实测 SSH 后台隧道，确认 计算服务器 H200 资源和现有环境。
 - 固定官方源码 commit；建立复现记录与静态审计。
-- 未运行模型推理、未产生性能结果；已关联 GitHub 仓库 Xiaohanlu08/TraceCrop，同步进行中。
+- 初始阶段未运行模型；通过 GitHub 连接建立远端记录。
+
+## 2026-12-15 — 真实单卡 smoke 与最小对照
+
+- 新建独立运行环境并验证官方 3B 权重、配置和 tokenizer 哈希。
+- 核实作者 Qwen notebook 指定 4.50.0/eager；保留附带 fork 缺少 Qwen2.5-VL 的审计发现。
+- 完成 3 条合成、20 条真实 adapted TextVQA、3 条黑图的三组对照，全部成功；原始结果与失败数如实记录。
+- 保存实际注意力、BBox、Crop、Processor、输出、Token、时间、显存与文件哈希。
+- 新增独立诊断评分与重复/缺失 ID 测试；没有实现研究创新，没有声称标准 Benchmark 复现或完整可信性审计通过。
+

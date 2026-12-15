@@ -1,6 +1,8 @@
 external/
 outputs/
 data/
+models/
+model_download.json
 *.bundle
 __pycache__/
 *.pyc

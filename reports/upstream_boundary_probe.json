@@ -1,0 +1,78 @@
+[
+  {
+    "size": [
+      1400,
+      1000
+    ],
+    "bbox": [
+      0,
+      0,
+      224,
+      224
+    ],
+    "valid": true,
+    "warnings": []
+  },
+  {
+    "size": [
+      20,
+      4000
+    ],
+    "bbox": [
+      0,
+      0,
+      20,
+      224
+    ],
+    "valid": true,
+    "warnings": [
+      "invalid value encountered in scalar divide"
+    ]
+  },
+  {
+    "size": [
+      4000,
+      20
+    ],
+    "bbox": [
+      0,
+      0,
+      224,
+      20
+    ],
+    "valid": true,
+    "warnings": [
+      "invalid value encountered in scalar divide"
+    ]
+  },
+  {
+    "size": [
+      8,
+      8
+    ],
+    "bbox": [
+      0,
+      0,
+      8,
+      8
+    ],
+    "valid": true,
+    "warnings": []
+  },
+  {
+    "size": [
+      100000,
+      100
+    ],
+    "bbox": [
+      0,
+      0,
+      224,
+      100
+    ],
+    "valid": true,
+    "warnings": [
+      "invalid value encountered in scalar divide"
+    ]
+  }
+]
