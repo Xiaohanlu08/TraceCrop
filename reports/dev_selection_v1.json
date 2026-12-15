@@ -1,0 +1,129 @@
+{
+  "dev_samples": 81,
+  "dev_predictions_sha256": "2b8ae0afd26b06203deaf42c3262f30555f4e8a5bedc57ed701c32866ae776ba",
+  "baseline_dev_score": 83.82716049382715,
+  "best_crop": "layer34",
+  "alternatives": [
+    {
+      "description": "layer34",
+      "score": 87.03703703703704,
+      "method": {
+        "name": "layer34",
+        "kind": "layer",
+        "layer": 34
+      }
+    },
+    {
+      "description": "highres_padded",
+      "score": 85.30864197530865,
+      "method": {
+        "name": "highres_padded",
+        "kind": "highres"
+      }
+    },
+    {
+      "description": "vicrop_route_0.7",
+      "score": 87.40740740740739,
+      "highres_fraction": 0.654320987654321,
+      "method": {
+        "name": "selected",
+        "kind": "route",
+        "threshold": 0.7,
+        "crop": {
+          "name": "vicrop",
+          "kind": "baseline"
+        }
+      }
+    },
+    {
+      "description": "vicrop_route_0.8",
+      "score": 87.03703703703701,
+      "highres_fraction": 0.35802469135802467,
+      "method": {
+        "name": "selected",
+        "kind": "route",
+        "threshold": 0.8,
+        "crop": {
+          "name": "vicrop",
+          "kind": "baseline"
+        }
+      }
+    },
+    {
+      "description": "vicrop_route_0.85",
+      "score": 86.29629629629628,
+      "highres_fraction": 0.2222222222222222,
+      "method": {
+        "name": "selected",
+        "kind": "route",
+        "threshold": 0.85,
+        "crop": {
+          "name": "vicrop",
+          "kind": "baseline"
+        }
+      }
+    },
+    {
+      "description": "layer34_route_0.7",
+      "score": 89.50617283950615,
+      "highres_fraction": 0.654320987654321,
+      "method": {
+        "name": "selected",
+        "kind": "route",
+        "threshold": 0.7,
+        "crop": {
+          "name": "layer34",
+          "kind": "layer",
+          "layer": 34
+        }
+      }
+    },
+    {
+      "description": "layer34_route_0.8",
+      "score": 89.50617283950615,
+      "highres_fraction": 0.35802469135802467,
+      "method": {
+        "name": "selected",
+        "kind": "route",
+        "threshold": 0.8,
+        "crop": {
+          "name": "layer34",
+          "kind": "layer",
+          "layer": 34
+        }
+      }
+    },
+    {
+      "description": "layer34_route_0.85",
+      "score": 89.50617283950615,
+      "highres_fraction": 0.2222222222222222,
+      "method": {
+        "name": "selected",
+        "kind": "route",
+        "threshold": 0.85,
+        "crop": {
+          "name": "layer34",
+          "kind": "layer",
+          "layer": 34
+        }
+      }
+    }
+  ],
+  "winner": {
+    "description": "layer34_route_0.7",
+    "score": 89.50617283950615,
+    "highres_fraction": 0.654320987654321,
+    "method": {
+      "name": "selected",
+      "kind": "route",
+      "threshold": 0.7,
+      "crop": {
+        "name": "layer34",
+        "kind": "layer",
+        "layer": 34
+      }
+    }
+  },
+  "holdout_accessed": false,
+  "selection_rule": "max development soft VQA, fixed candidate/threshold order; route branches each >=10%"
+}

@@ -1,0 +1,7 @@
+{
+  "samples": 20,
+  "original_answers_match": true,
+  "random_answers_match": true,
+  "max_attention_absolute_difference": 0.0,
+  "crop_prefill_budget_matched": true
+}

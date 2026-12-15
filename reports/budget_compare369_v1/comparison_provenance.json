@@ -1,0 +1,41 @@
+{
+  "comparison_only": true,
+  "methods": [
+    {
+      "name": "direct",
+      "kind": "direct"
+    },
+    {
+      "name": "vicrop",
+      "kind": "baseline"
+    },
+    {
+      "name": "random_padded",
+      "kind": "random"
+    },
+    {
+      "name": "highres_padded",
+      "kind": "highres"
+    },
+    {
+      "name": "route_v1",
+      "kind": "route",
+      "threshold": 0.7,
+      "crop": {
+        "name": "layer34",
+        "kind": "layer",
+        "layer": 34
+      }
+    },
+    {
+      "name": "selected",
+      "kind": "budget_direct"
+    }
+  ],
+  "baseline_origin": "confirm369_v1",
+  "baseline_predictions_sha256": "df933f423a41df0b8f7b79854cd1ee77163c56d819c7723bebfea5569db27fce",
+  "fresh_method_origin": "budget_confirm369_v1",
+  "fresh_predictions_sha256": "f91e4a22458cf5c79ac42cab717f07046b90b8fb4f6d7bcff24b9848ed0f0af0",
+  "native_view_tokens_match": true,
+  "cumulative_visual_budget_not_exceeded": true
+}

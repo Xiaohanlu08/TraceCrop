@@ -1,0 +1,469 @@
+{
+  "config": {
+    "methods": [
+      {
+        "name": "vicrop",
+        "kind": "baseline"
+      },
+      {
+        "name": "cache_v4",
+        "kind": "cache_fixed"
+      },
+      {
+        "name": "selected",
+        "kind": "budget_direct"
+      },
+      {
+        "name": "direct",
+        "kind": "direct"
+      }
+    ]
+  },
+  "provenance": {
+    "posthoc_reporting_control_only": true,
+    "primary_analysis_unchanged": true,
+    "primary_predictions_sha256": "47b2f332869b0490ec0bc73f027abff279d6b85e8dffd1bd5f2299d1dc0a957d",
+    "new_control_sources": [
+      {
+        "run": "native_direct_shard0",
+        "predictions_sha256": "94e9fa7fced65804c2044031f7d66df2ec9a36bf73639caa661d3a5538ef2161",
+        "manifest": {
+          "config": {
+            "phase": "native-direct-diagnostic-control",
+            "native_cap": 256,
+            "methods": [
+              {
+                "name": "direct",
+                "kind": "direct"
+              }
+            ]
+          },
+          "runner_sha256": "3cdc8fe69ed354fc865ebed495aa754dfdc32af726847bc886b23d5124b5ba84",
+          "questions_sha256": "bc4a1936c2629205b7a0a0fe6ba93b31351a8111d58fb6fcd20aec9ff7b689ac",
+          "model_provenance": {
+            "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source": "existing ModelScope cache verified against official Hugging Face blobs",
+            "reference": "https://huggingface.co/api/models/Qwen/Qwen2.5-VL-3B-Instruct?blobs=true",
+            "status": "verified_cached",
+            "hashes": {
+              "model-00001-of-00002.safetensors": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8",
+              "model-00002-of-00002.safetensors": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4",
+              "config.json": "0ae1866f05ab0153ad293bdc92bb1b842c4d95b1",
+              "generation_config.json": "1dfafa23e24b68b694722c6211e7da36730e9917",
+              "preprocessor_config.json": "7f3b746825e5eef53ed8ed57a91df9e86ee62c0a",
+              "tokenizer_config.json": "91684ea3dc135a7d815e2c932054ce88c1aab41f",
+              "tokenizer.json": "443909a61d429dff23010e5bddd28ff530edda00",
+              "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569",
+              "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+              "chat_template.json": "732bd68bc5427d1fb6c06a59b3bf2456b2155d24",
+              "model.safetensors.index.json": "7a3ec4f48662e38593f8cab48fe12a4f28003aba"
+            }
+          },
+          "torch": "2.7.1+cu128",
+          "transformers": "4.50.0",
+          "processor": {
+            "processor_class": "Qwen2_5_VLProcessor"
+          },
+          "cuda": "12.8",
+          "gpu": "NVIDIA H200 NVL",
+          "torch_dtype": "bfloat16",
+          "seed": 42,
+          "image_token_id": 151655,
+          "spatial_merge_size": 2,
+          "generation": {
+            "max_new_tokens": 20,
+            "do_sample": false
+          },
+          "localization_forward_calls": 0,
+          "isolation": {
+            "landlock_abi": 6,
+            "ground_truth_read_probes": [
+              {
+                "file": "ground_truth.jsonl",
+                "result": "PermissionError"
+              },
+              {
+                "file": "ground_truth.jsonl",
+                "result": "PermissionError"
+              },
+              {
+                "file": "val.json",
+                "result": "PermissionError"
+              }
+            ]
+          }
+        },
+        "isolation": {
+          "landlock_abi": 6,
+          "ground_truth_read_probes": [
+            {
+              "file": "ground_truth.jsonl",
+              "result": "PermissionError"
+            },
+            {
+              "file": "ground_truth.jsonl",
+              "result": "PermissionError"
+            },
+            {
+              "file": "val.json",
+              "result": "PermissionError"
+            }
+          ]
+        }
+      },
+      {
+        "run": "native_direct_shard1",
+        "predictions_sha256": "2ed723d38a2b2274e974ec3eb03a08ee803663e96ccec39c445451e1bb48b76e",
+        "manifest": {
+          "config": {
+            "phase": "native-direct-diagnostic-control",
+            "native_cap": 256,
+            "methods": [
+              {
+                "name": "direct",
+                "kind": "direct"
+              }
+            ]
+          },
+          "runner_sha256": "3cdc8fe69ed354fc865ebed495aa754dfdc32af726847bc886b23d5124b5ba84",
+          "questions_sha256": "7ade7de90bc943535c4eab1a659683b71cd33e96f9c89b9e33be6f8ce71662e8",
+          "model_provenance": {
+            "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source": "existing ModelScope cache verified against official Hugging Face blobs",
+            "reference": "https://huggingface.co/api/models/Qwen/Qwen2.5-VL-3B-Instruct?blobs=true",
+            "status": "verified_cached",
+            "hashes": {
+              "model-00001-of-00002.safetensors": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8",
+              "model-00002-of-00002.safetensors": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4",
+              "config.json": "0ae1866f05ab0153ad293bdc92bb1b842c4d95b1",
+              "generation_config.json": "1dfafa23e24b68b694722c6211e7da36730e9917",
+              "preprocessor_config.json": "7f3b746825e5eef53ed8ed57a91df9e86ee62c0a",
+              "tokenizer_config.json": "91684ea3dc135a7d815e2c932054ce88c1aab41f",
+              "tokenizer.json": "443909a61d429dff23010e5bddd28ff530edda00",
+              "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569",
+              "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+              "chat_template.json": "732bd68bc5427d1fb6c06a59b3bf2456b2155d24",
+              "model.safetensors.index.json": "7a3ec4f48662e38593f8cab48fe12a4f28003aba"
+            }
+          },
+          "torch": "2.7.1+cu128",
+          "transformers": "4.50.0",
+          "processor": {
+            "processor_class": "Qwen2_5_VLProcessor"
+          },
+          "cuda": "12.8",
+          "gpu": "NVIDIA H200 NVL",
+          "torch_dtype": "bfloat16",
+          "seed": 42,
+          "image_token_id": 151655,
+          "spatial_merge_size": 2,
+          "generation": {
+            "max_new_tokens": 20,
+            "do_sample": false
+          },
+          "localization_forward_calls": 0,
+          "isolation": {
+            "landlock_abi": 6,
+            "ground_truth_read_probes": [
+              {
+                "file": "ground_truth.jsonl",
+                "result": "PermissionError"
+              },
+              {
+                "file": "ground_truth.jsonl",
+                "result": "PermissionError"
+              },
+              {
+                "file": "val.json",
+                "result": "PermissionError"
+              }
+            ]
+          }
+        },
+        "isolation": {
+          "landlock_abi": 6,
+          "ground_truth_read_probes": [
+            {
+              "file": "ground_truth.jsonl",
+              "result": "PermissionError"
+            },
+            {
+              "file": "ground_truth.jsonl",
+              "result": "PermissionError"
+            },
+            {
+              "file": "val.json",
+              "result": "PermissionError"
+            }
+          ]
+        }
+      },
+      {
+        "run": "native_direct_shard2",
+        "predictions_sha256": "844d6d0245a100be98a2b853f8d5cc88eb710510df7fd9773f5f18edbf8de163",
+        "manifest": {
+          "config": {
+            "phase": "native-direct-diagnostic-control",
+            "native_cap": 256,
+            "methods": [
+              {
+                "name": "direct",
+                "kind": "direct"
+              }
+            ]
+          },
+          "runner_sha256": "3cdc8fe69ed354fc865ebed495aa754dfdc32af726847bc886b23d5124b5ba84",
+          "questions_sha256": "b14c5f8d645e9906eac9df6a2c23c0f72a012377232f817505ffab6c303f6fa3",
+          "model_provenance": {
+            "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source": "existing ModelScope cache verified against official Hugging Face blobs",
+            "reference": "https://huggingface.co/api/models/Qwen/Qwen2.5-VL-3B-Instruct?blobs=true",
+            "status": "verified_cached",
+            "hashes": {
+              "model-00001-of-00002.safetensors": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8",
+              "model-00002-of-00002.safetensors": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4",
+              "config.json": "0ae1866f05ab0153ad293bdc92bb1b842c4d95b1",
+              "generation_config.json": "1dfafa23e24b68b694722c6211e7da36730e9917",
+              "preprocessor_config.json": "7f3b746825e5eef53ed8ed57a91df9e86ee62c0a",
+              "tokenizer_config.json": "91684ea3dc135a7d815e2c932054ce88c1aab41f",
+              "tokenizer.json": "443909a61d429dff23010e5bddd28ff530edda00",
+              "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569",
+              "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+              "chat_template.json": "732bd68bc5427d1fb6c06a59b3bf2456b2155d24",
+              "model.safetensors.index.json": "7a3ec4f48662e38593f8cab48fe12a4f28003aba"
+            }
+          },
+          "torch": "2.7.1+cu128",
+          "transformers": "4.50.0",
+          "processor": {
+            "processor_class": "Qwen2_5_VLProcessor"
+          },
+          "cuda": "12.8",
+          "gpu": "NVIDIA H200 NVL",
+          "torch_dtype": "bfloat16",
+          "seed": 42,
+          "image_token_id": 151655,
+          "spatial_merge_size": 2,
+          "generation": {
+            "max_new_tokens": 20,
+            "do_sample": false
+          },
+          "localization_forward_calls": 0,
+          "isolation": {
+            "landlock_abi": 6,
+            "ground_truth_read_probes": [
+              {
+                "file": "ground_truth.jsonl",
+                "result": "PermissionError"
+              },
+              {
+                "file": "ground_truth.jsonl",
+                "result": "PermissionError"
+              },
+              {
+                "file": "val.json",
+                "result": "PermissionError"
+              }
+            ]
+          }
+        },
+        "isolation": {
+          "landlock_abi": 6,
+          "ground_truth_read_probes": [
+            {
+              "file": "ground_truth.jsonl",
+              "result": "PermissionError"
+            },
+            {
+              "file": "ground_truth.jsonl",
+              "result": "PermissionError"
+            },
+            {
+              "file": "val.json",
+              "result": "PermissionError"
+            }
+          ]
+        }
+      },
+      {
+        "run": "native_direct_shard3",
+        "predictions_sha256": "2a7a9b94f149ca52f90842ae53f61325b81e7f6e193ff65f9dc677559fea9eb7",
+        "manifest": {
+          "config": {
+            "phase": "native-direct-diagnostic-control",
+            "native_cap": 256,
+            "methods": [
+              {
+                "name": "direct",
+                "kind": "direct"
+              }
+            ]
+          },
+          "runner_sha256": "3cdc8fe69ed354fc865ebed495aa754dfdc32af726847bc886b23d5124b5ba84",
+          "questions_sha256": "68c87157f92f16710cb243378486ee65a1339fdf6b8a9a7c6a8c7f2c6f61dfac",
+          "model_provenance": {
+            "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source": "existing ModelScope cache verified against official Hugging Face blobs",
+            "reference": "https://huggingface.co/api/models/Qwen/Qwen2.5-VL-3B-Instruct?blobs=true",
+            "status": "verified_cached",
+            "hashes": {
+              "model-00001-of-00002.safetensors": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8",
+              "model-00002-of-00002.safetensors": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4",
+              "config.json": "0ae1866f05ab0153ad293bdc92bb1b842c4d95b1",
+              "generation_config.json": "1dfafa23e24b68b694722c6211e7da36730e9917",
+              "preprocessor_config.json": "7f3b746825e5eef53ed8ed57a91df9e86ee62c0a",
+              "tokenizer_config.json": "91684ea3dc135a7d815e2c932054ce88c1aab41f",
+              "tokenizer.json": "443909a61d429dff23010e5bddd28ff530edda00",
+              "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569",
+              "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+              "chat_template.json": "732bd68bc5427d1fb6c06a59b3bf2456b2155d24",
+              "model.safetensors.index.json": "7a3ec4f48662e38593f8cab48fe12a4f28003aba"
+            }
+          },
+          "torch": "2.7.1+cu128",
+          "transformers": "4.50.0",
+          "processor": {
+            "processor_class": "Qwen2_5_VLProcessor"
+          },
+          "cuda": "12.8",
+          "gpu": "NVIDIA H200 NVL",
+          "torch_dtype": "bfloat16",
+          "seed": 42,
+          "image_token_id": 151655,
+          "spatial_merge_size": 2,
+          "generation": {
+            "max_new_tokens": 20,
+            "do_sample": false
+          },
+          "localization_forward_calls": 0,
+          "isolation": {
+            "landlock_abi": 6,
+            "ground_truth_read_probes": [
+              {
+                "file": "ground_truth.jsonl",
+                "result": "PermissionError"
+              },
+              {
+                "file": "ground_truth.jsonl",
+                "result": "PermissionError"
+              },
+              {
+                "file": "val.json",
+                "result": "PermissionError"
+              }
+            ]
+          }
+        },
+        "isolation": {
+          "landlock_abi": 6,
+          "ground_truth_read_probes": [
+            {
+              "file": "ground_truth.jsonl",
+              "result": "PermissionError"
+            },
+            {
+              "file": "ground_truth.jsonl",
+              "result": "PermissionError"
+            },
+            {
+              "file": "val.json",
+              "result": "PermissionError"
+            }
+          ]
+        }
+      },
+      {
+        "run": "native_direct_shard4",
+        "predictions_sha256": "a8aec925fc9c7d8a9a140a7255bf52eb0c453bae4b1e66b398c58bdccb16b56b",
+        "manifest": {
+          "config": {
+            "phase": "native-direct-diagnostic-control",
+            "native_cap": 256,
+            "methods": [
+              {
+                "name": "direct",
+                "kind": "direct"
+              }
+            ]
+          },
+          "runner_sha256": "3cdc8fe69ed354fc865ebed495aa754dfdc32af726847bc886b23d5124b5ba84",
+          "questions_sha256": "94544250dd1eaad8ea19c3d9df574a21200eec9763a25867e0d05aba9666c273",
+          "model_provenance": {
+            "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source": "existing ModelScope cache verified against official Hugging Face blobs",
+            "reference": "https://huggingface.co/api/models/Qwen/Qwen2.5-VL-3B-Instruct?blobs=true",
+            "status": "verified_cached",
+            "hashes": {
+              "model-00001-of-00002.safetensors": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8",
+              "model-00002-of-00002.safetensors": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4",
+              "config.json": "0ae1866f05ab0153ad293bdc92bb1b842c4d95b1",
+              "generation_config.json": "1dfafa23e24b68b694722c6211e7da36730e9917",
+              "preprocessor_config.json": "7f3b746825e5eef53ed8ed57a91df9e86ee62c0a",
+              "tokenizer_config.json": "91684ea3dc135a7d815e2c932054ce88c1aab41f",
+              "tokenizer.json": "443909a61d429dff23010e5bddd28ff530edda00",
+              "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569",
+              "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+              "chat_template.json": "732bd68bc5427d1fb6c06a59b3bf2456b2155d24",
+              "model.safetensors.index.json": "7a3ec4f48662e38593f8cab48fe12a4f28003aba"
+            }
+          },
+          "torch": "2.7.1+cu128",
+          "transformers": "4.50.0",
+          "processor": {
+            "processor_class": "Qwen2_5_VLProcessor"
+          },
+          "cuda": "12.8",
+          "gpu": "NVIDIA H200 NVL",
+          "torch_dtype": "bfloat16",
+          "seed": 42,
+          "image_token_id": 151655,
+          "spatial_merge_size": 2,
+          "generation": {
+            "max_new_tokens": 20,
+            "do_sample": false
+          },
+          "localization_forward_calls": 0,
+          "isolation": {
+            "landlock_abi": 6,
+            "ground_truth_read_probes": [
+              {
+                "file": "ground_truth.jsonl",
+                "result": "PermissionError"
+              },
+              {
+                "file": "ground_truth.jsonl",
+                "result": "PermissionError"
+              },
+              {
+                "file": "val.json",
+                "result": "PermissionError"
+              }
+            ]
+          }
+        },
+        "isolation": {
+          "landlock_abi": 6,
+          "ground_truth_read_probes": [
+            {
+              "file": "ground_truth.jsonl",
+              "result": "PermissionError"
+            },
+            {
+              "file": "ground_truth.jsonl",
+              "result": "PermissionError"
+            },
+            {
+              "file": "val.json",
+              "result": "PermissionError"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

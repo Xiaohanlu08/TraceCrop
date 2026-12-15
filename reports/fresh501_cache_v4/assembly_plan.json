@@ -1,0 +1,23 @@
+{
+  "reason": "resource scheduling only; no correctness-based selection or stopping",
+  "frozen_config_sha256": "38d10f30a57abef125d2f3fee3dbb4a416ef31fadc433b59ff6c04ff09efcc6a",
+  "original_questions_sha256": "89266847214a7dab8f460732e5e292ad1f9e52460a14814c12434357aa87d177",
+  "preserved_prefix_samples": 240,
+  "preserved_prefix_predictions_sha256": "fec17a719775a6ca8c9412cc131a4f25b1207736f22b6eb2f087953853de8cb9",
+  "shard_samples": [
+    87,
+    87,
+    87
+  ],
+  "shard_question_sha256": [
+    "7814f0a1d691671bbf9399eb715f5a1d1e36d7aebe25124ef7143fc9bb5c39d7",
+    "14707f79301789e8119a3b516641a82e021789277aa08308d586bd815d6f0f79",
+    "3fed2e6706f99b1f031a5ac940b5d1685e41fe335362baffa48369e90d5cbe88"
+  ],
+  "gpus": [
+    0,
+    3,
+    4
+  ],
+  "original_partial_source": "fresh501_cache_v4"
+}

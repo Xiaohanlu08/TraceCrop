@@ -1,0 +1,7 @@
+{
+  "phase":"fresh-independent-fixed-baseline",
+  "methods":[
+    {"name":"direct","kind":"direct"},
+    {"name":"vicrop","kind":"baseline"}
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "samples": 81,
+  "status": "passed",
+  "attention_finite": true,
+  "crop_budgets_matched": true,
+  "runner_sha256": "c26d18b28d4e0eed04ef2c17fb07af3cf66a09545370a59fbe05dafdc177e1dd",
+  "config": {
+    "phase": "development-question-readout-v2",
+    "layers": [
+      17,
+      21,
+      22,
+      24,
+      28,
+      34
+    ],
+    "fusion_layers": [
+      17,
+      21,
+      24,
+      28
+    ],
+    "methods": [
+      {
+        "name": "direct",
+        "kind": "direct"
+      },
+      {
+        "name": "vicrop",
+        "kind": "baseline"
+      },
+      {
+        "name": "q_last22",
+        "kind": "question",
+        "readout": "last",
+        "layer": 22
+      },
+      {
+        "name": "q_mean22",
+        "kind": "question",
+        "readout": "mean",
+        "layer": 22
+      },
+      {
+        "name": "q_last34",
+        "kind": "question",
+        "readout": "last",
+        "layer": 34
+      },
+      {
+        "name": "q_mean34",
+        "kind": "question",
+        "readout": "mean",
+        "layer": 34
+      },
+      {
+        "name": "q_fusion",
+        "kind": "question",
+        "readout": "mean"
+      },
+      {
+        "name": "multi22",
+        "kind": "multi",
+        "readout": "baseline"
+      },
+      {
+        "name": "multi_qmean22",
+        "kind": "multi",
+        "readout": "mean",
+        "layer": 22
+      },
+      {
+        "name": "highres_padded",
+        "kind": "highres"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "phase": "frozen-confirmation-v2",
+  "layers": [
+    17,
+    21,
+    22,
+    24,
+    28,
+    34
+  ],
+  "fusion_layers": [
+    17,
+    21,
+    24,
+    28
+  ],
+  "dev_selection_sha256": "bd9fc21f6525f1fec177652d8f7461dab99ee015f310a5766fa0dc3cec5ae308",
+  "methods": [
+    {
+      "name": "direct",
+      "kind": "direct"
+    },
+    {
+      "name": "vicrop",
+      "kind": "baseline"
+    },
+    {
+      "name": "random_padded",
+      "kind": "random"
+    },
+    {
+      "name": "highres_padded",
+      "kind": "highres"
+    },
+    {
+      "name": "selected",
+      "kind": "question",
+      "readout": "last",
+      "layer": 34
+    }
+  ]
+}

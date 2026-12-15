@@ -1,0 +1,11 @@
+{
+  "comparison_only": true,
+  "baseline_origin": "final_v4_cache_completed",
+  "fresh_method_origin": "final_v4_budget_completed",
+  "baseline_predictions_sha256": "1585d79c06d9528a62e2fc3793f7db772853ed530783a6ee252d20883c051d36",
+  "fresh_predictions_sha256": "0163cd3b57f8b43c0ceac7a44e27cd889b3bb09c3a506f6ae75a23ef94c1a9df",
+  "native_view_tokens_match": true,
+  "cumulative_visual_budget_not_exceeded": true,
+  "primary_analysis_location": "final_v4_cache_completed/scores.json",
+  "secondary_comparisons_exploratory": true
+}

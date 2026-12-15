@@ -1,0 +1,149 @@
+{
+  "independent_isolated_sources": [
+    {
+      "source": "final_v4_cache_shard0",
+      "predictions_sha256": "29d69d92e66ac5592ad876098745354fe8811d6f908d2bd01f442f08c48e3211",
+      "isolation": {
+        "landlock_abi": 6,
+        "ground_truth_read_probes": [
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "val.json",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          }
+        ]
+      }
+    },
+    {
+      "source": "final_v4_cache_shard1",
+      "predictions_sha256": "5ebf368d5c7b91c40d45d72de45459361151a0fd328a26432e282d8619e96e84",
+      "isolation": {
+        "landlock_abi": 6,
+        "ground_truth_read_probes": [
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "val.json",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          }
+        ]
+      }
+    },
+    {
+      "source": "final_v4_cache_shard2",
+      "predictions_sha256": "edd810156858256bdad97bcdc48c9cc1190e635b76773438d3a3888923e46691",
+      "isolation": {
+        "landlock_abi": 6,
+        "ground_truth_read_probes": [
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "val.json",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          }
+        ]
+      }
+    },
+    {
+      "source": "final_v4_cache_shard3",
+      "predictions_sha256": "620f121ddaaddadffcb73f0e1c377887e67b07bc1cfdebf2dd17fa2ccbbbf60f",
+      "isolation": {
+        "landlock_abi": 6,
+        "ground_truth_read_probes": [
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "val.json",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          }
+        ]
+      }
+    },
+    {
+      "source": "final_v4_cache_shard4",
+      "predictions_sha256": "74702d269a52f9e6484b99210141951e04e0d6cfcfc1b5ac1b00ca9fd59e4bea",
+      "isolation": {
+        "landlock_abi": 6,
+        "ground_truth_read_probes": [
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "val.json",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          }
+        ]
+      }
+    }
+  ]
+}

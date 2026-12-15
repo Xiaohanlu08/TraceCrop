@@ -1,0 +1,9 @@
+{
+  "phase":"development-cache-allocation-v4",
+  "methods":[
+    {"name":"vicrop","kind":"baseline"},
+    {"name":"cache_native","kind":"cache_native"},
+    {"name":"cache_adaptive","kind":"cache_adaptive"},
+    {"name":"cache_fixed","kind":"cache_fixed"}
+  ]
+}

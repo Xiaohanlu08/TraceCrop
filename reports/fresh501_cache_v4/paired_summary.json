@@ -1,0 +1,21 @@
+{
+  "samples": 501,
+  "image_groups": 323,
+  "contrast": "selected minus vicrop",
+  "delta_pp": 4.930139720558882,
+  "cluster_bootstrap_95_percent_pp": [
+    1.9688109161793372,
+    7.818532818532818
+  ],
+  "family_size": 1,
+  "familywise_interval_level_percent": 95.0,
+  "familywise_cluster_bootstrap_percent_pp": [
+    1.9753086419753085,
+    7.818532818532818
+  ],
+  "soft_score_increased": 60,
+  "soft_score_decreased": 33,
+  "soft_score_unchanged": 408,
+  "zero_to_positive": 46,
+  "positive_to_zero": 24
+}

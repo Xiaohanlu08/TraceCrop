@@ -19,6 +19,8 @@ parser.add_argument("--upstream",required=True)
 parser.add_argument("--output",required=True)
 parser.add_argument("--deny-probe",required=True,action="append")
 parser.add_argument("--cuda-probe-only",action="store_true")
+parser.add_argument("--runner",choices=["smoke","research","research_v2","budget_direct","cache_parity_probe","cached_research","direct_native"],default="smoke")
+parser.add_argument("--config")
 args=parser.parse_args()
 if sys.platform!="linux":
     raise RuntimeError("Landlock inference requires Linux")
@@ -35,6 +37,14 @@ images={Path(r["image_path"]).resolve() for r in rows}
 assert all(p.is_file() for p in images)
 read_paths={Path(p).resolve() for p in ["/usr","/lib","/lib64","/etc","/proc","/sys",sys.base_prefix] if Path(p).exists()}
 read_paths|={root/"scripts",root/".venv",root/"verified_model.json",questions,model,upstream}|images
+list_only_paths=set()
+if args.runner.startswith("research") or args.runner=="cached_research":
+    assert args.config,"Research runner needs a frozen configuration"
+    read_paths|={root/"tracecrop",Path(args.config).resolve()}
+    list_only_paths.add(root)  # package discovery, without permitting file reads
+if args.runner=="cache_parity_probe":
+    read_paths.add(root/"tracecrop")
+    list_only_paths.add(root)
 output.mkdir(parents=True)
 # CUDA names its worker threads through /proc/self/task/<tid>/comm.
 write_paths={output,Path("/tmp"),Path("/dev"),Path("/proc/self/task").resolve()}
@@ -56,8 +66,8 @@ def checked(value):
 attr=Ruleset(handled)
 fd=checked(libc.syscall(444,ctypes.byref(attr),ctypes.sizeof(attr),0))
 try:
-    for path in sorted(read_paths|write_paths,key=str):
-        allowed=handled if path in write_paths else (1|4|8)
+    for path in sorted(read_paths|write_paths|list_only_paths,key=str):
+        allowed=handled if path in write_paths else 8 if path in list_only_paths else (1|4|8)
         if path.is_file():
             allowed &= (1|2|4|16384)
         path_fd=os.open(path,os.O_PATH|os.O_CLOEXEC)
@@ -90,6 +100,9 @@ if args.cuda_probe_only:
     torch.cuda.init()
     print("CUDA initialization under Landlock succeeded",flush=True)
     sys.exit(0)
-sys.argv=[str(root/"scripts/smoke.py"),"--questions",str(questions),"--model",str(model),
+runner=root/("scripts/"+args.runner+".py")
+sys.argv=[str(runner),"--questions",str(questions),"--model",str(model),
     "--upstream",str(upstream),"--output",str(output),"--precreated-isolated-output"]
-runpy.run_path(str(root/"scripts/smoke.py"),run_name="__main__")
+if args.config:
+    sys.argv.extend(["--config",str(Path(args.config).resolve())])
+runpy.run_path(str(runner),run_name="__main__")

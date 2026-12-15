@@ -1,0 +1,11 @@
+{
+  "comparison_only": true,
+  "baseline_origin": "fresh501_cache_v4_completed",
+  "fresh_method_origin": "fresh501_budget_v4",
+  "baseline_predictions_sha256": "a1fc647c952fe0ec159f01a16375df9caa9ff4ecc71c237c62eef96e50bbc9b2",
+  "fresh_predictions_sha256": "98e87201e222305d8d5f25a29c0a732e100e118a242444a06150c96b3201eff9",
+  "native_view_tokens_match": true,
+  "cumulative_visual_budget_not_exceeded": true,
+  "primary_analysis_location": "fresh501_cache_v4_completed/scores.json",
+  "secondary_comparisons_exploratory": true
+}

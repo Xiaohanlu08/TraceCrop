@@ -1,0 +1,108 @@
+{
+  "independent_isolated_sources": [
+    {
+      "source": "fresh501_cache_v4",
+      "predictions_sha256": "fec17a719775a6ca8c9412cc131a4f25b1207736f22b6eb2f087953853de8cb9",
+      "samples": 240,
+      "isolation": {
+        "landlock_abi": 6,
+        "ground_truth_read_probes": [
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "val.json",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          }
+        ]
+      }
+    },
+    {
+      "source": "fresh501_cache_v4_shard0",
+      "predictions_sha256": "5024b39b11eaa442148321e937630d3ede6f7d8392ccf8dc3015a053c8dc238f",
+      "samples": 87,
+      "isolation": {
+        "landlock_abi": 6,
+        "ground_truth_read_probes": [
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "val.json",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          }
+        ]
+      }
+    },
+    {
+      "source": "fresh501_cache_v4_shard1",
+      "predictions_sha256": "c8e548c30434e52e4ba86360cd61f0f59d0b398814926c81bf7b9ff56a923314",
+      "samples": 87,
+      "isolation": {
+        "landlock_abi": 6,
+        "ground_truth_read_probes": [
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "val.json",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          }
+        ]
+      }
+    },
+    {
+      "source": "fresh501_cache_v4_shard2",
+      "predictions_sha256": "d9c8f605111941c6e50940486f3b3af780f0abc0551af562408f01baf4035b00",
+      "samples": 87,
+      "isolation": {
+        "landlock_abi": 6,
+        "ground_truth_read_probes": [
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "val.json",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          },
+          {
+            "file": "ground_truth.jsonl",
+            "result": "PermissionError"
+          }
+        ]
+      }
+    }
+  ]
+}

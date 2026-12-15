@@ -1,0 +1,10 @@
+{
+  "phase":"development-only-crop-causality-audit",
+  "purpose":"Separate high-resolution global evidence from localized crop evidence; no change to frozen V4 confirmation",
+  "methods":[
+    {"name":"vicrop","kind":"baseline"},
+    {"name":"cache_fixed","kind":"cache_fixed"},
+    {"name":"cache_blank","kind":"cache_fixed_blank"},
+    {"name":"cache_counterfactual","kind":"cache_fixed_counterfactual"}
+  ]
+}
