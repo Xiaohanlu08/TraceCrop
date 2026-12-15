@@ -1,0 +1,342 @@
+[
+  {
+    "sample_id": "37213",
+    "question": "what prize did this book win?",
+    "predictions": {
+      "vicrop": {
+        "answer": "pulitzer prize",
+        "bbox": [
+          111,
+          49,
+          335,
+          273
+        ],
+        "native_visual_tokens": 228,
+        "final_visual_tokens": 292,
+        "standalone_prefill_visual_tokens": 748,
+        "standalone_forward_calls": 7,
+        "generation_cost": {
+          "calls": 7,
+          "visual_tokens": 748,
+          "seconds": 1.0935715921223164
+        }
+      },
+      "cache_native": {
+        "answer": "Pulitzer Prize",
+        "bbox": [
+          111,
+          49,
+          335,
+          273
+        ],
+        "native_visual_tokens": 228,
+        "final_visual_tokens": 292,
+        "standalone_prefill_visual_tokens": 292,
+        "standalone_forward_calls": 7,
+        "generation_cost": {
+          "calls": 7,
+          "visual_tokens": 292,
+          "seconds": 1.221236139535904
+        }
+      },
+      "cache_adaptive": {
+        "answer": "pulitzer",
+        "bbox": [
+          118,
+          113,
+          342,
+          337
+        ],
+        "native_visual_tokens": 228,
+        "final_visual_tokens": 464,
+        "standalone_prefill_visual_tokens": 464,
+        "standalone_forward_calls": 6,
+        "generation_cost": {
+          "calls": 6,
+          "visual_tokens": 464,
+          "seconds": 1.2690700609236956
+        }
+      },
+      "cache_fixed": {
+        "answer": "pulitzer",
+        "bbox": [
+          89,
+          58,
+          313,
+          282
+        ],
+        "native_visual_tokens": 228,
+        "final_visual_tokens": 664,
+        "standalone_prefill_visual_tokens": 664,
+        "standalone_forward_calls": 6,
+        "generation_cost": {
+          "calls": 6,
+          "visual_tokens": 664,
+          "seconds": 1.3601048309355974
+        }
+      }
+    },
+    "scores": {
+      "vicrop": 1.0,
+      "cache_native": 1.0,
+      "cache_adaptive": 0.3,
+      "cache_fixed": 0.3
+    },
+    "selection": "two largest development losses and two largest development wins; ties by sample ID"
+  },
+  {
+    "sample_id": "38228",
+    "question": "what number does lopez wear?",
+    "predictions": {
+      "vicrop": {
+        "answer": "24",
+        "bbox": [
+          265,
+          316,
+          489,
+          540
+        ],
+        "native_visual_tokens": 228,
+        "final_visual_tokens": 292,
+        "standalone_prefill_visual_tokens": 748,
+        "standalone_forward_calls": 5,
+        "generation_cost": {
+          "calls": 5,
+          "visual_tokens": 748,
+          "seconds": 0.9252300765365362
+        }
+      },
+      "cache_native": {
+        "answer": "24",
+        "bbox": [
+          265,
+          316,
+          489,
+          540
+        ],
+        "native_visual_tokens": 228,
+        "final_visual_tokens": 292,
+        "standalone_prefill_visual_tokens": 292,
+        "standalone_forward_calls": 5,
+        "generation_cost": {
+          "calls": 5,
+          "visual_tokens": 292,
+          "seconds": 1.0810065660625696
+        }
+      },
+      "cache_adaptive": {
+        "answer": "14",
+        "bbox": [
+          315.0,
+          336.0,
+          627.0,
+          648.0
+        ],
+        "native_visual_tokens": 228,
+        "final_visual_tokens": 521,
+        "standalone_prefill_visual_tokens": 521,
+        "standalone_forward_calls": 5,
+        "generation_cost": {
+          "calls": 5,
+          "visual_tokens": 521,
+          "seconds": 1.1906183399260044
+        }
+      },
+      "cache_fixed": {
+        "answer": "14",
+        "bbox": [
+          400,
+          333,
+          624,
+          557
+        ],
+        "native_visual_tokens": 228,
+        "final_visual_tokens": 664,
+        "standalone_prefill_visual_tokens": 664,
+        "standalone_forward_calls": 5,
+        "generation_cost": {
+          "calls": 5,
+          "visual_tokens": 664,
+          "seconds": 1.2668738160282373
+        }
+      }
+    },
+    "scores": {
+      "vicrop": 1.0,
+      "cache_native": 1.0,
+      "cache_adaptive": 0.3,
+      "cache_fixed": 0.3
+    },
+    "selection": "two largest development losses and two largest development wins; ties by sample ID"
+  },
+  {
+    "sample_id": "36786",
+    "question": "what is the number in the small box on the watch face?",
+    "predictions": {
+      "vicrop": {
+        "answer": "2",
+        "bbox": [
+          800,
+          197,
+          1024,
+          421
+        ],
+        "native_visual_tokens": 247,
+        "final_visual_tokens": 311,
+        "standalone_prefill_visual_tokens": 805,
+        "standalone_forward_calls": 4,
+        "generation_cost": {
+          "calls": 4,
+          "visual_tokens": 805,
+          "seconds": 0.5819645170122385
+        }
+      },
+      "cache_native": {
+        "answer": "2",
+        "bbox": [
+          800,
+          197,
+          1024,
+          421
+        ],
+        "native_visual_tokens": 247,
+        "final_visual_tokens": 311,
+        "standalone_prefill_visual_tokens": 311,
+        "standalone_forward_calls": 4,
+        "generation_cost": {
+          "calls": 4,
+          "visual_tokens": 311,
+          "seconds": 0.5709092319011688
+        }
+      },
+      "cache_adaptive": {
+        "answer": "02",
+        "bbox": [
+          656,
+          315,
+          880,
+          539
+        ],
+        "native_visual_tokens": 247,
+        "final_visual_tokens": 532,
+        "standalone_prefill_visual_tokens": 532,
+        "standalone_forward_calls": 5,
+        "generation_cost": {
+          "calls": 5,
+          "visual_tokens": 532,
+          "seconds": 0.7159039434045553
+        }
+      },
+      "cache_fixed": {
+        "answer": "02",
+        "bbox": [
+          778,
+          463,
+          1002,
+          687
+        ],
+        "native_visual_tokens": 247,
+        "final_visual_tokens": 715,
+        "standalone_prefill_visual_tokens": 715,
+        "standalone_forward_calls": 5,
+        "generation_cost": {
+          "calls": 5,
+          "visual_tokens": 715,
+          "seconds": 0.8502847142517567
+        }
+      }
+    },
+    "scores": {
+      "vicrop": 0.0,
+      "cache_native": 0.0,
+      "cache_adaptive": 1.0,
+      "cache_fixed": 1.0
+    },
+    "selection": "two largest development losses and two largest development wins; ties by sample ID"
+  },
+  {
+    "sample_id": "38470",
+    "question": "what is this?",
+    "predictions": {
+      "vicrop": {
+        "answer": "cranbourne mansions",
+        "bbox": [
+          271,
+          265,
+          495,
+          489
+        ],
+        "native_visual_tokens": 247,
+        "final_visual_tokens": 311,
+        "standalone_prefill_visual_tokens": 805,
+        "standalone_forward_calls": 7,
+        "generation_cost": {
+          "calls": 7,
+          "visual_tokens": 805,
+          "seconds": 1.1391348950564861
+        }
+      },
+      "cache_native": {
+        "answer": "cranbourne mansions",
+        "bbox": [
+          271,
+          265,
+          495,
+          489
+        ],
+        "native_visual_tokens": 247,
+        "final_visual_tokens": 311,
+        "standalone_prefill_visual_tokens": 311,
+        "standalone_forward_calls": 7,
+        "generation_cost": {
+          "calls": 7,
+          "visual_tokens": 311,
+          "seconds": 1.3344472330063581
+        }
+      },
+      "cache_adaptive": {
+        "answer": "cranbourne mansions",
+        "bbox": [
+          224,
+          262,
+          448,
+          486
+        ],
+        "native_visual_tokens": 247,
+        "final_visual_tokens": 532,
+        "standalone_prefill_visual_tokens": 532,
+        "standalone_forward_calls": 7,
+        "generation_cost": {
+          "calls": 7,
+          "visual_tokens": 532,
+          "seconds": 1.425633916631341
+        }
+      },
+      "cache_fixed": {
+        "answer": "cranbourn mansions",
+        "bbox": [
+          227,
+          284,
+          451,
+          508
+        ],
+        "native_visual_tokens": 247,
+        "final_visual_tokens": 715,
+        "standalone_prefill_visual_tokens": 715,
+        "standalone_forward_calls": 8,
+        "generation_cost": {
+          "calls": 8,
+          "visual_tokens": 715,
+          "seconds": 2.742237616330385
+        }
+      }
+    },
+    "scores": {
+      "vicrop": 0.0,
+      "cache_native": 0.0,
+      "cache_adaptive": 0.0,
+      "cache_fixed": 1.0
+    },
+    "selection": "two largest development losses and two largest development wins; ties by sample ID"
+  }
+]

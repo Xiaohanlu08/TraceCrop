@@ -22,4 +22,10 @@ Global-prefix KV reuse is implemented as a separate candidate. A 100-question di
 
 The development comparison includes native-resolution caching, adaptive crop with increased global budget, and a fixed small crop with increased global budget. Actual visual prefill is asserted at no more than 3N per candidate. A new 501-question set excludes all previously cached and first fresh-validation image IDs; candidates must be frozen before its inference. No performance on that set is available here.
 
+Completed dev81 scores: original 83.8272, cache-native 83.8272, cache-adaptive 83.3333, cache-fixed 86.5432. Cache-fixed was frozen before fresh inference. It averages 1.954s method wall time versus original 1.319s, so fewer visual tokens have not translated into faster execution. A CPU reconstruction of dense LLM prefill attention work is being recorded separately.
+
+Inspection of development wins and losses exposed a correct answer with a blank localized region. The higher-resolution global image remains visible, so this is not evidence that the crop located the answer. Development-only blank and opposite-location crop interventions are running at the same visual budget; they do not alter the frozen independent candidate.
+
+Fresh confirmation scheduling retains the first 240 complete predictions and their unmodified source directory. The unfinished suffix is split into three fixed 87-question shards on available GPUs; no correctness scores were used to schedule. A separate assembled output validates exactly the frozen 501 IDs once, identical runner/module/configuration hashes and each subprocess's isolation proof before scoring. The interrupted original controller and unfinished trace remain preserved.
+
 The model's inherited generation configuration includes repetition_penalty=1.05. Both normal generate and cached greedy decoding apply it, with deterministic generation and max_new_tokens=20. Full generation configuration is saved by the cache runner. An initial cache probe rejected an incorrect assumption that the inherited penalty was 1; that failed run is retained.
