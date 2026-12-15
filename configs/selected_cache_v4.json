@@ -1,0 +1,31 @@
+{
+  "phase": "fresh-cache-confirmation-v4",
+  "methods": [
+    {
+      "name": "vicrop",
+      "kind": "baseline"
+    },
+    {
+      "name": "selected",
+      "kind": "cache_fixed"
+    },
+    {
+      "name": "cache_native",
+      "kind": "cache_native"
+    }
+  ],
+  "primary_comparison": "selected vs original vicrop; cache_native is a diagnostic ablation",
+  "selection": "highest dev81 VQA among three cache allocations; deterministic listed order for ties",
+  "selected_kind": "cache_fixed",
+  "dev_accuracy_percent": {
+    "vicrop": 83.82716049382715,
+    "cache_native": 83.82716049382715,
+    "cache_adaptive": 83.33333333333334,
+    "cache_fixed": 86.54320987654322
+  },
+  "dev_scores_sha256": "0ddd0bf22ebab64d6dfecb0d21396b5b6c8b6975064f31eafbb212b5998f619d",
+  "dev_predictions_sha256": "5079674b7d5653c1e5d349977fa77b4127c47425e35a0a42a9c5d13cd2734cd4",
+  "fresh_selection_sha256": "4d570e1aa4790c051e554c6cc096580fdff73d1fb10b3e7222cd78c3322a473b",
+  "runner_sha256": "bedbbc5c47a4f856fea63fe50c85eb9444948d5da1a0f656e002e1ae9a8dca80",
+  "cache_module_sha256": "5d95710146851b34918cd83ddf332af1460a9a0fd235578cb3c1942cea0defd4"
+}
