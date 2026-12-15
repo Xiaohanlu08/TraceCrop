@@ -1,0 +1,15 @@
+{
+  "samples": 100,
+  "compared_fields": [
+    "direct",
+    "vicrop",
+    "random_crop",
+    "bbox",
+    "random_bbox",
+    "final_visual_tokens",
+    "status"
+  ],
+  "changed_fields": [],
+  "max_attention_absolute_difference": 0.0,
+  "note": "timing and peak allocation are independently measured and intentionally not required to match"
+}

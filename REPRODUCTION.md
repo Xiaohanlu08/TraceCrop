@@ -1,6 +1,6 @@
 # TraceCrop 复现记录
 
-日期：2026-12-15（Asia/Shanghai）。状态：Qwen 单图推理、三组最小对照与黑图消融已实际完成；标准 Benchmark 复现尚未完成。
+日期：2026-12-15（Asia/Shanghai）。状态：Qwen 单图、最小对照、官方标注固定 100 条初评与 OS 隔离重跑完成；完整 Benchmark 复现尚未完成。
 
 - 新工作区最初为空 Git 仓库，无 commit、remote 和已有代码；未覆盖用户修改。
 - 官方源码已克隆并 detached 固定至 `a64c5d5a0ece793a2f7dc96e926d283a199033c1`。
@@ -21,5 +21,7 @@
 
 首轮 4.54.0 fast-processor 合成图运行也保留在服务器，仅作兼容性探索，不与 4.50.0 主结果混合。
 
-结果与开销见 [SMOKE_REPORT.md](reports/SMOKE_REPORT.md)。当前只完成工程 smoke；待办包括独立官方 TextVQA 样本/10 人答案与标准评分、100–500 固定样本、OS 级标签不可访问约束、反事实 Crop 与其他可信性测试、并发分片/安全断点。上述门槛通过前不实现研究创新。
+随后已下载官方 TextVQA 0.5.1 val 标注，从现有可用图像对应的 851 条问题中固定抽取 100 条，使用原问题、10 人答案与 MMF 标准 VQA 参考评分。独立评分与作者评分本批 300 个分数一致。首轮与 Landlock 隔离轮分别真实运行 100 条，答案、框、Token、Attention Map 完全一致；隔离轮实际拒绝三类标签/标注文件读取。另有 3 条隔离合成图验证。
+
+结果与限制见 [SMOKE_REPORT.md](reports/SMOKE_REPORT.md) 和 [OFFICIAL_TEXTVQA100.md](reports/OFFICIAL_TEXTVQA100.md)。源码哈希、模型身份、每轮 manifest 和完整原始 trace 都保留。待办包括严格累计预算匹配、反事实 Crop 与其他可信性测试、独立开发/最终测试划分与更大规模评测、并发分片/安全断点。上述审计未完成前不实现研究创新。
 

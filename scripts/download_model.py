@@ -8,6 +8,8 @@ root = Path(__file__).resolve().parents[1]
 endpoint = os.environ.get("HF_ENDPOINT", "https://huggingface.co")
 model = "Qwen/Qwen2.5-VL-3B-Instruct"
 revision = os.environ.get("TRACECROP_MODEL_REVISION")
+if not revision and (root/"upstream.lock.json").exists():
+    revision = json.loads((root/"upstream.lock.json").read_text())["model_revision"]
 if not revision:
     revision = HfApi(endpoint=endpoint).model_info(model).sha
 target = root / "models" / "Qwen2.5-VL-3B-Instruct"
