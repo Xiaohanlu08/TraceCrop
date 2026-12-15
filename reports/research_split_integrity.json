@@ -1,6 +1,8 @@
 {
   "status": "passed",
   "cross_split_content_overlap": 0,
+  "prior_image_content_overlap": 0,
+  "previously_inspected_unique_contents": 113,
   "splits": {
     "dev": {
       "questions": 81,

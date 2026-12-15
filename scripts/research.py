@@ -67,7 +67,7 @@ def main():
         return {"seconds":time.perf_counter()-before[0],**{key:stats[key]-before[1][key] for key in stats}}
     def prepare(images,prompt,max_pixels=256*784):
         messages=[{"role":"user","content":[
-            *[{"type":"image","image":"data:image;base64,"+encode_base64(im)} for im in images],
+            *[{"type":"image","image":"data:image;base64,"+(global_image64 if im is image else encode_base64(im))} for im in images],
             {"type":"text","text":prompt}]}]
         previous=processor.image_processor.size["longest_edge"]
         processor.image_processor.size["longest_edge"]=max_pixels
@@ -97,6 +97,7 @@ def main():
         trace.mkdir()
         predictions={}
         image=Image.open(row["image_path"]).convert("RGB")
+        global_image64=encode_base64(image)  # identical bytes reused across candidates
         prompt=row["question"]+" Answer the question using a single word or phrase."
         torch.cuda.reset_peak_memory_stats()
         try:

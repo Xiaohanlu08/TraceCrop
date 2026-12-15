@@ -1,0 +1,54 @@
+{
+  "samples": 369,
+  "status": "passed",
+  "attention_finite": true,
+  "crop_budgets_matched": true,
+  "runner_sha256": "9433e83bc58fd86bcb6430905305958070af94b61b5ac3f1016c141c2814e508",
+  "config": {
+    "phase": "frozen-holdout-v1",
+    "layers": [
+      17,
+      21,
+      22,
+      24,
+      28,
+      31,
+      34
+    ],
+    "fusion_layers": [
+      17,
+      21,
+      24,
+      28
+    ],
+    "dev_selection_sha256": "16622563494cb905dd48ebbf9e28c2262a0622a761f33d6890f84a0b8ec12228",
+    "methods": [
+      {
+        "name": "direct",
+        "kind": "direct"
+      },
+      {
+        "name": "vicrop",
+        "kind": "baseline"
+      },
+      {
+        "name": "random_padded",
+        "kind": "random"
+      },
+      {
+        "name": "highres_padded",
+        "kind": "highres"
+      },
+      {
+        "name": "selected",
+        "kind": "route",
+        "threshold": 0.7,
+        "crop": {
+          "name": "layer34",
+          "kind": "layer",
+          "layer": 34
+        }
+      }
+    ]
+  }
+}

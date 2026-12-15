@@ -18,6 +18,16 @@ for split in ["dev","holdout","reserve"]:
     details[split]={"questions":len(rows),"unique_image_contents":len(set(seen.values())),"sample_image_hashes":seen}
 for a,b in [("dev","holdout"),("dev","reserve"),("holdout","reserve")]:
     assert not set(details[a]["sample_image_hashes"].values()) & set(details[b]["sample_image_hashes"].values()),(a,b)
-result={"status":"passed","cross_split_content_overlap":0,"splits":details}
+prior_hashes=set()
+for filename in sys.argv[2:]:
+    for line in Path(filename).read_text().splitlines():
+        path=Path(json.loads(line)["image_path"])
+        if str(path) not in hashes:
+            hashes[str(path)]=hashlib.sha256(path.read_bytes()).hexdigest()
+        prior_hashes.add(hashes[str(path)])
+for split in details.values():
+    assert not prior_hashes & set(split["sample_image_hashes"].values()),"Previously inspected image content leaked into new split"
+result={"status":"passed","cross_split_content_overlap":0,"prior_image_content_overlap":0,
+    "previously_inspected_unique_contents":len(prior_hashes),"splits":details}
 (root/"split_integrity.json").write_text(json.dumps(result,indent=2))
-print(json.dumps({"status":"passed","cross_split_content_overlap":0}))
+print(json.dumps({"status":"passed","cross_split_content_overlap":0,"prior_image_content_overlap":0}))

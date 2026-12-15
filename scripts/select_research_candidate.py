@@ -14,6 +14,7 @@ output.mkdir(parents=True,exist_ok=False)
 manifest=json.loads((run/"manifest.json").read_text())
 assert manifest["config"]["phase"]=="development-only-layer-scan"
 scores=json.loads((run/"scores.json").read_text())
+assert hashlib.sha256((run/"predictions.jsonl").read_bytes()).hexdigest()==scores["predictions_sha256"]
 rows=[json.loads(line) for line in (run/"predictions.jsonl").read_text().splitlines()]
 assert len(rows)==scores["samples"] and scores["failed"]==0
 methods=manifest["config"]["methods"]

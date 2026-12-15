@@ -19,7 +19,7 @@ parser.add_argument("--upstream",required=True)
 parser.add_argument("--output",required=True)
 parser.add_argument("--deny-probe",required=True,action="append")
 parser.add_argument("--cuda-probe-only",action="store_true")
-parser.add_argument("--runner",choices=["smoke","research"],default="smoke")
+parser.add_argument("--runner",choices=["smoke","research","research_v2","budget_direct","cache_parity_probe","cached_research"],default="smoke")
 parser.add_argument("--config")
 args=parser.parse_args()
 if sys.platform!="linux":
@@ -38,10 +38,13 @@ assert all(p.is_file() for p in images)
 read_paths={Path(p).resolve() for p in ["/usr","/lib","/lib64","/etc","/proc","/sys",sys.base_prefix] if Path(p).exists()}
 read_paths|={root/"scripts",root/".venv",root/"verified_model.json",questions,model,upstream}|images
 list_only_paths=set()
-if args.runner=="research":
+if args.runner.startswith("research") or args.runner=="cached_research":
     assert args.config,"Research runner needs a frozen configuration"
     read_paths|={root/"tracecrop",Path(args.config).resolve()}
     list_only_paths.add(root)  # package discovery, without permitting file reads
+if args.runner=="cache_parity_probe":
+    read_paths.add(root/"tracecrop")
+    list_only_paths.add(root)
 output.mkdir(parents=True)
 # CUDA names its worker threads through /proc/self/task/<tid>/comm.
 write_paths={output,Path("/tmp"),Path("/dev"),Path("/proc/self/task").resolve()}

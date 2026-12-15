@@ -1,0 +1,14 @@
+{
+  "phase": "development-only-v2-selection",
+  "winner": {
+    "name": "q_last34",
+    "kind": "question",
+    "readout": "last",
+    "layer": 34
+  },
+  "winner_dev_score": 86.66666666666667,
+  "baseline_dev_score": 83.82716049382715,
+  "dev_predictions_sha256": "66be0ba7e8bc94a0b0c1e6bccb8d4e691b9049369620c032ee97ee7a2e776236",
+  "confirmation_scores_accessed": false,
+  "rule": "highest V2 question/multi candidate by dev soft VQA; ties use fixed config order"
+}

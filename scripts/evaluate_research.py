@@ -10,7 +10,9 @@ import statistics
 parser=argparse.ArgumentParser()
 for key in ["predictions","labels","reference","output"]:
     parser.add_argument("--"+key,required=True)
+parser.add_argument("--family-size",type=int,default=1)
 args=parser.parse_args()
+assert args.family_size>=1
 path=Path(args.predictions)
 rows=[json.loads(line) for line in path.read_text().splitlines()]
 labels=[json.loads(line) for line in Path(args.labels).read_text().splitlines()]
@@ -47,15 +49,20 @@ def interval(values):
         sample=[v for group in rng.choices(indices,k=len(indices)) for v in group]
         means.append(100*sum(values[i] for i in sample)/len(sample))
     means.sort()
-    return [means[124],means[4874]]
+    lo=int(5000*0.05/args.family_size/2)
+    return {"95":[means[124],means[4874]],"97.5":[means[62],means[4937]],
+        "familywise":[means[lo],means[4999-lo]]}
 report={"samples":len(rows),"image_groups":len(groups),"failed":sum(r["status"]!="ok" for r in rows),
     "predictions_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),
     "metric":"MMF standard TextVQA soft VQA; cluster bootstrap by image SHA256",
+    "bonferroni_family_size":args.family_size,"familywise_interval_level_percent":100*(1-0.05/args.family_size),
     "accuracy_percent":{name:100*statistics.mean(values) for name,values in scores.items()},
     "vs_vicrop":{},"costs":{},"per_sample_scores":{}}
 for name in names:
     delta=[a-b for a,b in zip(scores[name],scores["vicrop"])]
-    report["vs_vicrop"][name]={"delta_pp":100*statistics.mean(delta),"cluster_bootstrap_95_percent_pp":interval(delta)}
+    intervals=interval(delta)
+    report["vs_vicrop"][name]={"delta_pp":100*statistics.mean(delta),"cluster_bootstrap_95_percent_pp":intervals["95"],
+        "cluster_bootstrap_97_5_percent_pp":intervals["97.5"],"familywise_cluster_bootstrap_percent_pp":intervals["familywise"]}
     okay=[r["predictions"][name] for r in rows if r["status"]=="ok"]
     report["costs"][name]={key:statistics.mean(r[key] for r in okay) for key in ["final_visual_tokens","standalone_prefill_visual_tokens","standalone_forward_calls"]}
     report["costs"][name]["marginal_generation_seconds"]=statistics.mean(r["generation_cost"]["seconds"] for r in okay)

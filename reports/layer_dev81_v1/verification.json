@@ -1,0 +1,84 @@
+{
+  "samples": 81,
+  "status": "passed",
+  "attention_finite": true,
+  "crop_budgets_matched": true,
+  "runner_sha256": "3f0cb771878775a8c3c5d0b35179ed11da3b91a480f591140e1ffcd98e19e767",
+  "config": {
+    "phase": "development-only-layer-scan",
+    "layers": [
+      17,
+      21,
+      22,
+      24,
+      28,
+      31,
+      34
+    ],
+    "fusion_layers": [
+      17,
+      21,
+      24,
+      28
+    ],
+    "methods": [
+      {
+        "name": "direct",
+        "kind": "direct"
+      },
+      {
+        "name": "vicrop",
+        "kind": "baseline"
+      },
+      {
+        "name": "layer17",
+        "kind": "layer",
+        "layer": 17
+      },
+      {
+        "name": "layer21",
+        "kind": "layer",
+        "layer": 21
+      },
+      {
+        "name": "layer24",
+        "kind": "layer",
+        "layer": 24
+      },
+      {
+        "name": "layer28",
+        "kind": "layer",
+        "layer": 28
+      },
+      {
+        "name": "layer31",
+        "kind": "layer",
+        "layer": 31
+      },
+      {
+        "name": "layer34",
+        "kind": "layer",
+        "layer": 34
+      },
+      {
+        "name": "fusion_mean",
+        "kind": "fusion",
+        "mode": "mean"
+      },
+      {
+        "name": "fusion_median",
+        "kind": "fusion",
+        "mode": "median"
+      },
+      {
+        "name": "entropy_select",
+        "kind": "fusion",
+        "mode": "entropy_select"
+      },
+      {
+        "name": "highres_padded",
+        "kind": "highres"
+      }
+    ]
+  }
+}

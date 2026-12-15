@@ -27,6 +27,15 @@ for i,row in enumerate(rows):
         if method["kind"] in ["direct","highres"]:
             continue
         pred=row["predictions"][name]
+        if method["kind"]=="multi":
+            assert len(pred["bboxes"])==pred["crop_count"]==len(pred["crop_input_sizes"])
+            for j,(box,size) in enumerate(zip(pred["bboxes"],pred["crop_input_sizes"])):
+                assert 0<=box[0]<box[2] and 0<=box[1]<box[3]
+                with Image.open(source/str(i)/(name+"_crop"+str(j)+".png")) as crop:
+                    assert crop.size==tuple(size)
+            tokens.add(pred["final_visual_tokens"])
+            budgets.add(pred["standalone_prefill_visual_tokens"])
+            continue
         if method["kind"]=="route" and pred["bbox"] is None:
             assert pred["route_branch"]=="highres"
             assert pred["token_gap_to_vicrop"]>=0

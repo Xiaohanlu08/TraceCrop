@@ -8,6 +8,8 @@ Traceable Visual Evidence Cropping：可追溯视觉证据裁剪与 Training-Fre
 
 阅读 [复现记录](REPRODUCTION.md)、[审计报告](AUDIT_REPORT.md)、[远程资源流程](docs/REMOTE_COMPUTE.md)、[迭代记录](CHANGELOG.md)。
 
+后续真实迭代见 [独立验证结果](reports/ITERATION_RESULTS.md)。两种注意力候选未通过留出验证；固定全图预算方案在独立 501 条上为 74.91，原始 ViCrop 为 74.57，差异区间跨 0。目前没有证据证明准确率稳定提升，缓存与预算分配仍在开发。
+
 已完成 Qwen2.5-VL-3B 单图、20 条真实图像最小对照与黑图测试，以及 [官方标注固定 100 条评测和隔离重跑](reports/OFFICIAL_TEXTVQA100.md)。100 条 VQA 分数为 Direct 75.0 / ViCrop 79.5 / Random Crop 75.2；小样本增益的置信区间跨 0，不代表已获得稳定提升。
 
 运行使用 `requirements-smoke.txt` 的独立环境，并按 upstream.lock.json 拉取官方源码到 external/mllms_know。先用 `scripts/verify_cached_model.py <model-path>` 验证模型，使用 `scripts/make_synthetic.py` 生成测试图，再运行：

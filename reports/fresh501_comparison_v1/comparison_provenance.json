@@ -1,0 +1,23 @@
+{
+  "comparison_only": true,
+  "methods": [
+    {
+      "name": "direct",
+      "kind": "direct"
+    },
+    {
+      "name": "vicrop",
+      "kind": "baseline"
+    },
+    {
+      "name": "selected",
+      "kind": "budget_direct"
+    }
+  ],
+  "baseline_origin": "fresh501_baseline_v1",
+  "baseline_predictions_sha256": "909c3338238cc7a0863e9d1dfc3674e564c175e0a564dd23d76adc53dc6507e7",
+  "fresh_method_origin": "fresh501_budget_v1",
+  "fresh_predictions_sha256": "6d9bca582963f0d60fad7a98371d65d272be4b0ee76f03ff48dd556f3ae0152b",
+  "native_view_tokens_match": true,
+  "cumulative_visual_budget_not_exceeded": true
+}
