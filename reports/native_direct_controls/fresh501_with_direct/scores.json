@@ -1,0 +1,3634 @@
+{
+  "samples": 501,
+  "image_groups": 323,
+  "failed": 0,
+  "predictions_sha256": "ab828484fa9e3239f10aabdd39bccefd4fb03afe02054c6afc554d82a5c13e27",
+  "metric": "MMF standard TextVQA soft VQA; cluster bootstrap by image SHA256",
+  "bonferroni_family_size": 2,
+  "familywise_interval_level_percent": 97.5,
+  "accuracy_percent": {
+    "vicrop": 72.01596806387226,
+    "cache_v4": 76.94610778443113,
+    "cache_native": 72.67465069860279,
+    "selected": 76.48702594810379,
+    "direct": 64.87025948103793
+  },
+  "vs_vicrop": {
+    "vicrop": {
+      "delta_pp": 0.0,
+      "cluster_bootstrap_95_percent_pp": [
+        0.0,
+        0.0
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        0.0,
+        0.0
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "cache_v4": {
+      "delta_pp": 4.930139720558882,
+      "cluster_bootstrap_95_percent_pp": [
+        1.9688109161793375,
+        7.818532818532819
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        1.6082474226804127,
+        8.266129032258064
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        1.6082474226804127,
+        8.266129032258064
+      ]
+    },
+    "cache_native": {
+      "delta_pp": 0.6586826347305389,
+      "cluster_bootstrap_95_percent_pp": [
+        -0.5736137667304015,
+        1.8813905930470345
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        -0.7302231237322514,
+        2.0758483033932134
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        -0.7302231237322514,
+        2.0758483033932134
+      ]
+    },
+    "selected": {
+      "delta_pp": 4.471057884231537,
+      "cluster_bootstrap_95_percent_pp": [
+        1.3772455089820357,
+        7.627450980392157
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        0.9922178988326859,
+        8.058823529411766
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        0.9922178988326859,
+        8.058823529411766
+      ]
+    },
+    "direct": {
+      "delta_pp": -7.145708582834331,
+      "cluster_bootstrap_95_percent_pp": [
+        -10.44,
+        -3.9393939393939403
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        -10.969696969696972,
+        -3.4081632653061225
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        -10.969696969696972,
+        -3.4081632653061225
+      ]
+    }
+  },
+  "costs": {
+    "vicrop": {
+      "final_visual_tokens": 307.7145708582834,
+      "standalone_prefill_visual_tokens": 779.4790419161677,
+      "standalone_forward_calls": 5.7684630738522955,
+      "marginal_generation_seconds": 1.1867635368877008
+    },
+    "cache_v4": {
+      "final_visual_tokens": 681.5668662674651,
+      "standalone_prefill_visual_tokens": 681.5668662674651,
+      "standalone_forward_calls": 5.580838323353293,
+      "marginal_generation_seconds": 1.6455600393040035
+    },
+    "cache_native": {
+      "final_visual_tokens": 306.85828343313375,
+      "standalone_prefill_visual_tokens": 306.85828343313375,
+      "standalone_forward_calls": 5.746506986027944,
+      "marginal_generation_seconds": 1.4329067513406157
+    },
+    "selected": {
+      "final_visual_tokens": 686.437125748503,
+      "standalone_prefill_visual_tokens": 686.437125748503,
+      "standalone_forward_calls": 3.604790419161677,
+      "marginal_generation_seconds": 0.23755639069109502
+    },
+    "direct": {
+      "final_visual_tokens": 235.88223552894212,
+      "standalone_prefill_visual_tokens": 235.88223552894212,
+      "standalone_forward_calls": 3.62874251497006,
+      "marginal_generation_seconds": 0.16558151267201243
+    }
+  },
+  "per_sample_scores": {
+    "34632": {
+      "vicrop": 1.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 1.0
+    },
+    "34633": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34639": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34640": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "34674": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34675": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34677": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34682": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34683": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34686": {
+      "vicrop": 0.0,
+      "cache_v4": 0.6,
+      "cache_native": 0.0,
+      "selected": 0.6,
+      "direct": 0.0
+    },
+    "34687": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34693": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34694": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34742": {
+      "vicrop": 0.0,
+      "cache_v4": 0.6000000000000001,
+      "cache_native": 0.0,
+      "selected": 0.6000000000000001,
+      "direct": 0.0
+    },
+    "34743": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34757": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34770": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34771": {
+      "vicrop": 0.3,
+      "cache_v4": 0.0,
+      "cache_native": 0.3,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "34776": {
+      "vicrop": 0.8999999999999998,
+      "cache_v4": 0.8999999999999998,
+      "cache_native": 0.8999999999999998,
+      "selected": 0.8999999999999998,
+      "direct": 0.8999999999999998
+    },
+    "34777": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "34778": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34779": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34783": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "34784": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "34804": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34836": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34837": {
+      "vicrop": 0.0,
+      "cache_v4": 0.3,
+      "cache_native": 0.0,
+      "selected": 0.3,
+      "direct": 0.0
+    },
+    "34846": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34850": {
+      "vicrop": 1.0,
+      "cache_v4": 0.6000000000000001,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34851": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34859": {
+      "vicrop": 0.6,
+      "cache_v4": 0.0,
+      "cache_native": 0.6,
+      "selected": 0.0,
+      "direct": 0.6
+    },
+    "34860": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34921": {
+      "vicrop": 0.3,
+      "cache_v4": 1.0,
+      "cache_native": 0.3,
+      "selected": 1.0,
+      "direct": 0.3
+    },
+    "34937": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "34938": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34948": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34955": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 1.0
+    },
+    "34975": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "34976": {
+      "vicrop": 0.6,
+      "cache_v4": 0.6,
+      "cache_native": 0.6,
+      "selected": 0.6,
+      "direct": 0.6
+    },
+    "35003": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35004": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35036": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35038": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35039": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35043": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "35074": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "35091": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35092": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "35125": {
+      "vicrop": 0.6,
+      "cache_v4": 0.6,
+      "cache_native": 0.6,
+      "selected": 0.6,
+      "direct": 0.6
+    },
+    "35126": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "35141": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35142": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.8999999999999998
+    },
+    "35222": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35223": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.0
+    },
+    "35241": {
+      "vicrop": 0.6000000000000001,
+      "cache_v4": 0.6000000000000001,
+      "cache_native": 0.6000000000000001,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35251": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35283": {
+      "vicrop": 0.6,
+      "cache_v4": 1.0,
+      "cache_native": 0.6,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35284": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35296": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35297": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35298": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35305": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35306": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35330": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35331": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35343": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35344": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35345": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35351": {
+      "vicrop": 1.0,
+      "cache_v4": 0.3,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "35352": {
+      "vicrop": 0.0,
+      "cache_v4": 0.6,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35354": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35355": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35390": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35400": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35401": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35403": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "35404": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35409": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35410": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35420": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35421": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35425": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "35428": {
+      "vicrop": 1.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35435": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35445": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35446": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35464": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35488": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.3,
+      "direct": 0.0
+    },
+    "35489": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35495": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35497": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35498": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 0.3,
+      "direct": 0.0
+    },
+    "35502": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35503": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "35507": {
+      "vicrop": 0.0,
+      "cache_v4": 0.6,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35512": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35513": {
+      "vicrop": 0.3,
+      "cache_v4": 0.9,
+      "cache_native": 0.3,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "35514": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35551": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35564": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "35583": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35586": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 0.3,
+      "direct": 0.0
+    },
+    "35593": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35594": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35641": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35642": {
+      "vicrop": 0.9,
+      "cache_v4": 0.0,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "35651": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35652": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35653": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35654": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "35685": {
+      "vicrop": 0.3,
+      "cache_v4": 0.0,
+      "cache_native": 0.3,
+      "selected": 0.6,
+      "direct": 0.0
+    },
+    "35695": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35696": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35699": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35700": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35706": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35729": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35730": {
+      "vicrop": 0.9,
+      "cache_v4": 0.0,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "35731": {
+      "vicrop": 0.6000000000000001,
+      "cache_v4": 0.6000000000000001,
+      "cache_native": 0.6000000000000001,
+      "selected": 0.6000000000000001,
+      "direct": 0.9
+    },
+    "35736": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35769": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35797": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35807": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.6,
+      "direct": 0.3
+    },
+    "35837": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35838": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35867": {
+      "vicrop": 0.0,
+      "cache_v4": 0.9,
+      "cache_native": 0.0,
+      "selected": 0.9,
+      "direct": 0.0
+    },
+    "35868": {
+      "vicrop": 1.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35890": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35891": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35916": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35917": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35932": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "35945": {
+      "vicrop": 1.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "35990": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "35991": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36012": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36027": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36033": {
+      "vicrop": 0.0,
+      "cache_v4": 0.3,
+      "cache_native": 0.0,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "36042": {
+      "vicrop": 0.9,
+      "cache_v4": 0.0,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.0
+    },
+    "36043": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36046": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36047": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36048": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36049": {
+      "vicrop": 0.0,
+      "cache_v4": 0.9,
+      "cache_native": 0.0,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "36070": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36071": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36089": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.0
+    },
+    "36119": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.0
+    },
+    "36120": {
+      "vicrop": 0.3,
+      "cache_v4": 1.0,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "36144": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36145": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36148": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36149": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36163": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36192": {
+      "vicrop": 0.3,
+      "cache_v4": 1.0,
+      "cache_native": 0.3,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36193": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36228": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36244": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "36248": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36249": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36260": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36262": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36282": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "36283": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36287": {
+      "vicrop": 0.8999999999999998,
+      "cache_v4": 0.8999999999999998,
+      "cache_native": 0.8999999999999998,
+      "selected": 0.8999999999999998,
+      "direct": 0.8999999999999998
+    },
+    "36292": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36308": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36309": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36314": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36315": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36316": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36317": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36332": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36333": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36334": {
+      "vicrop": 0.6,
+      "cache_v4": 1.0,
+      "cache_native": 0.6,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36337": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36339": {
+      "vicrop": 0.0,
+      "cache_v4": 0.3,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36340": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36357": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36364": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36365": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "36373": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36374": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "36381": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36392": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36393": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36441": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36442": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36453": {
+      "vicrop": 0.6,
+      "cache_v4": 0.6,
+      "cache_native": 0.6,
+      "selected": 0.6,
+      "direct": 0.6
+    },
+    "36456": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36466": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36467": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "36480": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36481": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36501": {
+      "vicrop": 0.6,
+      "cache_v4": 0.6,
+      "cache_native": 0.6,
+      "selected": 0.6,
+      "direct": 0.6
+    },
+    "36502": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36513": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36514": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36515": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36575": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.0,
+      "direct": 1.0
+    },
+    "36576": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36598": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36603": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.9,
+      "direct": 0.0
+    },
+    "36604": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36611": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36612": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36615": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36622": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36623": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36630": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36631": {
+      "vicrop": 1.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36681": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36682": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "36686": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36687": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36691": {
+      "vicrop": 0.3,
+      "cache_v4": 1.0,
+      "cache_native": 0.3,
+      "selected": 0.0,
+      "direct": 1.0
+    },
+    "36714": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36729": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36730": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36761": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36772": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36773": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36777": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36791": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36800": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.3
+    },
+    "36801": {
+      "vicrop": 0.6,
+      "cache_v4": 0.6,
+      "cache_native": 0.6,
+      "selected": 0.6,
+      "direct": 0.6
+    },
+    "36802": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36822": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36823": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36830": {
+      "vicrop": 0.6,
+      "cache_v4": 0.0,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.0
+    },
+    "36831": {
+      "vicrop": 1.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36839": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36843": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36844": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36866": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.0
+    },
+    "36892": {
+      "vicrop": 1.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36905": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 1.0
+    },
+    "36906": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36919": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36920": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36921": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36922": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36923": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36934": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36935": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "36940": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36941": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36942": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36943": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "36972": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "36973": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37021": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37022": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "37031": {
+      "vicrop": 0.5999999999999999,
+      "cache_v4": 0.5999999999999999,
+      "cache_native": 0.5999999999999999,
+      "selected": 0.5999999999999999,
+      "direct": 0.5999999999999999
+    },
+    "37032": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37033": {
+      "vicrop": 0.8999999999999998,
+      "cache_v4": 0.8999999999999998,
+      "cache_native": 0.8999999999999998,
+      "selected": 0.8999999999999998,
+      "direct": 0.0
+    },
+    "37079": {
+      "vicrop": 0.0,
+      "cache_v4": 0.9,
+      "cache_native": 0.0,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "37083": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37084": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37087": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37088": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37113": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "37139": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37140": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "37143": {
+      "vicrop": 1.0,
+      "cache_v4": 0.3,
+      "cache_native": 1.0,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "37144": {
+      "vicrop": 1.0,
+      "cache_v4": 0.6,
+      "cache_native": 1.0,
+      "selected": 0.6,
+      "direct": 0.6
+    },
+    "37149": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.6
+    },
+    "37150": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "37172": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37173": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37183": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37191": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "37192": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37201": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "37202": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37222": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37223": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37239": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37240": {
+      "vicrop": 0.3,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 0.3,
+      "direct": 1.0
+    },
+    "37241": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "37339": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37340": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37343": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37375": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37379": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "37380": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37394": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 0.3
+    },
+    "37404": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "37405": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "37406": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37425": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "37426": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37446": {
+      "vicrop": 0.3,
+      "cache_v4": 0.9,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "37447": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37451": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37529": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37542": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37543": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "37550": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "37551": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "37576": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37601": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37602": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37612": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37613": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37619": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "37620": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37626": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37627": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37629": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37630": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "37634": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "37649": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37718": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "37742": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "37743": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "37745": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37748": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 1.0
+    },
+    "37749": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37752": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 1.0
+    },
+    "37763": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "37767": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37800": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37801": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37802": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37803": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "37806": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "37824": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37825": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37834": {
+      "vicrop": 0.0,
+      "cache_v4": 0.6,
+      "cache_native": 0.0,
+      "selected": 0.6,
+      "direct": 0.0
+    },
+    "37865": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "37866": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "37876": {
+      "vicrop": 1.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37882": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "37883": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 1.0
+    },
+    "37901": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37902": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37906": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37907": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37930": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "37931": {
+      "vicrop": 1.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "37993": {
+      "vicrop": 0.3,
+      "cache_v4": 0.0,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "37994": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38003": {
+      "vicrop": 1.0,
+      "cache_v4": 0.9,
+      "cache_native": 1.0,
+      "selected": 0.9,
+      "direct": 1.0
+    },
+    "38004": {
+      "vicrop": 0.6,
+      "cache_v4": 0.6,
+      "cache_native": 0.6,
+      "selected": 0.6,
+      "direct": 0.6
+    },
+    "38014": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "38015": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38018": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38019": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38023": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38024": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38037": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "38038": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38041": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38042": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38070": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38082": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38083": {
+      "vicrop": 0.8999999999999998,
+      "cache_v4": 0.8999999999999998,
+      "cache_native": 0.8999999999999998,
+      "selected": 0.8999999999999998,
+      "direct": 0.8999999999999998
+    },
+    "38086": {
+      "vicrop": 0.5999999999999999,
+      "cache_v4": 0.5999999999999999,
+      "cache_native": 0.5999999999999999,
+      "selected": 0.5999999999999999,
+      "direct": 0.5999999999999999
+    },
+    "38087": {
+      "vicrop": 0.6,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38102": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38140": {
+      "vicrop": 1.0,
+      "cache_v4": 0.3,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38141": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38152": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38153": {
+      "vicrop": 0.0,
+      "cache_v4": 0.3,
+      "cache_native": 0.0,
+      "selected": 0.6000000000000001,
+      "direct": 0.0
+    },
+    "38162": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38163": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38186": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38187": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38189": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38190": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38278": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38301": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38302": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38308": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38309": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "38317": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 1.0
+    },
+    "38318": {
+      "vicrop": 0.8999999999999998,
+      "cache_v4": 1.0,
+      "cache_native": 0.8999999999999998,
+      "selected": 1.0,
+      "direct": 0.8999999999999998
+    },
+    "38341": {
+      "vicrop": 1.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38350": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 1.0
+    },
+    "38352": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.3
+    },
+    "38353": {
+      "vicrop": 0.8999999999999998,
+      "cache_v4": 0.8999999999999998,
+      "cache_native": 0.8999999999999998,
+      "selected": 0.8999999999999998,
+      "direct": 0.8999999999999998
+    },
+    "38358": {
+      "vicrop": 0.6,
+      "cache_v4": 1.0,
+      "cache_native": 0.6,
+      "selected": 0.0,
+      "direct": 0.6
+    },
+    "38373": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38399": {
+      "vicrop": 1.0,
+      "cache_v4": 0.6,
+      "cache_native": 0.6,
+      "selected": 0.6,
+      "direct": 1.0
+    },
+    "38401": {
+      "vicrop": 0.6,
+      "cache_v4": 0.6,
+      "cache_native": 0.6,
+      "selected": 0.6,
+      "direct": 0.6
+    },
+    "38402": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "38416": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38417": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38476": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.0
+    },
+    "38482": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38514": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38515": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "38550": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "38551": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38552": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38576": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38577": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38606": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38607": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38621": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38637": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38638": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38654": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "38655": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38662": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 1.0,
+      "direct": 0.3
+    },
+    "38663": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38682": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38702": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38703": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38704": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38705": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38712": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38713": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38734": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38735": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38748": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "38749": {
+      "vicrop": 0.3,
+      "cache_v4": 0.0,
+      "cache_native": 0.3,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38776": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38783": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "38784": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38796": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38812": {
+      "vicrop": 0.8999999999999998,
+      "cache_v4": 0.8999999999999998,
+      "cache_native": 0.8999999999999998,
+      "selected": 0.8999999999999998,
+      "direct": 0.8999999999999998
+    },
+    "38813": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38819": {
+      "vicrop": 0.6,
+      "cache_v4": 0.3,
+      "cache_native": 0.6,
+      "selected": 1.0,
+      "direct": 0.6
+    },
+    "38824": {
+      "vicrop": 0.9,
+      "cache_v4": 0.0,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "38887": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38888": {
+      "vicrop": 1.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 1.0
+    },
+    "38902": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38909": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38910": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "38934": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38935": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "38959": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "38960": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.3
+    },
+    "38961": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "38967": {
+      "vicrop": 1.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 0.0,
+      "direct": 1.0
+    },
+    "38968": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38981": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "38991": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "38992": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39026": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "39054": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39055": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "39058": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "39059": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "39084": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39085": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "39086": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "39092": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39094": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39095": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39107": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39108": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "39132": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39133": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "39147": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39150": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39198": {
+      "vicrop": 0.5999999999999999,
+      "cache_v4": 1.0,
+      "cache_native": 0.5999999999999999,
+      "selected": 0.5999999999999999,
+      "direct": 0.5999999999999999
+    },
+    "39199": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39232": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "39233": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39243": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "39259": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "39260": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "39279": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39290": {
+      "vicrop": 1.0,
+      "cache_v4": 0.6,
+      "cache_native": 1.0,
+      "selected": 0.6,
+      "direct": 0.6000000000000001
+    },
+    "39299": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.9,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "39301": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39307": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39308": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39326": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39327": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39348": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39349": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39357": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39364": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39365": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "39378": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39379": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "39395": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39396": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39407": {
+      "vicrop": 0.9,
+      "cache_v4": 0.9,
+      "cache_native": 0.9,
+      "selected": 0.9,
+      "direct": 0.9
+    },
+    "39408": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "39416": {
+      "vicrop": 0.6,
+      "cache_v4": 1.0,
+      "cache_native": 0.6,
+      "selected": 1.0,
+      "direct": 0.6
+    },
+    "39417": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39420": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39454": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39455": {
+      "vicrop": 0.3,
+      "cache_v4": 0.3,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "39488": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "39489": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39513": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39519": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39533": {
+      "vicrop": 1.0,
+      "cache_v4": 0.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 0.0
+    },
+    "39536": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39537": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39548": {
+      "vicrop": 0.3,
+      "cache_v4": 0.0,
+      "cache_native": 0.3,
+      "selected": 0.3,
+      "direct": 0.3
+    },
+    "39549": {
+      "vicrop": 0.0,
+      "cache_v4": 0.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    },
+    "39560": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39588": {
+      "vicrop": 1.0,
+      "cache_v4": 1.0,
+      "cache_native": 1.0,
+      "selected": 1.0,
+      "direct": 1.0
+    },
+    "39589": {
+      "vicrop": 0.0,
+      "cache_v4": 1.0,
+      "cache_native": 0.0,
+      "selected": 0.0,
+      "direct": 0.0
+    }
+  }
+}

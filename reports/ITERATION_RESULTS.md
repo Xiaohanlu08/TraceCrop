@@ -16,6 +16,8 @@ All results below are actual Qwen2.5-VL-3B inference, with unchanged weights and
 
 V4's second-fresh501 95% interval is [+1.9688,+7.8185]pp. Its larger1001 corrected97.5% interval is [+0.8151,+5.7350]pp. Superiority over simple V3 is not established on either set. The current implementation is slower. See [501 validation](CACHE_V4_VALIDATION501.md) and [larger1001 validation](FINAL_VALIDATION1001.md).
 
+Posthoc native Direct reporting controls are64.8703 on second-fresh501 and71.3187 on larger1001. They use the original native256 processor cap, with actual token counts matched to the original native view. All1502 controls completed, without changing either primary result. Model weights/configuration hashes were reverified after the runs; downloaded raw archives and five independent inventories match the server evidence.
+
 V1/V2/V3 were fixed before reserve results were unblinded; the reserve analysis uses a three-candidate family correction. V3 reserve 95% interval is [-1.3298, 4.5480] pp; familywise 98.33% interval is [-2.0270, 5.4447]. Its fresh-501 95% interval is [-3.1919, 3.8400]. Neither establishes an accuracy gain. The 81-question development results were used for selection and are not confirmation evidence.
 
 V3 fresh-501 cumulative visual prefill tokens average 686.9860 versus 780.8583 for ViCrop (about 12% less); model forward calls average 3.8583 versus 5.6986. This accounting does not establish equal FLOPs or a latency improvement: sequence lengths and GPU contention differ. The reserve comparison reuses explicitly identified frozen controls; the fresh-501 controls and candidate were both newly generated.

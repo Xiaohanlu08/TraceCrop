@@ -4,6 +4,7 @@ All 501 frozen questions / 323 image groups completed with zero inference failur
 
 | Policy | Standard TextVQA VQA |
 |---|---:|
+| Native256 Direct, posthoc reporting control | 64.8703 |
 | Original ViCrop, newly run | 72.0160 |
 | Native cached path, diagnostic | 72.6747 |
 | Frozen cache-fixed V4 | **76.9461** |

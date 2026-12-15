@@ -4,6 +4,7 @@ The same V4 policy was evaluated without parameter changes on another disjoint o
 
 | Frozen policy | VQA | Difference from original (pp) |
 |---|---:|---:|
+| Native256 Direct, reporting control | 71.3187 | -5.7343 |
 | Original ViCrop | 77.0529 | — |
 | Cache-fixed V4 | **80.3297** | **+3.2767** |
 | Simple fixed3N full-image reader | 80.6793 | +3.6264 |
@@ -25,4 +26,6 @@ The practical finding is an accuracy improvement over original ViCrop through tr
 
 Raw predictions, independent scores, both contrasts, complete fragment assembly/isolation proofs, artifact hashes, timing scope and sampled-memory summaries are in `final_v4_cache/` and `final_v4_budget/`. Frozen final configuration SHA256:89ffd9261a169221f5d2771af60f6e45a3b375ff43728a63ce96f87567dc7825. Parent policy SHA256:38d10f30a57abef125d2f3fee3dbb4a416ef31fadc433b59ff6c04ff09efcc6a.
 
-Native256 Direct is being added separately as a reporting control required by the project brief. Its posthoc addition does not change either frozen primary comparison or any existing prediction.
+Native256 Direct was added separately as a posthoc reporting control required by the project brief. Its VQA is71.3187; V4's descriptive difference from it is+9.0110pp. This addition changes neither frozen primary comparison nor any existing prediction. Its actual input IDs were verified to contain exactly the same native visual-token count as the original baseline's native view. All1502 Direct controls across501+1001 questions passed input-count and unchanged-primary checks; results and source isolation proofs are in `native_direct_controls/`.
+
+After all runs, both weight shards and all pinned configuration/tokenizer files were rehashed against the official revision and remained unchanged. All three downloaded raw archives, five independent artifact inventories and both attention-work reconstructions passed local verification; see `POSTRUN_VERIFICATION.json`.
