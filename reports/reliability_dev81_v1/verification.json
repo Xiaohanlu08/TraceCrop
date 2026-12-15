@@ -1,0 +1,83 @@
+{
+  "samples": 81,
+  "status": "passed",
+  "attention_finite": true,
+  "crop_budgets_matched": true,
+  "runner_sha256": "0c1ce301d12ae5997586d5220ca91f8ce6354d5591ce496710ec3bc25177188a",
+  "config": {
+    "phase": "development-only-reliability-v5",
+    "layers": [
+      17,
+      21,
+      22,
+      24,
+      28,
+      31,
+      34
+    ],
+    "fusion_layers": [
+      17,
+      21,
+      22,
+      24,
+      28,
+      31,
+      34
+    ],
+    "hypothesis": "Layer agreement can suppress isolated peaks; soft visual support can reduce blank-region crops. Neither is a physical law or calibrated confidence.",
+    "methods": [
+      {
+        "name": "direct",
+        "kind": "direct"
+      },
+      {
+        "name": "vicrop",
+        "kind": "baseline"
+      },
+      {
+        "name": "layer34",
+        "kind": "layer",
+        "layer": 34
+      },
+      {
+        "name": "uniform7",
+        "kind": "fusion",
+        "mode": "mean"
+      },
+      {
+        "name": "consensus7",
+        "kind": "reliable",
+        "mode": "consensus"
+      },
+      {
+        "name": "gated_uniform7",
+        "kind": "reliable",
+        "mode": "mean",
+        "support": true
+      },
+      {
+        "name": "gated_consensus7",
+        "kind": "reliable",
+        "mode": "consensus",
+        "support": true
+      },
+      {
+        "name": "gated22",
+        "kind": "reliable",
+        "mode": "mean",
+        "support": true,
+        "layers": [
+          22
+        ]
+      },
+      {
+        "name": "support_only",
+        "kind": "support"
+      },
+      {
+        "name": "budget_direct",
+        "kind": "budget_direct"
+      }
+    ]
+  }
+}

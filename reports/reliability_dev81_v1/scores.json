@@ -1,0 +1,1209 @@
+{
+  "samples": 81,
+  "image_groups": 48,
+  "failed": 0,
+  "predictions_sha256": "fbb2fb73f0d82fd19519de5667af10bd7a321ec4dd6749908c4a73c8698dd261",
+  "metric": "MMF standard TextVQA soft VQA; cluster bootstrap by image SHA256",
+  "bonferroni_family_size": 1,
+  "familywise_interval_level_percent": 95.0,
+  "accuracy_percent": {
+    "direct": 84.19753086419753,
+    "vicrop": 83.82716049382715,
+    "layer34": 87.03703703703704,
+    "uniform7": 82.46913580246914,
+    "consensus7": 83.33333333333334,
+    "gated_uniform7": 85.06172839506173,
+    "gated_consensus7": 85.06172839506173,
+    "gated22": 85.06172839506173,
+    "support_only": 82.96296296296296,
+    "budget_direct": 86.04938271604938
+  },
+  "vs_vicrop": {
+    "direct": {
+      "delta_pp": 0.3703703703703702,
+      "cluster_bootstrap_95_percent_pp": [
+        -5.476190476190475,
+        5.999999999999998
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        -6.309523809523809,
+        6.91358024691358
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        -5.443037974683544,
+        5.999999999999998
+      ]
+    },
+    "vicrop": {
+      "delta_pp": 0.0,
+      "cluster_bootstrap_95_percent_pp": [
+        0.0,
+        0.0
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        0.0,
+        0.0
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "layer34": {
+      "delta_pp": 3.209876543209876,
+      "cluster_bootstrap_95_percent_pp": [
+        -0.8860759493670886,
+        7.951807228915663
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        -1.2941176470588234,
+        8.607594936708859
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        -0.8860759493670886,
+        7.951807228915663
+      ]
+    },
+    "uniform7": {
+      "delta_pp": -1.358024691358025,
+      "cluster_bootstrap_95_percent_pp": [
+        -5.063291139240507,
+        1.4999999999999996
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        -5.69620253164557,
+        2.117647058823529
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        -5.063291139240507,
+        1.4999999999999996
+      ]
+    },
+    "consensus7": {
+      "delta_pp": -0.4938271604938273,
+      "cluster_bootstrap_95_percent_pp": [
+        -3.8461538461538463,
+        2.1428571428571423
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        -4.303797468354431,
+        2.2784810126582276
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        -3.7974683544303796,
+        2.1428571428571423
+      ]
+    },
+    "gated_uniform7": {
+      "delta_pp": 1.2345679012345678,
+      "cluster_bootstrap_95_percent_pp": [
+        -2.5316455696202533,
+        5.555555555555555
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        -3.6144578313253013,
+        6.329113924050633
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        -2.5316455696202533,
+        5.555555555555555
+      ]
+    },
+    "gated_consensus7": {
+      "delta_pp": 1.2345679012345678,
+      "cluster_bootstrap_95_percent_pp": [
+        -2.5316455696202533,
+        5.555555555555555
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        -3.6144578313253013,
+        6.329113924050633
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        -2.5316455696202533,
+        5.555555555555555
+      ]
+    },
+    "gated22": {
+      "delta_pp": 1.2345679012345678,
+      "cluster_bootstrap_95_percent_pp": [
+        -2.5641025641025643,
+        5.333333333333333
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        -3.658536585365854,
+        6.329113924050633
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        -2.5641025641025643,
+        5.333333333333333
+      ]
+    },
+    "support_only": {
+      "delta_pp": -0.8641975308641976,
+      "cluster_bootstrap_95_percent_pp": [
+        -6.842105263157893,
+        5.185185185185184
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        -7.619047619047619,
+        5.97560975609756
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        -6.8354430379746836,
+        5.185185185185184
+      ]
+    },
+    "budget_direct": {
+      "delta_pp": 2.2222222222222223,
+      "cluster_bootstrap_95_percent_pp": [
+        -4.624999999999999,
+        9.625
+      ],
+      "cluster_bootstrap_97_5_percent_pp": [
+        -5.5555555555555545,
+        11.000000000000002
+      ],
+      "familywise_cluster_bootstrap_percent_pp": [
+        -4.594594594594594,
+        9.625
+      ]
+    }
+  },
+  "costs": {
+    "direct": {
+      "final_visual_tokens": 238.8395061728395,
+      "standalone_prefill_visual_tokens": 238.8395061728395,
+      "standalone_forward_calls": 3.888888888888889,
+      "marginal_generation_seconds": 0.1760301887759088
+    },
+    "vicrop": {
+      "final_visual_tokens": 310.358024691358,
+      "standalone_prefill_visual_tokens": 788.0370370370371,
+      "standalone_forward_calls": 5.91358024691358,
+      "marginal_generation_seconds": 0.2166155839315903
+    },
+    "layer34": {
+      "final_visual_tokens": 310.358024691358,
+      "standalone_prefill_visual_tokens": 788.0370370370371,
+      "standalone_forward_calls": 5.888888888888889,
+      "marginal_generation_seconds": 0.18708969721639598
+    },
+    "uniform7": {
+      "final_visual_tokens": 310.358024691358,
+      "standalone_prefill_visual_tokens": 788.0370370370371,
+      "standalone_forward_calls": 5.8765432098765435,
+      "marginal_generation_seconds": 0.1865714713011259
+    },
+    "consensus7": {
+      "final_visual_tokens": 310.358024691358,
+      "standalone_prefill_visual_tokens": 788.0370370370371,
+      "standalone_forward_calls": 5.8765432098765435,
+      "marginal_generation_seconds": 0.19935991463285904
+    },
+    "gated_uniform7": {
+      "final_visual_tokens": 310.358024691358,
+      "standalone_prefill_visual_tokens": 788.0370370370371,
+      "standalone_forward_calls": 5.888888888888889,
+      "marginal_generation_seconds": 0.19768732356160512
+    },
+    "gated_consensus7": {
+      "final_visual_tokens": 310.358024691358,
+      "standalone_prefill_visual_tokens": 788.0370370370371,
+      "standalone_forward_calls": 5.888888888888889,
+      "marginal_generation_seconds": 0.19891246776154012
+    },
+    "gated22": {
+      "final_visual_tokens": 310.358024691358,
+      "standalone_prefill_visual_tokens": 788.0370370370371,
+      "standalone_forward_calls": 5.938271604938271,
+      "marginal_generation_seconds": 0.19320351658044038
+    },
+    "support_only": {
+      "final_visual_tokens": 310.358024691358,
+      "standalone_prefill_visual_tokens": 788.0370370370371,
+      "standalone_forward_calls": 5.864197530864198,
+      "marginal_generation_seconds": 0.18820118418906207
+    },
+    "budget_direct": {
+      "final_visual_tokens": 691.0987654320987,
+      "standalone_prefill_visual_tokens": 691.0987654320987,
+      "standalone_forward_calls": 3.9876543209876543,
+      "marginal_generation_seconds": 0.3675779184487499
+    }
+  },
+  "per_sample_scores": {
+    "34736": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "34737": {
+      "direct": 0.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 0.0,
+      "budget_direct": 1.0
+    },
+    "34810": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "35135": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "35290": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "35291": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "35713": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "35714": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "35865": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "35866": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "35876": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36059": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "layer34": 0.0,
+      "uniform7": 0.0,
+      "consensus7": 0.0,
+      "gated_uniform7": 0.0,
+      "gated_consensus7": 0.0,
+      "gated22": 0.0,
+      "support_only": 0.0,
+      "budget_direct": 0.0
+    },
+    "36075": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36076": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36078": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36079": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36105": {
+      "direct": 0.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 0.0,
+      "consensus7": 0.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 0.0,
+      "budget_direct": 0.0
+    },
+    "36121": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36122": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36219": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36220": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36351": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36352": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "layer34": 0.0,
+      "uniform7": 0.0,
+      "consensus7": 0.0,
+      "gated_uniform7": 0.0,
+      "gated_consensus7": 0.0,
+      "gated22": 0.0,
+      "support_only": 0.0,
+      "budget_direct": 0.0
+    },
+    "36426": {
+      "direct": 1.0,
+      "vicrop": 0.0,
+      "layer34": 1.0,
+      "uniform7": 0.0,
+      "consensus7": 0.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 0.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36511": {
+      "direct": 0.3,
+      "vicrop": 0.3,
+      "layer34": 0.3,
+      "uniform7": 0.3,
+      "consensus7": 0.3,
+      "gated_uniform7": 0.3,
+      "gated_consensus7": 0.3,
+      "gated22": 0.3,
+      "support_only": 0.0,
+      "budget_direct": 0.3
+    },
+    "36512": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36538": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36617": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36618": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36662": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36663": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36786": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "layer34": 1.0,
+      "uniform7": 0.0,
+      "consensus7": 0.0,
+      "gated_uniform7": 0.0,
+      "gated_consensus7": 0.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36787": {
+      "direct": 1.0,
+      "vicrop": 0.0,
+      "layer34": 0.0,
+      "uniform7": 0.0,
+      "consensus7": 0.0,
+      "gated_uniform7": 0.0,
+      "gated_consensus7": 0.0,
+      "gated22": 0.0,
+      "support_only": 0.0,
+      "budget_direct": 0.0
+    },
+    "36981": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "36982": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "37000": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "37001": {
+      "direct": 0.6,
+      "vicrop": 0.6,
+      "layer34": 0.6,
+      "uniform7": 0.6,
+      "consensus7": 0.6,
+      "gated_uniform7": 0.6,
+      "gated_consensus7": 0.6,
+      "gated22": 0.6,
+      "support_only": 0.6,
+      "budget_direct": 0.6
+    },
+    "37212": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "37213": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 0.3,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 0.3,
+      "budget_direct": 0.3
+    },
+    "37287": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "37374": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "37393": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "37506": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "37507": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "37614": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "37681": {
+      "direct": 0.6,
+      "vicrop": 0.6,
+      "layer34": 0.6,
+      "uniform7": 0.6,
+      "consensus7": 0.6,
+      "gated_uniform7": 0.6,
+      "gated_consensus7": 0.6,
+      "gated22": 0.6,
+      "support_only": 0.6,
+      "budget_direct": 1.0
+    },
+    "37682": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "37830": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "37831": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "38103": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "38146": {
+      "direct": 0.9,
+      "vicrop": 0.9,
+      "layer34": 0.9,
+      "uniform7": 0.9,
+      "consensus7": 0.9,
+      "gated_uniform7": 0.9,
+      "gated_consensus7": 0.9,
+      "gated22": 0.9,
+      "support_only": 0.9,
+      "budget_direct": 0.9
+    },
+    "38147": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "38156": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "38157": {
+      "direct": 0.8999999999999998,
+      "vicrop": 0.3,
+      "layer34": 0.8999999999999998,
+      "uniform7": 0.8999999999999998,
+      "consensus7": 0.8999999999999998,
+      "gated_uniform7": 0.3,
+      "gated_consensus7": 0.3,
+      "gated22": 0.3,
+      "support_only": 0.8999999999999998,
+      "budget_direct": 0.8999999999999998
+    },
+    "38227": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "layer34": 0.0,
+      "uniform7": 0.0,
+      "consensus7": 0.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 0.0,
+      "budget_direct": 1.0
+    },
+    "38228": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 0.3,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 0.3
+    },
+    "38254": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "38255": {
+      "direct": 0.3,
+      "vicrop": 0.3,
+      "layer34": 0.3,
+      "uniform7": 0.3,
+      "consensus7": 0.3,
+      "gated_uniform7": 0.3,
+      "gated_consensus7": 0.3,
+      "gated22": 0.3,
+      "support_only": 0.3,
+      "budget_direct": 0.0
+    },
+    "38263": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "38264": {
+      "direct": 0.3,
+      "vicrop": 0.3,
+      "layer34": 0.3,
+      "uniform7": 0.3,
+      "consensus7": 0.3,
+      "gated_uniform7": 0.3,
+      "gated_consensus7": 0.3,
+      "gated22": 0.3,
+      "support_only": 0.3,
+      "budget_direct": 0.3
+    },
+    "38279": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "38280": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "38311": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "38312": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "38315": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "38316": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "38469": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "layer34": 0.0,
+      "uniform7": 0.0,
+      "consensus7": 0.0,
+      "gated_uniform7": 0.0,
+      "gated_consensus7": 0.0,
+      "gated22": 0.0,
+      "support_only": 0.0,
+      "budget_direct": 1.0
+    },
+    "38470": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "layer34": 0.0,
+      "uniform7": 0.0,
+      "consensus7": 0.0,
+      "gated_uniform7": 0.0,
+      "gated_consensus7": 0.0,
+      "gated22": 0.0,
+      "support_only": 0.0,
+      "budget_direct": 1.0
+    },
+    "38928": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 0.0,
+      "gated_consensus7": 0.0,
+      "gated22": 0.0,
+      "support_only": 1.0,
+      "budget_direct": 0.3
+    },
+    "38929": {
+      "direct": 0.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 0.0,
+      "budget_direct": 1.0
+    },
+    "39025": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "39119": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 0.9
+    },
+    "39151": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "39152": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "39281": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 0.6000000000000001
+    },
+    "39282": {
+      "direct": 1.0,
+      "vicrop": 0.3,
+      "layer34": 1.0,
+      "uniform7": 0.3,
+      "consensus7": 0.3,
+      "gated_uniform7": 0.3,
+      "gated_consensus7": 0.3,
+      "gated22": 0.3,
+      "support_only": 1.0,
+      "budget_direct": 0.0
+    },
+    "39474": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "39475": {
+      "direct": 0.3,
+      "vicrop": 0.3,
+      "layer34": 0.3,
+      "uniform7": 0.3,
+      "consensus7": 0.3,
+      "gated_uniform7": 0.3,
+      "gated_consensus7": 0.3,
+      "gated22": 0.3,
+      "support_only": 0.3,
+      "budget_direct": 0.3
+    },
+    "39545": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "39573": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    },
+    "39574": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "layer34": 1.0,
+      "uniform7": 1.0,
+      "consensus7": 1.0,
+      "gated_uniform7": 1.0,
+      "gated_consensus7": 1.0,
+      "gated22": 1.0,
+      "support_only": 1.0,
+      "budget_direct": 1.0
+    }
+  }
+}
