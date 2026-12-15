@@ -10,6 +10,8 @@ Traceable Visual Evidence Cropping：可追溯视觉证据裁剪与 Training-Fre
 
 最新 [1001 条独立冻结验证](reports/FINAL_VALIDATION1001.md)：原始 ViCrop **77.05**，缓存预算方案 **80.33（+3.28 pp；校正后区间 [+0.82,+5.74]）**，简单全图预算 **80.68**。此前独立 501 条同一方案为 +4.93 pp。提升得到两轮支持，但缓存方案更慢，且未超过简单全图对照，裁剪定位收益尚未证明；完整负结果保留在 [迭代结果](reports/ITERATION_RESULTS.md)。
 
+新增 [自适应选层与视觉支持消融](reports/RELIABILITY_V5_RESULTS.md)：501 条开发上，自适应融合未超过原始22层；单层软视觉支持有初步收益，保留为 [实验配置](configs/support22_experimental.json)，尚未独立验证。该分支不将多层融合或软视觉先验宣称为原创。
+
 已完成 Qwen2.5-VL-3B 单图、20 条真实图像最小对照与黑图测试，以及 [官方标注固定 100 条评测和隔离重跑](reports/OFFICIAL_TEXTVQA100.md)。100 条 VQA 分数为 Direct 75.0 / ViCrop 79.5 / Random Crop 75.2；小样本增益的置信区间跨 0，不代表已获得稳定提升。
 
 运行使用 `requirements-smoke.txt` 的独立环境，并按 upstream.lock.json 拉取官方源码到 external/mllms_know。先用 `scripts/verify_cached_model.py <model-path>` 验证模型，使用 `scripts/make_synthetic.py` 生成测试图，再运行：
