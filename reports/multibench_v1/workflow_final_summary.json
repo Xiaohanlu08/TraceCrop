@@ -1,0 +1,160 @@
+{
+  "status": "completed_and_verified",
+  "completed_datasets": {
+    "hrbench4k": {
+      "samples": 800,
+      "unique_images": 177,
+      "metric": "choice_letter",
+      "predictions_sha256": "d1883dcac20beb40e5eb66ad68b113151762b79515e4398fbaa6c3f4c6416856",
+      "accuracy_percent": {
+        "direct": 49.875,
+        "vicrop": 49.0,
+        "budget_direct": 59.12500000000001,
+        "cache_fixed": 59.25,
+        "supported22": 49.5
+      },
+      "failed_methods": {
+        "direct": 0,
+        "vicrop": 0,
+        "budget_direct": 0,
+        "cache_fixed": 0,
+        "supported22": 0
+      },
+      "invalid_choice_format": {
+        "direct": 0,
+        "vicrop": 0,
+        "budget_direct": 0,
+        "cache_fixed": 0,
+        "supported22": 0
+      },
+      "local_regrading_exact_match": true
+    },
+    "chartqa": {
+      "samples": 200,
+      "unique_images": 192,
+      "metric": "chartqa_relaxed",
+      "predictions_sha256": "5ecb057a6502aaae15b2947040e68ba810c34b9c0b347f67fb27362125bfeb66",
+      "accuracy_percent": {
+        "direct": 77.0,
+        "vicrop": 79.5,
+        "budget_direct": 84.0,
+        "cache_fixed": 85.5,
+        "supported22": 79.5
+      },
+      "failed_methods": {
+        "direct": 0,
+        "vicrop": 0,
+        "budget_direct": 0,
+        "cache_fixed": 0,
+        "supported22": 0
+      },
+      "invalid_choice_format": {
+        "direct": 0,
+        "vicrop": 0,
+        "budget_direct": 0,
+        "cache_fixed": 0,
+        "supported22": 0
+      },
+      "local_regrading_exact_match": true
+    },
+    "docvqa": {
+      "samples": 200,
+      "unique_images": 180,
+      "metric": "anls_lmms",
+      "predictions_sha256": "ef6477b5c2830abb74df28b79b5ac2ecfcf5ad7a2b1559c1ffd9cab70990f910",
+      "accuracy_percent": {
+        "direct": 69.76367619163914,
+        "vicrop": 72.3979727129195,
+        "budget_direct": 88.52489279667515,
+        "cache_fixed": 89.09771258228318,
+        "supported22": 70.89574977753225
+      },
+      "failed_methods": {
+        "direct": 0,
+        "vicrop": 0,
+        "budget_direct": 0,
+        "cache_fixed": 0,
+        "supported22": 0
+      },
+      "invalid_choice_format": {
+        "direct": 0,
+        "vicrop": 0,
+        "budget_direct": 0,
+        "cache_fixed": 0,
+        "supported22": 0
+      },
+      "local_regrading_exact_match": true
+    },
+    "vstar": {
+      "samples": 191,
+      "unique_images": 191,
+      "metric": "choice_letter",
+      "predictions_sha256": "ba99bd9bc13d56a8305c755a1c2dde8c28f2943aeaad3fd4f9c7b8208e5adfeb",
+      "accuracy_percent": {
+        "direct": 54.45026178010471,
+        "vicrop": 61.25654450261781,
+        "budget_direct": 66.49214659685863,
+        "cache_fixed": 69.10994764397905,
+        "supported22": 61.78010471204188
+      },
+      "failed_methods": {
+        "direct": 0,
+        "vicrop": 0,
+        "budget_direct": 0,
+        "cache_fixed": 0,
+        "supported22": 0
+      },
+      "invalid_choice_format": {
+        "direct": 0,
+        "vicrop": 0,
+        "budget_direct": 0,
+        "cache_fixed": 0,
+        "supported22": 0
+      },
+      "local_regrading_exact_match": true
+    }
+  },
+  "dataset_errors": {},
+  "total_records": 1391,
+  "total_designated_method_predictions": 6955,
+  "raw_archive_checks": [
+    {
+      "status": "passed",
+      "files": 4309,
+      "roots": [
+        "multibench_v1_chartqa",
+        "multibench_v1_vstar"
+      ],
+      "archive_sha256": "967308aa24f9af92bbf20c55ace47ebb6d4fb95b5d348580f86ae211fc9cb9dc"
+    },
+    {
+      "status": "passed",
+      "files": 2204,
+      "roots": [
+        "multibench_v1_docvqa"
+      ],
+      "archive_sha256": "bb6421baaff08247a1966c89595e260847b148b2745dce15df0d6b0d745e329a"
+    },
+    {
+      "status": "passed",
+      "files": 8805,
+      "roots": [
+        "multibench_v1_hrbench4k_sharded"
+      ],
+      "archive_sha256": "ddf18952695147868dadb35d50296c2e007cd2c37a850276661a16f56cbb4e5d"
+    }
+  ],
+  "raw_files_sha256_verified": 15318,
+  "redundant_hr_source_archive": {
+    "sha256": "e7566d63ae23ca348d1a0f6b4f0147cf0f4ce30d7b03c5715bb6edc06fd74929",
+    "transport_checksum_verified": true,
+    "scope": "original prefix run including redundant suffix plus all three independent shards"
+  },
+  "superseded_initial_task": {
+    "dataset": "hrbench4k",
+    "initial_status": "intentionally stopped redundant original worker",
+    "resolution": "fixed disjoint ranges merged; all 800 IDs, budgets, crops and raw artifact hashes verified; original error log retained"
+  },
+  "post_run_model_verification": "all two weight shards and nine configuration/tokenizer blobs match frozen official identities",
+  "no_combined_cross_metric_average": true
+}

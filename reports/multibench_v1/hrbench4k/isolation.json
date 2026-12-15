@@ -1,0 +1,56 @@
+{
+  "shard_isolation_reports": [
+    {
+      "landlock_abi": 6,
+      "ground_truth_read_probes": [
+        {
+          "file": "ground_truth.jsonl",
+          "result": "PermissionError"
+        },
+        {
+          "file": "hr_bench_4k.parquet",
+          "result": "PermissionError"
+        }
+      ]
+    },
+    {
+      "landlock_abi": 6,
+      "ground_truth_read_probes": [
+        {
+          "file": "ground_truth.jsonl",
+          "result": "PermissionError"
+        },
+        {
+          "file": "hr_bench_4k.parquet",
+          "result": "PermissionError"
+        }
+      ]
+    },
+    {
+      "landlock_abi": 6,
+      "ground_truth_read_probes": [
+        {
+          "file": "ground_truth.jsonl",
+          "result": "PermissionError"
+        },
+        {
+          "file": "hr_bench_4k.parquet",
+          "result": "PermissionError"
+        }
+      ]
+    },
+    {
+      "landlock_abi": 6,
+      "ground_truth_read_probes": [
+        {
+          "file": "ground_truth.jsonl",
+          "result": "PermissionError"
+        },
+        {
+          "file": "hr_bench_4k.parquet",
+          "result": "PermissionError"
+        }
+      ]
+    }
+  ]
+}

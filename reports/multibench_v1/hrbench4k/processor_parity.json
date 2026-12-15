@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "sample_id": "hrbench4k:0",
+  "source_image_sha256": "2f9accf23b394e551dc427b7e9df0030020b3a39aeb7bf9b99a4e4ed8cea57ac",
+  "checks": [
+    {
+      "images": 1,
+      "cap": 256,
+      "all_tensor_values_exact": true
+    },
+    {
+      "images": 1,
+      "cap": 768,
+      "all_tensor_values_exact": true
+    },
+    {
+      "images": 2,
+      "cap": 256,
+      "all_tensor_values_exact": true
+    },
+    {
+      "images": 2,
+      "cap": 704,
+      "all_tensor_values_exact": true
+    }
+  ]
+}

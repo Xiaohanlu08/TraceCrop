@@ -7,6 +7,12 @@ folder=root/"reports/multibench_v1"
 names=["direct","vicrop","budget_direct","cache_fixed","supported22"]
 datasets=["docvqa","chartqa","vstar","hrbench4k"]
 reports={name:json.loads((folder/name/"scores.json").read_text()) for name in datasets}
+audit=json.loads((folder/"workflow_final_summary.json").read_text())
+assert audit["status"]=="completed_and_verified"
+for name,r in reports.items():
+    proof=audit["completed_datasets"][name]
+    assert proof["local_regrading_exact_match"]
+    assert proof["predictions_sha256"]==r["predictions_sha256"]
 lines=["# Frozen multi-benchmark results v1","",
     "Five methods use identical verified Qwen2.5-VL-3B weights, greedy decoding and 64 output tokens. Parameters and selected questions were frozen before inference. Scores below are on different metrics and must not be averaged.","",
     "| Dataset / metric | Records | Native | ViCrop | Full image 3N | V4 cache | V5 support22 |",
@@ -14,6 +20,7 @@ lines=["# Frozen multi-benchmark results v1","",
 labels={"docvqa":"DocVQA / ANLS (LMMS)","chartqa":"ChartQA / relaxed accuracy", "vstar":"V*Bench / strict MC accuracy", "hrbench4k":"HR-Bench 4K / mean rotation MC accuracy"}
 for dataset,r in reports.items():
     lines.append("| "+labels[dataset]+" | "+str(r["samples"])+" | "+" | ".join(f'{r["accuracy_percent"][n]:.2f}' for n in names)+" |")
+lines.extend(["", "V4 has higher point estimates than original ViCrop on all four domains; its adjusted intervals exclude zero on DocVQA, ChartQA and HR-Bench, while the V*Bench adjusted interval crosses zero. All four descriptive V4-minus-full-image intervals cross zero. Thus these runs support improvement over the original low-resolution baseline but do not establish a crop-localization advantage over simply adding full-image detail. V5 support22 has no confirmed gain on any domain and its DocVQA point estimate decreases; it remains experimental."])
 lines.extend(["","DocVQA is a frozen 200/5,349 validation subset; ChartQA is 200/2,500 test questions with equal human/augmented strata. V*Bench uses all 191 questions. HR-Bench uses all 800 4K records, representing 200 logical questions and 177 images, with four option rotations per question. MC extraction is deterministic and uses no GPT judge, which differs from some published evaluation protocols. Prior TextVQA results used a 20-token limit and are not the same decoding protocol.","",
     "## Primary paired contrasts","",
     "Intervals cluster by original image, preserving repeated questions/rotations. Eight primary comparisons use Bonferroni-adjusted approximate 99.375% individual bootstrap intervals; 95% intervals are descriptive. Each uses 5,000 resamples. V4 and V5 are separate preselected candidates.","",
@@ -44,6 +51,7 @@ for dataset,r in reports.items():
 hr=reports["hrbench4k"]
 lines.extend(["", "HR-Bench secondary diagnostic, all four option rotations correct (%): "+", ".join(f'{name} {value:.2f}' for name,value in hr["secondary_all_four_rotations_correct_percent"].items())+". This is not the primary score.","",
     "CPU checks verified exact PIL/legacy PNG-base64 processor tensor equality for four view/budget settings on the first image of each domain. All inference shards were denied label/source-annotation reads through Landlock. Selection, image hashes, processor checks, predictions, configuration/model provenance, artifact inventories, format failures and scores are retained beside this report. HR-Bench was partitioned into four fixed disjoint ranges for throughput with unchanged inference code and parameters; original redundant prefix-run artifacts are preserved separately. No scores selected samples or stopping points.","",
+    f'All four score JSON reports were reproduced exactly by independent local regrading. The downloaded raw artifacts passed {audit["raw_files_sha256_verified"]:,} per-file SHA256 checks. The original redundant HR worker interruption is resolved explicitly in the [final workflow audit](multibench_v1/workflow_final_summary.json), with its original error record retained. Weight/configuration/tokenizer hashes were reverified after inference.',"",
     "These comparisons do not establish SOTA. DocVQA and ChartQA are subsets, the shared-server timings are not isolated, and a nonzero point estimate alone is not confirmation of transfer. See [the frozen protocol](MULTIBENCH_V1_PROTOCOL.md) and the per-dataset score JSON files for category details and all uncertainty estimates.",""])
 (root/"reports/MULTIBENCH_V1_RESULTS.md").write_text("\n".join(lines),encoding="utf-8")
 print("reports/MULTIBENCH_V1_RESULTS.md")

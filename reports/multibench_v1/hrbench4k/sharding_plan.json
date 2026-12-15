@@ -1,0 +1,31 @@
+{
+  "ranges": [
+    [
+      0,
+      200
+    ],
+    [
+      200,
+      400
+    ],
+    [
+      400,
+      600
+    ],
+    [
+      600,
+      800
+    ]
+  ],
+  "frozen": {
+    "runner": "b8a0739f0ce2262b5c094cd294e6638d5b3c4593664ab9081fb4fc1e04c3a1cc",
+    "config": "a83c445338e27ab333b18279bca48131544747b57108aec9117cb5fed8b46937"
+  },
+  "reason": "parallel throughput; no score-based selection",
+  "original_prefix": "/mnt/hys/work/TraceCrop/outputs/multibench_v1_hrbench4k",
+  "excluded_gpu": 6,
+  "preexisting_jobs_never_stopped": true,
+  "stopped_own_redundant_processes": [
+    2870951
+  ]
+}
