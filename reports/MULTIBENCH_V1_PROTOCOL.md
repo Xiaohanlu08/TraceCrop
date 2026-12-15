@@ -1,0 +1,26 @@
+# Frozen cross-domain evaluation v1
+
+This experiment tests transfer beyond TextVQA without selecting parameters on the new domains. Dataset selection and configuration were frozen before inference in `data/multibench_v1/evaluation_plan.json`. See `configs/multibench_v1.json`.
+
+| Dataset | Frozen revision | Evaluation records | Original images | Metric |
+| --- | --- | ---: | ---: | --- |
+| lmms-lab-encoder/DocVQA | 539088ef8a8ada01ac8e2e6d4e372586748a265e | 200 of 5,349 validation questions | 180 | pinned LMMS ANLS |
+| lmms-lab-encoder/ChartQA | 9e63b7df1592a1c2158e735cc1725454aef0d6d9 | 200 of 2,500 test questions; 100 human and 100 augmented | 192 | relaxed accuracy |
+| craigwu/vstar_bench | d9ae62c903da0c98336e85c5ee89cd863b04b4da | full 191 | 191 | strict option-letter accuracy |
+| DreamMr/HR-Bench | 83b9013d6293b85dc507e87199ca52517536939c | full 4K split: 800 rotations of 200 logical questions | 177 | mean accuracy over four option rotations |
+
+Total: 1,391 records, including repeated HR-Bench option rotations. Sampling seed is 20261221. This is a broad transfer evaluation, not a full DocVQA/ChartQA leaderboard submission. Never average ANLS, relaxed accuracy and multiple-choice accuracy into one headline score.
+
+The Hugging Face mirror is transport only: revision and advertised LFS SHA256 or Git-blob checksums are verified. Original image bytes are preserved; no oracle region or ground-truth answer enters inference. Questions, labels, image provenance and exact selection are separate files. Landlock prevents the inference child from reading labels and source annotation/parquet files, with denial probes recorded.
+
+Five frozen methods share verified Qwen2.5-VL-3B-Instruct weights, BF16, eager attention, greedy decoding and a 64-token output limit: native `direct`, original layer-22 `vicrop`, a simple full-image `budget_direct` at at most 3N visual tokens, V4 `cache_fixed`, and experimental V5 `supported22`. V4 allocation and V5 support-gate parameters are unchanged. Supported22 preserves original crop dimensions and visual-token budget, changing its center using image-gradient support. This prior is not a physical law or calibrated probability. The multilayer candidates previously failed to beat the simpler candidate on development data and are not tuned here. Previous TextVQA runs used 20 output tokens and cannot be pooled as the same decoding protocol.
+
+PIL image inputs replace PNG/base64 transport only after exact equality of input IDs, image grids and pixel tensors is checked against the unchanged upstream processor on the first image of each domain for all four view/budget configurations. This does not change model image resolution settings. Every prediction records actual processed token counts, input IDs, crop boxes, output length and errors; an independent exporter checks geometry and budgets.
+
+Metric implementations are extracted from hash-pinned LMMS sources without importing their task frameworks: `lmms_metrics.py` blob 27860c909f3466fd8a6c05defd5703014a46497f and `chartqa_utils.py` blob 50da6f5a1f882257f9689d288e7f3734a05f0b50. Preserve the ANLS 0.5 boundary and ChartQA zero-target exact-string fallback. Multiple-choice parsing accepts only an unambiguous answer letter with a small fixed set of wrappers; no GPT extraction or label-guided matching. Thus HR-Bench scores need this protocol qualifier when comparing papers using a GPT judge. Four-rotation all-correct accuracy is a secondary diagnostic, not the primary HR-Bench score.
+
+Failed methods receive zero and remain in the denominator. Invalid option formats and output-limit hits are counted. Primary contrasts are cache_fixed minus vicrop and supported22 minus vicrop on each dataset, eight comparisons total. Report paired image-cluster bootstrap intervals with 5,000 resamples, seed 20261221: descriptive 95% intervals and Bonferroni-adjusted 99.375% individual intervals. HR-Bench rotations stay together through image clustering. Other contrasts are exploratory. Subsets have limited power and a negative or inconclusive result must remain visible.
+
+GPU 6 is excluded. A scheduler leases one job per allowed GPU only when free memory is at least 18,000 MiB and instantaneous utilization at most 15%; existing processes are never stopped. Shared-server contention can resume. Accounted component times exclude disk trace writes and do not establish isolated wall-clock speedups. Dense attention work and actual visual tokens accompany timing. Each method's counters attribute shared localization forwards to its standalone cost.
+
+Reproduction sequence: download assets with `scripts/download_benchmark_assets.py`; freeze inputs with `scripts/prepare_multibench.py`; provision the hash-pinned metric references under `external/benchmark_metrics`; run `scripts/multibench_workflow.py`. The workflow independently grades and verifies each completed domain. Inference packages follow the verified environment (torch 2.7.1+cu128, transformers 4.50.0); asset preparation used requests 2.34.2, pyarrow 25.0.1, pandas 2.3.3, datasets 5.0.1. Raw artifacts stay outside Git; exported prediction records, provenance hashes, metric sources, isolation reports and verification summaries are tracked.
