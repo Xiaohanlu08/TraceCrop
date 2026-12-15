@@ -1,0 +1,13 @@
+# Verified on Python 3.10 / H200. Install in a dedicated environment.
+# torch/torchvision CUDA wheels must match the target machine.
+torch==2.7.1
+torchvision==0.22.1
+transformers==4.50.0
+scipy==1.13.1
+scikit-image==0.25.2
+qwen-vl-utils==0.0.14
+accelerate==1.15.0
+numpy==2.2.6
+Pillow==12.3.0
+tokenizers==0.21.4
+huggingface-hub==0.36.2

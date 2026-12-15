@@ -1,0 +1,16 @@
+{
+  "metric": "casefolded exact match for smoke diagnostics, NOT standard TextVQA VQA accuracy",
+  "predictions_sha256": "870229fc93a0055ae8a8a61efaff6d0c3a0a6709d90b79aea5fb966f7eddee9b",
+  "samples": 3,
+  "failed": 0,
+  "correct": {
+    "direct": 2,
+    "vicrop": 2,
+    "random_crop": 2
+  },
+  "accuracy": {
+    "direct": 0.6666666666666666,
+    "vicrop": 0.6666666666666666,
+    "random_crop": 0.6666666666666666
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "source_sha256": "84c4e113c362401e846af991e4c567ec91a10779230b995d7259ed6a1403f934",
+  "selection": "first 20 records in existing adapted validation file; no outcome filtering",
+  "limitation": "VisReason-adapted TextVQA subset, single target; not official TextVQA accuracy",
+  "question_transform": "remove exact localization-instruction suffix",
+  "count": 20
+}
