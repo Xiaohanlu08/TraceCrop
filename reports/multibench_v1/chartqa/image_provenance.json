@@ -1,0 +1,1602 @@
+[
+  {
+    "sample_id": "chartqa:6",
+    "source_row": 6,
+    "image_sha256": "2c62ffa7dbb59bfc14a07abe045eb3bbaa99bffb50a323c15194b03169b0115a",
+    "image_bytes": 47627,
+    "width": 310,
+    "height": 404
+  },
+  {
+    "sample_id": "chartqa:27",
+    "source_row": 27,
+    "image_sha256": "6f0316354d7c031efb2470b2e8b6d585a99fa71e2941f6a3aea18ded2033542f",
+    "image_bytes": 18672,
+    "width": 184,
+    "height": 326
+  },
+  {
+    "sample_id": "chartqa:39",
+    "source_row": 39,
+    "image_sha256": "c0bd7a174a5bc1baca72c7dc7de9407a00d4244ed45bd0192d7d75503231771d",
+    "image_bytes": 37334,
+    "width": 200,
+    "height": 372
+  },
+  {
+    "sample_id": "chartqa:42",
+    "source_row": 42,
+    "image_sha256": "a0b4f2c65b74db789bbdb4c9b8057751a2755c4cee9eafdee2a8da491f576cd3",
+    "image_bytes": 27265,
+    "width": 309,
+    "height": 288
+  },
+  {
+    "sample_id": "chartqa:66",
+    "source_row": 66,
+    "image_sha256": "0a9ca5a72ef785e01d146b5c04ca6171dcc8d7a31c8397580a28901cde6f4d9d",
+    "image_bytes": 52702,
+    "width": 415,
+    "height": 462
+  },
+  {
+    "sample_id": "chartqa:77",
+    "source_row": 77,
+    "image_sha256": "b0231b9e34dad8f8e70ce2b7a171eeeaaf6a8d9d5f3a9051ffa14a962fa0916e",
+    "image_bytes": 35886,
+    "width": 309,
+    "height": 350
+  },
+  {
+    "sample_id": "chartqa:113",
+    "source_row": 113,
+    "image_sha256": "d1cbd09413c6ba29b221d8394c2410ceebf18442ad4d706e5a7e35f26fe76ca7",
+    "image_bytes": 33957,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:120",
+    "source_row": 120,
+    "image_sha256": "325d4557f7e8fe6a364be9992785c6d335c95d9682df725a515fc42a3f272285",
+    "image_bytes": 40911,
+    "width": 415,
+    "height": 306
+  },
+  {
+    "sample_id": "chartqa:143",
+    "source_row": 143,
+    "image_sha256": "0d6201c0b3a1c05fbfb1f721509c76598c8a0be42b8ae8a4fed09814eb675637",
+    "image_bytes": 45770,
+    "width": 369,
+    "height": 381
+  },
+  {
+    "sample_id": "chartqa:179",
+    "source_row": 179,
+    "image_sha256": "57c7b1d2b1cc6d99f9a9da9e55d050b65b90f5dfc6a38276f5b22c1843308ac8",
+    "image_bytes": 34746,
+    "width": 200,
+    "height": 447
+  },
+  {
+    "sample_id": "chartqa:190",
+    "source_row": 190,
+    "image_sha256": "273ae9793134dc460b2a599a49a6facf5a9eec6370034abefb3e5eb497d4b6ef",
+    "image_bytes": 41305,
+    "width": 309,
+    "height": 392
+  },
+  {
+    "sample_id": "chartqa:203",
+    "source_row": 203,
+    "image_sha256": "d6d333618e21ca883c106d9acb2fadc3f16cd312b0f9beb59c3a25d8e9156a9e",
+    "image_bytes": 28833,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:215",
+    "source_row": 215,
+    "image_sha256": "2da0acecb8545365046d8d8b33da12dc976bb0cb296866ae38aa211fc37ae11d",
+    "image_bytes": 37867,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:246",
+    "source_row": 246,
+    "image_sha256": "9a05ac1743a30ccd40abf98b8052e3b3e1941c8f27168012b86971e78805f06b",
+    "image_bytes": 31349,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:256",
+    "source_row": 256,
+    "image_sha256": "05833fb3797e5c7c753e741b4ab02682f90e8a60f31d73b7a1be1770774e7066",
+    "image_bytes": 35957,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:269",
+    "source_row": 269,
+    "image_sha256": "9884f77d80be810c83ff88d986295abf521d0f4af03aea4c0403b7c1aaa7d8c9",
+    "image_bytes": 30692,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:287",
+    "source_row": 287,
+    "image_sha256": "fec3d2d502f94021f161b6ee1112a68311bba379e9e1aec8c6edafb555511b99",
+    "image_bytes": 41371,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:288",
+    "source_row": 288,
+    "image_sha256": "76c82b057362a3cfb887dd94e82fa755c74d2f8b4521a697c2dd464caae341a3",
+    "image_bytes": 34754,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:308",
+    "source_row": 308,
+    "image_sha256": "49cda1197e7d274c4731f40a0ee24e96c6b0caa0ecadd75da526d74e8f1c04ad",
+    "image_bytes": 46664,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:315",
+    "source_row": 315,
+    "image_sha256": "aa36fa8df4caf4365911dd756a7fc26751997de14413d9da976415404b183faa",
+    "image_bytes": 32213,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:336",
+    "source_row": 336,
+    "image_sha256": "e67b1715d774d66faa1bd0b7ee27a01adb9a01e0e628a6a24cfb583572d92520",
+    "image_bytes": 35344,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:355",
+    "source_row": 355,
+    "image_sha256": "2b068d51720d3e948baa9cf828ebf9d4064bc8fcc0bdd639ce4b6ab03d669416",
+    "image_bytes": 45452,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:356",
+    "source_row": 356,
+    "image_sha256": "9ba6888027c2ac3bb171b9a6be9f396332d3f6c9b479dfd818da99ec3f97eaf6",
+    "image_bytes": 38204,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:361",
+    "source_row": 361,
+    "image_sha256": "154c5d242ccf3ead5d89360218891549a2a3743b8a607e174f1b8e73cd59bcf0",
+    "image_bytes": 19955,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:377",
+    "source_row": 377,
+    "image_sha256": "b706581f8dbbc3794ccbab720375c2f27dedf499a62ad9d36fa6e1f209df3661",
+    "image_bytes": 32977,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:387",
+    "source_row": 387,
+    "image_sha256": "cdc3ba0fff383515194791b1c17467957d3c31041427fe329ee7618ab4079c97",
+    "image_bytes": 49254,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:393",
+    "source_row": 393,
+    "image_sha256": "6202ea5997285d48377534a28cb2dd094f3977142001f202fbe06ddac1bab37e",
+    "image_bytes": 68738,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:406",
+    "source_row": 406,
+    "image_sha256": "0a088ceb46abf853b0d1c8e6f26cccb99cb30b6c48564415aa56f90a1132a34e",
+    "image_bytes": 34669,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:435",
+    "source_row": 435,
+    "image_sha256": "0691909be6931af2b6992afc82acdbdd88027266cedd34eba3993c49cc904443",
+    "image_bytes": 42059,
+    "width": 858,
+    "height": 507
+  },
+  {
+    "sample_id": "chartqa:454",
+    "source_row": 454,
+    "image_sha256": "53b835bd7558b5d2ee75ffac8370a98687fe364fdd6b87e28ecf762aa62656c0",
+    "image_bytes": 170317,
+    "width": 620,
+    "height": 672
+  },
+  {
+    "sample_id": "chartqa:455",
+    "source_row": 455,
+    "image_sha256": "53b835bd7558b5d2ee75ffac8370a98687fe364fdd6b87e28ecf762aa62656c0",
+    "image_bytes": 170317,
+    "width": 620,
+    "height": 672
+  },
+  {
+    "sample_id": "chartqa:481",
+    "source_row": 481,
+    "image_sha256": "2a41c65ad5b7c3936edeae755322f2e8c248065b6121e491545e90db7d544739",
+    "image_bytes": 52435,
+    "width": 310,
+    "height": 418
+  },
+  {
+    "sample_id": "chartqa:484",
+    "source_row": 484,
+    "image_sha256": "0069631ba7c64611a26912a22439ad4c1d103c5bf85ae0bfb0d9363fcaa812b4",
+    "image_bytes": 71889,
+    "width": 420,
+    "height": 426
+  },
+  {
+    "sample_id": "chartqa:487",
+    "source_row": 487,
+    "image_sha256": "a4a71be341a18616873ac9776d1e39d6cef55c139d66462bed4aff549f50da54",
+    "image_bytes": 43509,
+    "width": 310,
+    "height": 461
+  },
+  {
+    "sample_id": "chartqa:500",
+    "source_row": 500,
+    "image_sha256": "78e2da576383889dc088f1d728772cc0162b63c79742bb0ab4dc2330aa218649",
+    "image_bytes": 46834,
+    "width": 415,
+    "height": 322
+  },
+  {
+    "sample_id": "chartqa:519",
+    "source_row": 519,
+    "image_sha256": "df449496ff077284d43dbfeb7180a991673e99fbc15de22e305c88775e518808",
+    "image_bytes": 13691,
+    "width": 858,
+    "height": 507
+  },
+  {
+    "sample_id": "chartqa:532",
+    "source_row": 532,
+    "image_sha256": "a35dd0e402626e8757b06f7274cd0e616e891539a6f0e0423b7abd291f9ff22d",
+    "image_bytes": 13788,
+    "width": 858,
+    "height": 507
+  },
+  {
+    "sample_id": "chartqa:536",
+    "source_row": 536,
+    "image_sha256": "09fa47ff0471d7fd085725641d17235f55c951a5f1d92458515551b3fa5bedfa",
+    "image_bytes": 11701,
+    "width": 858,
+    "height": 507
+  },
+  {
+    "sample_id": "chartqa:541",
+    "source_row": 541,
+    "image_sha256": "e5bcb1d4c6010d2bcd7b15d4b55d1a0eae92df35fed1ff13a7f8c877b78855c6",
+    "image_bytes": 14976,
+    "width": 858,
+    "height": 507
+  },
+  {
+    "sample_id": "chartqa:546",
+    "source_row": 546,
+    "image_sha256": "ee8ff79b0325f5667a9f021e87266d2568044ce6a1ea85d467d1c7843eedd254",
+    "image_bytes": 12313,
+    "width": 858,
+    "height": 507
+  },
+  {
+    "sample_id": "chartqa:568",
+    "source_row": 568,
+    "image_sha256": "0f380d80a2717ddd1a08acaa28ba0cae7023276355c0bf9543c00850e4f0cfae",
+    "image_bytes": 36301,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:571",
+    "source_row": 571,
+    "image_sha256": "c93373f4a2f65723db4a50fc0c16c2c2c99639ec99d788841795c5d62822be03",
+    "image_bytes": 48930,
+    "width": 850,
+    "height": 600
+  },
+  {
+    "sample_id": "chartqa:581",
+    "source_row": 581,
+    "image_sha256": "30848daffbfc23e6a8977f64da05320e59d25682fbcc913d9f9d44616ff406c5",
+    "image_bytes": 35402,
+    "width": 858,
+    "height": 507
+  },
+  {
+    "sample_id": "chartqa:584",
+    "source_row": 584,
+    "image_sha256": "d977b6ff3f63d27e7d56bb45d1bf068c579999232de8373017fd16e75acf523a",
+    "image_bytes": 47845,
+    "width": 858,
+    "height": 507
+  },
+  {
+    "sample_id": "chartqa:593",
+    "source_row": 593,
+    "image_sha256": "5ae1ca30c7128df39f77660093c4bee47101d7383c256147d5f4ef170e6410b7",
+    "image_bytes": 33246,
+    "width": 858,
+    "height": 507
+  },
+  {
+    "sample_id": "chartqa:600",
+    "source_row": 600,
+    "image_sha256": "e884e7cab51eb017f2dd272fcc4f87a59f38c8520b6424c0bd32524e88befe8f",
+    "image_bytes": 43974,
+    "width": 858,
+    "height": 507
+  },
+  {
+    "sample_id": "chartqa:601",
+    "source_row": 601,
+    "image_sha256": "e884e7cab51eb017f2dd272fcc4f87a59f38c8520b6424c0bd32524e88befe8f",
+    "image_bytes": 43974,
+    "width": 858,
+    "height": 507
+  },
+  {
+    "sample_id": "chartqa:637",
+    "source_row": 637,
+    "image_sha256": "23b8cd0fe9e445d97a7710e8cdf4f3316ea8dfed3cd0bd49b05fddb98c1cd9c3",
+    "image_bytes": 29699,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:639",
+    "source_row": 639,
+    "image_sha256": "86e7bb586f27c4f05037ac5d4dcd2e1cd01b4bc1a36c1144962c74388112fa6d",
+    "image_bytes": 47995,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:647",
+    "source_row": 647,
+    "image_sha256": "5518a069864b7bb2a39fe41178a762e8fd84c4571e08beb320af1c3c00c4c892",
+    "image_bytes": 50929,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:648",
+    "source_row": 648,
+    "image_sha256": "c2f687acfdf5f550166043be31f073aa1f253974be4242f32ff2cfc64ec19e0e",
+    "image_bytes": 59248,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:653",
+    "source_row": 653,
+    "image_sha256": "39d078d8171bc3b864644ea748b5c76ad546e37bc44798a132e1e020e574d4e5",
+    "image_bytes": 30168,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:664",
+    "source_row": 664,
+    "image_sha256": "ce43028a63ec48b0aa5dc57cdccfe1853215ab4bad77bb2422959afd07fda49b",
+    "image_bytes": 38450,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:666",
+    "source_row": 666,
+    "image_sha256": "802f1db82f5762b36c8896d89b41e6c8b6af8fd6315db11c7b482d89087f5d3b",
+    "image_bytes": 44379,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:675",
+    "source_row": 675,
+    "image_sha256": "c915eba0cc421fa5135a011ca571857182b144584c2bc555c28462844f9f4274",
+    "image_bytes": 37838,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:686",
+    "source_row": 686,
+    "image_sha256": "b6f83c03979a1838bade845713c3170de7bdf21a75baebdb0a3a79174a40e00d",
+    "image_bytes": 45298,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:688",
+    "source_row": 688,
+    "image_sha256": "a5975df8d6c7cf8935f39ac9e947cda318556086a14b6209a1843d9fef6b63db",
+    "image_bytes": 35348,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:694",
+    "source_row": 694,
+    "image_sha256": "1b4c64be96dc0796f3359b8e5abcc9635b0cda418d7eca4cc424c91be29def60",
+    "image_bytes": 30592,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:732",
+    "source_row": 732,
+    "image_sha256": "44913fbc75c4079ffa67bef5dbfd5412d19622c942ef49e4f88577cf2d5da444",
+    "image_bytes": 44398,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:759",
+    "source_row": 759,
+    "image_sha256": "c9c35ed950295c7c7414e7a2c9d32292dabdfc5d3366a5755b8158270463c7a4",
+    "image_bytes": 50424,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:760",
+    "source_row": 760,
+    "image_sha256": "0b778e9fb2aab32692ac3335e309685484868e88f37abc071d77f2bcccb09a24",
+    "image_bytes": 48280,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:763",
+    "source_row": 763,
+    "image_sha256": "3036fe459bed464b5b08dd81e6765c64ac20f34b5449e439a63e86be7737f8eb",
+    "image_bytes": 45950,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:769",
+    "source_row": 769,
+    "image_sha256": "70db6d37af206ca7cab7bc6e315dccf7542d31a6f9f1d9c79d9e6ab86a85bfd4",
+    "image_bytes": 43521,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:777",
+    "source_row": 777,
+    "image_sha256": "c8bc50f26db49da588daccf20619b74c86422c1bd8765981a99cb4b143554a6c",
+    "image_bytes": 50848,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:791",
+    "source_row": 791,
+    "image_sha256": "62e7f9ef7a1a151ec2d08dd1083ee26be163c7667da2eb93e204a8f864fb6a95",
+    "image_bytes": 47604,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:798",
+    "source_row": 798,
+    "image_sha256": "751f0d4f5687b8b5d68d6a44be95f1657e00f7ba3717d005f8ec9851a46dcace",
+    "image_bytes": 43985,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:801",
+    "source_row": 801,
+    "image_sha256": "0ade1fa5fe6b3f09fc6775afaf42dab1774c79a548aa5b5502249a64be68654b",
+    "image_bytes": 35469,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:828",
+    "source_row": 828,
+    "image_sha256": "18214675028db37c13d80385373a8136053ab95e522ea76e7516f93131f0b77e",
+    "image_bytes": 41978,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:842",
+    "source_row": 842,
+    "image_sha256": "00a2105703ffc389ae717de61b8d4bdb3410544706ca22e21244b5dc301d02cf",
+    "image_bytes": 38351,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:852",
+    "source_row": 852,
+    "image_sha256": "566720dbf1481f1d5cc24e1b15f2db2d9164c367ed7376f73b887622026c991c",
+    "image_bytes": 80397,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:866",
+    "source_row": 866,
+    "image_sha256": "44090a4d974a56c262f063eaa088e970d6e411f55dfa4a42abe3161d094e1628",
+    "image_bytes": 36929,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:880",
+    "source_row": 880,
+    "image_sha256": "bab61d34e00f0335acb7017fa02f110b49b2b47261502926deb2c5dd75fdc922",
+    "image_bytes": 37017,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:882",
+    "source_row": 882,
+    "image_sha256": "a5e9c6e1472c2e4c51e543b86ae567fbff21f3f88e3eda197503ff30d411a83c",
+    "image_bytes": 34919,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:884",
+    "source_row": 884,
+    "image_sha256": "ad33f999507d698383f0b7206fcbb9c278239fec91a6b49f7335d720655b7df9",
+    "image_bytes": 46935,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:887",
+    "source_row": 887,
+    "image_sha256": "180bc8338b2b1175bece9b7937b8f908fa288346379048037a092f90907c399f",
+    "image_bytes": 48467,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:897",
+    "source_row": 897,
+    "image_sha256": "f34740b12013855e55811c677486180ad568ca63bca254e3d9baca9fa8fc85e7",
+    "image_bytes": 83156,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:912",
+    "source_row": 912,
+    "image_sha256": "4e2973189d26805a11837f06c436d6a3db546f0d6557dad2a9f51f6252591bb7",
+    "image_bytes": 43467,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:913",
+    "source_row": 913,
+    "image_sha256": "4e2973189d26805a11837f06c436d6a3db546f0d6557dad2a9f51f6252591bb7",
+    "image_bytes": 43467,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:922",
+    "source_row": 922,
+    "image_sha256": "3fc2743babb42cda6f449bd21b59652b18c032b0e16673b2cf3694e0fd9a1def",
+    "image_bytes": 59718,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:936",
+    "source_row": 936,
+    "image_sha256": "626797923157b92889f87675028b43e4a1479bf41b29f76fb38d212955777ed0",
+    "image_bytes": 62223,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:992",
+    "source_row": 992,
+    "image_sha256": "857d3faa5ca5f50221d18294de1192c14c0ce081eea6d40135d261bb77eadd55",
+    "image_bytes": 49789,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1027",
+    "source_row": 1027,
+    "image_sha256": "e604159c5c31affad1df30a29eba43d7d622dabe4f51ed9bf686705fdac4f1be",
+    "image_bytes": 58055,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1053",
+    "source_row": 1053,
+    "image_sha256": "0ed863bf09463558be8608e8c6f0fcb57189d69528c0082c7f03f68d4c38aa59",
+    "image_bytes": 42685,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1054",
+    "source_row": 1054,
+    "image_sha256": "992fc904d237adc292d8167152257c001af182241476f797034ae6f467570dcf",
+    "image_bytes": 33176,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1066",
+    "source_row": 1066,
+    "image_sha256": "031c051afa0ccdc304b4c5620ea7045cffc1a9008963fcb98c61dcc7b5b64469",
+    "image_bytes": 57385,
+    "width": 800,
+    "height": 726
+  },
+  {
+    "sample_id": "chartqa:1068",
+    "source_row": 1068,
+    "image_sha256": "01044feeda27a942b6e4768ac5bb41e2aaa15ddedcc394bcbd1f2932f616efb9",
+    "image_bytes": 37142,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1087",
+    "source_row": 1087,
+    "image_sha256": "08647c9f01183190b50f545e0041b7c156f65bb6113dd58644158f8863d69cbe",
+    "image_bytes": 32220,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1096",
+    "source_row": 1096,
+    "image_sha256": "d5c9c43e8fb1b35ef9865f8b41611e1f5518d0ecf4385df574dbd77473e8f98d",
+    "image_bytes": 33263,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1112",
+    "source_row": 1112,
+    "image_sha256": "43e82c69978f533be6dd0849509254fe5851ddbff82265fc908140e09635d877",
+    "image_bytes": 40760,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1117",
+    "source_row": 1117,
+    "image_sha256": "2dee85a9fad20a1a7c583dad75f3919f59bee20612c4a0872ae68715413bd009",
+    "image_bytes": 37291,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1163",
+    "source_row": 1163,
+    "image_sha256": "2396abae93c2ce2639ffe3bbe4390f4ee4c77edc7e8e7fbd80c498a0b8003223",
+    "image_bytes": 52624,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1164",
+    "source_row": 1164,
+    "image_sha256": "ac81682a185f32a5088878414d6277ac033ca683330f7c4b50b28f4881662cd8",
+    "image_bytes": 40455,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1181",
+    "source_row": 1181,
+    "image_sha256": "79ab6cb66812217f3c97151213fc11b2374d34e10c2626103c8b63344cb0c096",
+    "image_bytes": 60218,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1183",
+    "source_row": 1183,
+    "image_sha256": "18f77a73f8e2a715aed961609a504a780cff2bc8b0f59da3a85179b4edb52e63",
+    "image_bytes": 66086,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1199",
+    "source_row": 1199,
+    "image_sha256": "33c693b07c1c3506175f575dda068606febf49f8ec05f850baaa1a0e4e752581",
+    "image_bytes": 46727,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1201",
+    "source_row": 1201,
+    "image_sha256": "fdc058fd9f54fb0aef528e8817873cb419ec965e7f414e1d72e0012c0947dcbb",
+    "image_bytes": 36038,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1205",
+    "source_row": 1205,
+    "image_sha256": "109db1fb7081738e8ed7f00a84fd10913cff7da38b186c93970bb633dad645c9",
+    "image_bytes": 35700,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1210",
+    "source_row": 1210,
+    "image_sha256": "cea6a1b72c5f9934cf011e8c35742240b37014d54afe26d289c0e0ebefca7c96",
+    "image_bytes": 43135,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1243",
+    "source_row": 1243,
+    "image_sha256": "9ea03387d99951bca235766bd567e1e95966f0587d7c198aa00ab1494e9e8215",
+    "image_bytes": 37407,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1249",
+    "source_row": 1249,
+    "image_sha256": "ba386024d33bf8676a7b3455e04f7c1a414b56e3d7533e845f2ef78d48a08b5f",
+    "image_bytes": 37546,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1272",
+    "source_row": 1272,
+    "image_sha256": "f755f248f1e2bb00af45aa60354afe2a3045a564e837d76e3ded545b8d54ab61",
+    "image_bytes": 35417,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1279",
+    "source_row": 1279,
+    "image_sha256": "b6f83c03979a1838bade845713c3170de7bdf21a75baebdb0a3a79174a40e00d",
+    "image_bytes": 45298,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1285",
+    "source_row": 1285,
+    "image_sha256": "c8bc50f26db49da588daccf20619b74c86422c1bd8765981a99cb4b143554a6c",
+    "image_bytes": 50848,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1320",
+    "source_row": 1320,
+    "image_sha256": "f93318dd3fe665ce7c461363dfb47537735a4c2df55489a1b0ddb4f71794f575",
+    "image_bytes": 47634,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1321",
+    "source_row": 1321,
+    "image_sha256": "8dfbcc2109888ed1a2d3a745c57c9ef89df89096888ea7db539b480313347ec4",
+    "image_bytes": 39873,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1336",
+    "source_row": 1336,
+    "image_sha256": "f50cf0458f27038b68f13e6578d240f55836330b14f49fcdd439e5053b4c9863",
+    "image_bytes": 32613,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1344",
+    "source_row": 1344,
+    "image_sha256": "31b7a0cc2e9fd5f0d0018550d45e298f00467d24f5136d87b61f077b6b7511a8",
+    "image_bytes": 45225,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1370",
+    "source_row": 1370,
+    "image_sha256": "195c53ef17e90664d4a57329705fa4e99f05356ede4bfcde670f114d4a9edb99",
+    "image_bytes": 32989,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1372",
+    "source_row": 1372,
+    "image_sha256": "4350a30d55558ec83160cf8a1bb475dad61b68a9818dd67b85dd646559ef09a0",
+    "image_bytes": 51531,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1387",
+    "source_row": 1387,
+    "image_sha256": "a92c6df97b13126e4eca53c85ce3b6a261ca2d2ba59e1a3df19e04329f84e442",
+    "image_bytes": 34866,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1392",
+    "source_row": 1392,
+    "image_sha256": "660adcc1f97a135be4557f03c78e7870106dbf6839eae0b4731d8055d490f7e9",
+    "image_bytes": 62592,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1400",
+    "source_row": 1400,
+    "image_sha256": "a64f2dcae594021eb211000862d22442eb345f97f9ac45b89f92079a5c5afb15",
+    "image_bytes": 73693,
+    "width": 800,
+    "height": 1046
+  },
+  {
+    "sample_id": "chartqa:1418",
+    "source_row": 1418,
+    "image_sha256": "55218d44d116040c440fc9d23914b1a47e9edf1f451860820968d3e25bee0944",
+    "image_bytes": 35142,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1422",
+    "source_row": 1422,
+    "image_sha256": "7c284ef27b148481559c92a5e9e56a7d706e2bee786cfd92fcaba3d5513da9b9",
+    "image_bytes": 33532,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1426",
+    "source_row": 1426,
+    "image_sha256": "1716665dab8428cf48b0637fc7028a0d66404ec3097d076f3b901615750120c8",
+    "image_bytes": 42554,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1429",
+    "source_row": 1429,
+    "image_sha256": "83b24c7c0c5e2b6e84fe84806bc707b74d4aadb985bbb25744b816ae4dc59e5e",
+    "image_bytes": 52476,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1442",
+    "source_row": 1442,
+    "image_sha256": "dec8c5bb287ad599d696d52bdbe5ba31308021b0de9a739fb981d6eabd72988a",
+    "image_bytes": 63539,
+    "width": 800,
+    "height": 926
+  },
+  {
+    "sample_id": "chartqa:1444",
+    "source_row": 1444,
+    "image_sha256": "db3085ad44781accb6d2b0343d219a0a55f350d53278d0eab33f6079dee16a38",
+    "image_bytes": 34038,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1449",
+    "source_row": 1449,
+    "image_sha256": "299a00f498defeed4961826d84952cc61f7acc726346d83e4b5b4a21105788f3",
+    "image_bytes": 37343,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1460",
+    "source_row": 1460,
+    "image_sha256": "dbe6a965d2880623a3c9b042c7bfc577105e26e1af2d96a83c0625f6f95f514b",
+    "image_bytes": 42152,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1463",
+    "source_row": 1463,
+    "image_sha256": "cfa39e2962fbb7ee360f200db56eff07e23e5df2b0810b81c8bb357a4c61ced1",
+    "image_bytes": 45993,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1466",
+    "source_row": 1466,
+    "image_sha256": "02557d2cc0b1bf288d56b00ebd272425192f05db3041021ae4bd262db7ea003b",
+    "image_bytes": 33552,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1477",
+    "source_row": 1477,
+    "image_sha256": "684df263d10a98f81449a90b774fdbdbccad468e52026436d271378087f0bb60",
+    "image_bytes": 43489,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1480",
+    "source_row": 1480,
+    "image_sha256": "333d6fb29d4bee230567dd904440330a7dc98dcec070db3d70c4d827def85fde",
+    "image_bytes": 64659,
+    "width": 800,
+    "height": 996
+  },
+  {
+    "sample_id": "chartqa:1498",
+    "source_row": 1498,
+    "image_sha256": "f3c9da4d61f041beefaa76c1026982a4a1398d805bac330148cfce5213ff0b6a",
+    "image_bytes": 44591,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1508",
+    "source_row": 1508,
+    "image_sha256": "f895ca9b0571c759ee9a7f48672182eb1da7a9c69eacc781fc474b25a7617095",
+    "image_bytes": 33773,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1524",
+    "source_row": 1524,
+    "image_sha256": "8ff0b8aecc427a49cb14734f6feb5a79856b6b94cd6c6739708c97f71527fcb4",
+    "image_bytes": 43920,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1537",
+    "source_row": 1537,
+    "image_sha256": "92a00d65a249d0b6d77495f7fd0297c702e20c76d20d9d5cabcbd5aa9b3861b4",
+    "image_bytes": 35969,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1542",
+    "source_row": 1542,
+    "image_sha256": "5ee63e05bfc68a3330b09684502d3e870b87eceb989ef0d15a3736e43a82b9d9",
+    "image_bytes": 35546,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1548",
+    "source_row": 1548,
+    "image_sha256": "29120838d26de51f169373e390313bb7855c7a6b0194716327a6259c54537eae",
+    "image_bytes": 31724,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1551",
+    "source_row": 1551,
+    "image_sha256": "111d01aced4bddf6c9c9bc6ac58ffc1bf7870078a2220c31c1d496c1dc3c8535",
+    "image_bytes": 72682,
+    "width": 800,
+    "height": 1076
+  },
+  {
+    "sample_id": "chartqa:1569",
+    "source_row": 1569,
+    "image_sha256": "06f8fbb53fb0d6c4833436f8dfdd333dbf421e1e8c531f11393699896cdabb32",
+    "image_bytes": 32191,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1586",
+    "source_row": 1586,
+    "image_sha256": "7366dd9b8d42ebeacf43c77d2f1ff4eabdbd10e1a28feb9171dc0719386ab5b0",
+    "image_bytes": 31895,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1594",
+    "source_row": 1594,
+    "image_sha256": "6ae3cbacecf4d7814ac14550127a2569ea4273f02f86ad834a3dda6c18003fa4",
+    "image_bytes": 42042,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1606",
+    "source_row": 1606,
+    "image_sha256": "1d139ebba4d9e225dfb95a1c2fe70188ca7cab62390ec4e45e3bf9addbec2782",
+    "image_bytes": 35440,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1614",
+    "source_row": 1614,
+    "image_sha256": "7b83f5ec5feca5756fa59238ab709940241faaf175ab8fc3e1bf26ef70c4a674",
+    "image_bytes": 28920,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1624",
+    "source_row": 1624,
+    "image_sha256": "48b6cb41d74489d9c9ce53156c4041398c094798d3bc0aa9d9b2fd9fe6a02fcc",
+    "image_bytes": 53095,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1658",
+    "source_row": 1658,
+    "image_sha256": "7ceb8aadedb16db72b4b908b89fb4737cf89d856b9344a9272632162cc622118",
+    "image_bytes": 43524,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1678",
+    "source_row": 1678,
+    "image_sha256": "ee4fb67ec12330aec9e7a34c1cc9d35bf64bfbb55f71dfdbd2461ed1c5a7f25c",
+    "image_bytes": 34661,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1699",
+    "source_row": 1699,
+    "image_sha256": "a322100bd6bbcd195eed928d6d3fc9584d1a712a4d544e6f0239088acc713304",
+    "image_bytes": 93585,
+    "width": 800,
+    "height": 1466
+  },
+  {
+    "sample_id": "chartqa:1700",
+    "source_row": 1700,
+    "image_sha256": "53c825a508cdb87f03b30c416bf3d13c77b8a88d9671f1f46b1934df71b26abc",
+    "image_bytes": 35504,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1704",
+    "source_row": 1704,
+    "image_sha256": "a0f4a36011e82e5f8f3b1564764ac33c8ba0856f503268d9b178a4cbdd86b38d",
+    "image_bytes": 64797,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1716",
+    "source_row": 1716,
+    "image_sha256": "93f54458e8fc91e8b49e539982865589b317a3e9d29ad38bcc309a1b812f41ac",
+    "image_bytes": 49909,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1730",
+    "source_row": 1730,
+    "image_sha256": "8baff01e06b261c8053332cab0f7601ef60e806f78545f56c23e918d9d7b5983",
+    "image_bytes": 68163,
+    "width": 800,
+    "height": 1016
+  },
+  {
+    "sample_id": "chartqa:1746",
+    "source_row": 1746,
+    "image_sha256": "95812b1048f818039cc7dfd1933567f8b70c1efb7293674ddfd10f1df0b89b4e",
+    "image_bytes": 39070,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1757",
+    "source_row": 1757,
+    "image_sha256": "4c4c712a271cc4908440b555257b9134098102764ac4128162977f1580833d0d",
+    "image_bytes": 35143,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1762",
+    "source_row": 1762,
+    "image_sha256": "e6f9c05101730c1dbdfc4a08a3d234bb9306fe8a210a87c251556e0882b5262a",
+    "image_bytes": 28647,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1773",
+    "source_row": 1773,
+    "image_sha256": "b57c05e076f4bbe477d14a1df0f75796338eb0d3e671823ad88bd38b03d154c2",
+    "image_bytes": 48007,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1774",
+    "source_row": 1774,
+    "image_sha256": "b57c05e076f4bbe477d14a1df0f75796338eb0d3e671823ad88bd38b03d154c2",
+    "image_bytes": 48007,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1786",
+    "source_row": 1786,
+    "image_sha256": "863c91f02f70aebecbfeb774f413c4d30615a97d6ff2dce636ee779b647e7581",
+    "image_bytes": 31086,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1811",
+    "source_row": 1811,
+    "image_sha256": "7dfd8b861eff7c5dac2acb499fb651755bacc20f16207be7595e107070902042",
+    "image_bytes": 28540,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1854",
+    "source_row": 1854,
+    "image_sha256": "b17d91351fa59ae081900774923308226eddb5e107cfd4695a4458b5bcd185de",
+    "image_bytes": 36646,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1866",
+    "source_row": 1866,
+    "image_sha256": "be6cc43b4c9ddb72120a31b459336c75e18774df184711b098066f594f39141e",
+    "image_bytes": 57817,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1873",
+    "source_row": 1873,
+    "image_sha256": "6ac55748c3118ac739ba068177eaa2b8fb7b6a2cf4b36dbb173ab0f386d6f423",
+    "image_bytes": 61235,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1874",
+    "source_row": 1874,
+    "image_sha256": "a2e12427ecdc8749a72dac4ea925c4cff9be8f7eaadd3f2d50029906c226556f",
+    "image_bytes": 36817,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1912",
+    "source_row": 1912,
+    "image_sha256": "dbc758f434094db44df5f8d04bb0388be894f340ae8dfad3e4664e07ff81e189",
+    "image_bytes": 63182,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1923",
+    "source_row": 1923,
+    "image_sha256": "f61df138c22d2fdf10d5d0587ebada723a76f48ec359209db6ff49ea1a9db8e7",
+    "image_bytes": 30233,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1969",
+    "source_row": 1969,
+    "image_sha256": "bf82ab4bddd0afd3a7de6d433382aeaa1bc4900c840c4fb274e7d6f4c18f2078",
+    "image_bytes": 39073,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1977",
+    "source_row": 1977,
+    "image_sha256": "d6b2d4433658f658cbaecdaa400026b9a116e12112d9f8cac3c5dce938a145be",
+    "image_bytes": 36180,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:1982",
+    "source_row": 1982,
+    "image_sha256": "577abe2fda73fa24ab87df48e72c0a3b037fc46e6c7b9da651916462c2077640",
+    "image_bytes": 88105,
+    "width": 800,
+    "height": 1406
+  },
+  {
+    "sample_id": "chartqa:1998",
+    "source_row": 1998,
+    "image_sha256": "134a5777b1144f413267d8f19dc55ea307cba64730687f1bc9e9ebff5c3a25a7",
+    "image_bytes": 63191,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2000",
+    "source_row": 2000,
+    "image_sha256": "1954ab7c6d7a51a0fbb178501eb9bcd6c964b669dccb7baa254b638404c8105a",
+    "image_bytes": 35268,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2007",
+    "source_row": 2007,
+    "image_sha256": "fa3af92088a2cc87fb11f1bceb1fd1c7877e2a28457d7f226b3549d32af92da6",
+    "image_bytes": 35825,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2034",
+    "source_row": 2034,
+    "image_sha256": "e0356a6a649cc30b1123e88bf776360392477ab6952cc3efb1848899d64e00a6",
+    "image_bytes": 44707,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2046",
+    "source_row": 2046,
+    "image_sha256": "9796b7706d8c4672592df92e97dc96eb4bc7a6a7f3e648fbd9a62b58b6623fbd",
+    "image_bytes": 36637,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2101",
+    "source_row": 2101,
+    "image_sha256": "a2ea1c17e9213dfef347c4f92456f3b1a727b336c070d4e2c03a9afcfdb4c6b3",
+    "image_bytes": 42593,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2106",
+    "source_row": 2106,
+    "image_sha256": "45715b4fa6b8c33480d304c2d678d9ebbfe480a772b0856b09374e39f1722e90",
+    "image_bytes": 39879,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2121",
+    "source_row": 2121,
+    "image_sha256": "bc8ecf457c28e67d673ed50c85307cb0a0b08f3f1edd2abb4ebbd4743cfb05a2",
+    "image_bytes": 35358,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2128",
+    "source_row": 2128,
+    "image_sha256": "c21e44b8881c76160a489ffa47eedb269d0cd387026437af8c27320bb544508b",
+    "image_bytes": 36440,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2152",
+    "source_row": 2152,
+    "image_sha256": "bb20879f6053f45c2ef93e89fb160aa7a07b5dfe311df5ebfb9d80bc16823ed5",
+    "image_bytes": 33325,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2154",
+    "source_row": 2154,
+    "image_sha256": "b473de73a1d55ed77a6eaf79e6a7f319619337ff8557d8b9abf8c4ec878c001e",
+    "image_bytes": 59590,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2155",
+    "source_row": 2155,
+    "image_sha256": "35ec2f9041a0d124cc11eda8d0efe9e0b37740f1268d39a447653001c5ec1890",
+    "image_bytes": 36115,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2166",
+    "source_row": 2166,
+    "image_sha256": "8ccf045bd46edc1c2cf69aaf9cd781bfeb0cd5d79f5d4c8efaee1474e5767f51",
+    "image_bytes": 53344,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2173",
+    "source_row": 2173,
+    "image_sha256": "3dcc50a04847a5d63717cf9dc258109e9375018599355137e6c2c357861e3862",
+    "image_bytes": 28418,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2186",
+    "source_row": 2186,
+    "image_sha256": "918a1c8ea3ef6f12a7e15e3a529b0bb3c95f8c7335d8a1da1c4adfacd0d59900",
+    "image_bytes": 68225,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2188",
+    "source_row": 2188,
+    "image_sha256": "fd0f2fd79d2b6d11512eda65838323f962148e8861c76be7d797499fd2a349fc",
+    "image_bytes": 44760,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2198",
+    "source_row": 2198,
+    "image_sha256": "112401993daf80194c08f00fcc9ddbb9972ecf6fc5e842db36eecb8491e49b68",
+    "image_bytes": 42986,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2200",
+    "source_row": 2200,
+    "image_sha256": "112401993daf80194c08f00fcc9ddbb9972ecf6fc5e842db36eecb8491e49b68",
+    "image_bytes": 42986,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2215",
+    "source_row": 2215,
+    "image_sha256": "52c808e7bb51fed4f8587e092bc5460bc3c7b751d6aeb08fd6c951ec6345c7b9",
+    "image_bytes": 37575,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2240",
+    "source_row": 2240,
+    "image_sha256": "7bf6921cae69362b337c4bf2381f9f97bf98db4cd8aeddf6e6d62bf7934eff6c",
+    "image_bytes": 46275,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2252",
+    "source_row": 2252,
+    "image_sha256": "3cc6e070aae04ff7f80e3fdba0147304723183b4224fab65fefe3fae58e94a69",
+    "image_bytes": 31126,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2260",
+    "source_row": 2260,
+    "image_sha256": "05532198f7cdd38eff00fc9435ab0771691a3b595d60def85b88298937ea04f0",
+    "image_bytes": 50164,
+    "width": 800,
+    "height": 716
+  },
+  {
+    "sample_id": "chartqa:2299",
+    "source_row": 2299,
+    "image_sha256": "3e25dbbde76537c79052c6595bb1079b2652a32edf6d783e7d7345da20c39ee1",
+    "image_bytes": 47244,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2306",
+    "source_row": 2306,
+    "image_sha256": "dd6fe0ed8eaf705260f4e11df54ecde0fba81dc33db0e592c98ec38eff647a73",
+    "image_bytes": 29572,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2310",
+    "source_row": 2310,
+    "image_sha256": "7f8cb53bccbd523e8ad381661f2d76be9b0831e50a4ab902042594584767837a",
+    "image_bytes": 46006,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2314",
+    "source_row": 2314,
+    "image_sha256": "902b24d4e8c47ba5d37b3200932eb8f0b2a9a055302c1420760a12c14e7d4dc3",
+    "image_bytes": 29607,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2315",
+    "source_row": 2315,
+    "image_sha256": "11be61956ef77e91d8798a8a29752e107750869c5bee7f567a0f2e2d1644b679",
+    "image_bytes": 43529,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2322",
+    "source_row": 2322,
+    "image_sha256": "89cef3d10f2f36173a7cb62b1c8b7b555350df34cb30c9475b36741be86e181d",
+    "image_bytes": 30769,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2331",
+    "source_row": 2331,
+    "image_sha256": "44f1766df701142b3bf7498f81ccd7d4168867ea44a1363c104b01ee168316cc",
+    "image_bytes": 59383,
+    "width": 800,
+    "height": 836
+  },
+  {
+    "sample_id": "chartqa:2341",
+    "source_row": 2341,
+    "image_sha256": "02d9369fbfce22eaf44b22823023f7ff5ead099f15ae6169b067ddec747dbc8f",
+    "image_bytes": 66370,
+    "width": 800,
+    "height": 986
+  },
+  {
+    "sample_id": "chartqa:2355",
+    "source_row": 2355,
+    "image_sha256": "8931b198fc057533d5c7bbf84cd95a5966b0ddf324a44d19856ea1113f112d90",
+    "image_bytes": 61149,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2361",
+    "source_row": 2361,
+    "image_sha256": "cb8a1f57e6ecdb17db6a0678f605fe299ee3db4d7b8f21721f25edb9a05a53e3",
+    "image_bytes": 43545,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2409",
+    "source_row": 2409,
+    "image_sha256": "f1d0f5d8ab38f81c92a97f58d203bb238c2e67db802c38a80f5cd70558abecd6",
+    "image_bytes": 36468,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2410",
+    "source_row": 2410,
+    "image_sha256": "f1d0f5d8ab38f81c92a97f58d203bb238c2e67db802c38a80f5cd70558abecd6",
+    "image_bytes": 36468,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2422",
+    "source_row": 2422,
+    "image_sha256": "ec416f9b03e5e8da601b9b4e7ca15acf524f99de38ec5b74921b11c50605c974",
+    "image_bytes": 50409,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2471",
+    "source_row": 2471,
+    "image_sha256": "97f919336cd753d5afea28a05116251455204d740ad2090b185e9917d327339d",
+    "image_bytes": 42622,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2480",
+    "source_row": 2480,
+    "image_sha256": "7925a606cf472dbc406316e572e2fa5d76d6429a6e24ffd99fbf2b92cb25cf73",
+    "image_bytes": 36729,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2486",
+    "source_row": 2486,
+    "image_sha256": "fbedda2e66cb6cc2375a5572c678254f6fed95b101d9af334a66bef72e418228",
+    "image_bytes": 68045,
+    "width": 800,
+    "height": 557
+  },
+  {
+    "sample_id": "chartqa:2488",
+    "source_row": 2488,
+    "image_sha256": "881280cc872bfbda1e2ea7318446febae915a27330cb1ca676b1de926a4a77e9",
+    "image_bytes": 69018,
+    "width": 800,
+    "height": 956
+  },
+  {
+    "sample_id": "chartqa:2499",
+    "source_row": 2499,
+    "image_sha256": "ffc8c1d40998cddc9c8cec9d294c8be3fda7aea4e0788e33f2b4b7a33e6d2415",
+    "image_bytes": 79639,
+    "width": 800,
+    "height": 1016
+  }
+]

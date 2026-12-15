@@ -1,0 +1,1602 @@
+[
+  {
+    "sample_id": "docvqa:49324",
+    "source_row": 109,
+    "image_sha256": "781bb4feb3b554e393231485a2883e44719765534e036d77e77a7cd65a20e182",
+    "image_bytes": 1565730,
+    "width": 2270,
+    "height": 1773
+  },
+  {
+    "sample_id": "docvqa:16611",
+    "source_row": 147,
+    "image_sha256": "47a5e8128009ef9e91cc60f6a5bc6c9957a9a1fb80eca4a90856d45333d818bc",
+    "image_bytes": 93834,
+    "width": 1707,
+    "height": 2200
+  },
+  {
+    "sample_id": "docvqa:237",
+    "source_row": 157,
+    "image_sha256": "dc66afc54f431df4fd5c89b6ba71d11a54f4c859304bfe77026661923fbfcdbe",
+    "image_bytes": 145030,
+    "width": 1706,
+    "height": 2198
+  },
+  {
+    "sample_id": "docvqa:49534",
+    "source_row": 230,
+    "image_sha256": "fc85ed5240a470578b90459615d1f16b2df42569be7e3bd226cf7f533069218a",
+    "image_bytes": 1306050,
+    "width": 1760,
+    "height": 2249
+  },
+  {
+    "sample_id": "docvqa:33153",
+    "source_row": 236,
+    "image_sha256": "ec0e499ff04020a5287751f02e06a29b28550088137077a5bd574e0cc3417f57",
+    "image_bytes": 1254606,
+    "width": 1788,
+    "height": 2282
+  },
+  {
+    "sample_id": "docvqa:49544",
+    "source_row": 240,
+    "image_sha256": "fc85ed5240a470578b90459615d1f16b2df42569be7e3bd226cf7f533069218a",
+    "image_bytes": 1306050,
+    "width": 1760,
+    "height": 2249
+  },
+  {
+    "sample_id": "docvqa:461",
+    "source_row": 306,
+    "image_sha256": "1a4a4b885a674de5c47a2da2e1ad64342685d788ebce09ecc7da402cb122a88b",
+    "image_bytes": 130196,
+    "width": 1706,
+    "height": 2198
+  },
+  {
+    "sample_id": "docvqa:596",
+    "source_row": 373,
+    "image_sha256": "013433c8bf34cca0260fb12e9aaf31d1b29891e601ad6ed9ab4466e7a65cf1a5",
+    "image_bytes": 269291,
+    "width": 1494,
+    "height": 3122
+  },
+  {
+    "sample_id": "docvqa:601",
+    "source_row": 378,
+    "image_sha256": "a7e6649475abaad309946e3c0af0b081f5cd85afab1e45f75b62b993da1c0393",
+    "image_bytes": 121772,
+    "width": 1699,
+    "height": 2280
+  },
+  {
+    "sample_id": "docvqa:613",
+    "source_row": 388,
+    "image_sha256": "f6337cbb5f4d5853d10811ba37defd5248d55df6e7c551da6608f4d9e2f57f8e",
+    "image_bytes": 158553,
+    "width": 1700,
+    "height": 2280
+  },
+  {
+    "sample_id": "docvqa:57973",
+    "source_row": 402,
+    "image_sha256": "4c739814134716fc78d7908bb23a2ec031aa520fa740eda13ba141c0dc8b8c2e",
+    "image_bytes": 100926,
+    "width": 1700,
+    "height": 2280
+  },
+  {
+    "sample_id": "docvqa:41687",
+    "source_row": 438,
+    "image_sha256": "cd3db85e334516150eb9c3a4fce996ec28c279b6640d43a5373f740dd5035f7e",
+    "image_bytes": 84146,
+    "width": 1700,
+    "height": 2200
+  },
+  {
+    "sample_id": "docvqa:17132",
+    "source_row": 447,
+    "image_sha256": "27610f644070a68ef7d9777161ba0a4080d885cf356c2a9a0c05d953f6438f9a",
+    "image_bytes": 67465,
+    "width": 1708,
+    "height": 2201
+  },
+  {
+    "sample_id": "docvqa:60401",
+    "source_row": 480,
+    "image_sha256": "a01ed42e6bdb4fa7364bc1dc42ac39cefe04fcea0fd9be620b05c6283e1fc175",
+    "image_bytes": 122270,
+    "width": 1685,
+    "height": 2186
+  },
+  {
+    "sample_id": "docvqa:41807",
+    "source_row": 503,
+    "image_sha256": "5cf3b5b26ee7228a8736b6782561252efcae5d1eb8717b2378eb61a9a290c600",
+    "image_bytes": 71252,
+    "width": 1703,
+    "height": 2199
+  },
+  {
+    "sample_id": "docvqa:58320",
+    "source_row": 560,
+    "image_sha256": "897db22d222db5784a2269ccc31108cc53cc8f447050b2c4e83e7fb4650eca6c",
+    "image_bytes": 38374,
+    "width": 1709,
+    "height": 2202
+  },
+  {
+    "sample_id": "docvqa:58373",
+    "source_row": 589,
+    "image_sha256": "6e10af04caab16b4088dcaedbae50c235cdf9e20ba7c7afd14b3eb47d06fdd59",
+    "image_bytes": 117207,
+    "width": 1710,
+    "height": 2202
+  },
+  {
+    "sample_id": "docvqa:1023",
+    "source_row": 592,
+    "image_sha256": "0ba07059d6b02024d3c6404592aa7067eba54c4a706c22869a107989e5f402fb",
+    "image_bytes": 158309,
+    "width": 1700,
+    "height": 2236
+  },
+  {
+    "sample_id": "docvqa:58416",
+    "source_row": 627,
+    "image_sha256": "3436bef0526db46473a3bae7ba2c5b9596c6e60803950a105043956f4708ff34",
+    "image_bytes": 106657,
+    "width": 1700,
+    "height": 2204
+  },
+  {
+    "sample_id": "docvqa:58431",
+    "source_row": 641,
+    "image_sha256": "891b1f0aaff9e8ed4edf64389ff1fe5a756173836020db14067e5daa8de070d2",
+    "image_bytes": 2131155,
+    "width": 1768,
+    "height": 2254
+  },
+  {
+    "sample_id": "docvqa:50289",
+    "source_row": 677,
+    "image_sha256": "e7aef551eda531ffbf752a2b05542af6c3f27ab0632014f07f74170262c6595a",
+    "image_bytes": 1367999,
+    "width": 1762,
+    "height": 2258
+  },
+  {
+    "sample_id": "docvqa:58587",
+    "source_row": 778,
+    "image_sha256": "8a2ceb06dc5f8b0be87fa32b9017945a4c8fac23d33fd19379b4c03bf935cac4",
+    "image_bytes": 923824,
+    "width": 1214,
+    "height": 1840
+  },
+  {
+    "sample_id": "docvqa:58687",
+    "source_row": 833,
+    "image_sha256": "fe037b95e0a1c23e681631fa822c455eb3c95141a34dc044475bfe15c8a9a362",
+    "image_bytes": 318752,
+    "width": 2337,
+    "height": 1762
+  },
+  {
+    "sample_id": "docvqa:50504",
+    "source_row": 841,
+    "image_sha256": "855a43a53002520b4e5fa14752433cb970db467dea781afd7a79a8daab7e5fa0",
+    "image_bytes": 342086,
+    "width": 1603,
+    "height": 2103
+  },
+  {
+    "sample_id": "docvqa:58724",
+    "source_row": 869,
+    "image_sha256": "eeb988ef5227f9c93bd885dcb77e01d7bdc566c226d3d8ca3f4e13dfa7c0fa3b",
+    "image_bytes": 1503110,
+    "width": 1782,
+    "height": 2282
+  },
+  {
+    "sample_id": "docvqa:9605",
+    "source_row": 893,
+    "image_sha256": "15c4e64eabffbe69dbe31ffe0c9f0c0d8598344814af340e5a8ae5f227462539",
+    "image_bytes": 152341,
+    "width": 2337,
+    "height": 1762
+  },
+  {
+    "sample_id": "docvqa:58779",
+    "source_row": 898,
+    "image_sha256": "2f307a164dc71150e6863180d9c668904d3e5fc2e9ccad5c9a1b885b91e18c6b",
+    "image_bytes": 61616,
+    "width": 1695,
+    "height": 2200
+  },
+  {
+    "sample_id": "docvqa:6805",
+    "source_row": 925,
+    "image_sha256": "2f2b2cf96bc94d8f52514099d8e3bdeccc899bf26000d0bed0332155a981a5ac",
+    "image_bytes": 66583,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:58835",
+    "source_row": 935,
+    "image_sha256": "affc6a7b6128dcca7a97d4de061bbc4f9ec8891dea38c14b23fea08083a7ed87",
+    "image_bytes": 1575418,
+    "width": 1786,
+    "height": 2070
+  },
+  {
+    "sample_id": "docvqa:6812",
+    "source_row": 940,
+    "image_sha256": "3a2e4b363a47c1e9f0788c6cc48c87bbed99f48f6d218d79bf2f0576a170f014",
+    "image_bytes": 60202,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:57297",
+    "source_row": 962,
+    "image_sha256": "ad74a9ca424d3d75cfdc889f58aff7de2e212c56f50077396b13be80667a7cca",
+    "image_bytes": 1639553,
+    "width": 1742,
+    "height": 2431
+  },
+  {
+    "sample_id": "docvqa:9849",
+    "source_row": 1044,
+    "image_sha256": "3ecf73a8943c9498ff082c6a4c7cfba388e567ee91730b568859e2db9767e5e9",
+    "image_bytes": 112077,
+    "width": 1702,
+    "height": 2202
+  },
+  {
+    "sample_id": "docvqa:50840",
+    "source_row": 1060,
+    "image_sha256": "615e9b4dece1e5c74bab7e3f7ac8c2559f17c35f656da5389c1a364a078571b0",
+    "image_bytes": 1038184,
+    "width": 1516,
+    "height": 2240
+  },
+  {
+    "sample_id": "docvqa:1748",
+    "source_row": 1098,
+    "image_sha256": "585e1fce8e83bb392ada9d9d25b9f25b741832fbec9b7a8c3610ee0599b8720f",
+    "image_bytes": 171416,
+    "width": 1700,
+    "height": 2200
+  },
+  {
+    "sample_id": "docvqa:9961",
+    "source_row": 1105,
+    "image_sha256": "fc77295e5d2b56ec296a630fffd0bb8c31622281cea9b88a8333e9b5f1e0d325",
+    "image_bytes": 53398,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:51001",
+    "source_row": 1144,
+    "image_sha256": "48d8643b361cf8ac5b9ca6801d14136161b8a0f5f914c74c7e8055b67671d9ea",
+    "image_bytes": 131134,
+    "width": 2201,
+    "height": 1737
+  },
+  {
+    "sample_id": "docvqa:32946",
+    "source_row": 1174,
+    "image_sha256": "1fb93afc71581ec310073a5c85787cedcaa2fca42f530dc556334bfdfc1b39db",
+    "image_bytes": 1711608,
+    "width": 1866,
+    "height": 2344
+  },
+  {
+    "sample_id": "docvqa:51092",
+    "source_row": 1184,
+    "image_sha256": "46d46c28dabbf14f71d8da24e30eb75a9471e9e46ccde98a1bee29db5b26baf6",
+    "image_bytes": 93064,
+    "width": 2000,
+    "height": 1500
+  },
+  {
+    "sample_id": "docvqa:1960",
+    "source_row": 1199,
+    "image_sha256": "2fe524c97f864071bd8ba31c98872dcc60f24f8436fdb727b4158968bbfaa33e",
+    "image_bytes": 82350,
+    "width": 2339,
+    "height": 1653
+  },
+  {
+    "sample_id": "docvqa:1964",
+    "source_row": 1203,
+    "image_sha256": "5282f083cb778a42b3159ce1f51c7aecd22d3167f7a2c3c3b915bf00ac898398",
+    "image_bytes": 140643,
+    "width": 1701,
+    "height": 2201
+  },
+  {
+    "sample_id": "docvqa:51130",
+    "source_row": 1214,
+    "image_sha256": "7f475ac03c78ef7e422fff1986fd00ce85e231dac90d15e619eb89ec3f11dec6",
+    "image_bytes": 140886,
+    "width": 1700,
+    "height": 2200
+  },
+  {
+    "sample_id": "docvqa:51227",
+    "source_row": 1278,
+    "image_sha256": "669d22602190eb1989874e4384335afde5b18238d1779df2fa1d5448e1ef7ae7",
+    "image_bytes": 159775,
+    "width": 1700,
+    "height": 2200
+  },
+  {
+    "sample_id": "docvqa:51244",
+    "source_row": 1296,
+    "image_sha256": "5bbb2f8bc7f4a854209cf37da1a7cfa1c88338d43936e901adde99ba7421d627",
+    "image_bytes": 104627,
+    "width": 1700,
+    "height": 2200
+  },
+  {
+    "sample_id": "docvqa:59443",
+    "source_row": 1302,
+    "image_sha256": "febb16de266e4dd2517cb63623c858bdd7d509f589ac30c79bdab7fc7330b07d",
+    "image_bytes": 442456,
+    "width": 1168,
+    "height": 738
+  },
+  {
+    "sample_id": "docvqa:59444",
+    "source_row": 1303,
+    "image_sha256": "ff1f025a6d8c446338655b4ad793f627e8120f7d47cbe761b0e4da733eff2cd2",
+    "image_bytes": 1190127,
+    "width": 1256,
+    "height": 1742
+  },
+  {
+    "sample_id": "docvqa:59447",
+    "source_row": 1306,
+    "image_sha256": "5d4c6c1713afdb629e0446e8b80880890499be8f5400295d3e3b8bc528aed86f",
+    "image_bytes": 56183,
+    "width": 1194,
+    "height": 1674
+  },
+  {
+    "sample_id": "docvqa:43113",
+    "source_row": 1356,
+    "image_sha256": "23006a61e6478595038bac2ead96101ce9b820b8c421e38d0eaa079bdecfc027",
+    "image_bytes": 72628,
+    "width": 1711,
+    "height": 2209
+  },
+  {
+    "sample_id": "docvqa:59535",
+    "source_row": 1399,
+    "image_sha256": "c8dea8134328a43bfed26def5070c81e1f48c3b8b982f34fd8c1b3cf02475495",
+    "image_bytes": 1472317,
+    "width": 1482,
+    "height": 1763
+  },
+  {
+    "sample_id": "docvqa:59569",
+    "source_row": 1429,
+    "image_sha256": "2b6fa28a35cfdc891faf7c5be12dd9ac26e9f8949fa1914689f232fdbe969579",
+    "image_bytes": 1430255,
+    "width": 1757,
+    "height": 2242
+  },
+  {
+    "sample_id": "docvqa:59606",
+    "source_row": 1457,
+    "image_sha256": "35740f69fc9f2bb6fb9b10ccb300b881928db4970e890f14f935546b89c5e3e0",
+    "image_bytes": 521757,
+    "width": 782,
+    "height": 1446
+  },
+  {
+    "sample_id": "docvqa:458",
+    "source_row": 1498,
+    "image_sha256": "1a4a4b885a674de5c47a2da2e1ad64342685d788ebce09ecc7da402cb122a88b",
+    "image_bytes": 130196,
+    "width": 1706,
+    "height": 2198
+  },
+  {
+    "sample_id": "docvqa:59693",
+    "source_row": 1525,
+    "image_sha256": "3db84ab9a39f6f6d1488f245adc6ea0e0ffcc33f2324502c89a35c77d3c2d00a",
+    "image_bytes": 1657448,
+    "width": 1782,
+    "height": 2285
+  },
+  {
+    "sample_id": "docvqa:51505",
+    "source_row": 1528,
+    "image_sha256": "b753509a2016724b56cf71d0f50cadf34afdb7888cf170b961b47affd5e56059",
+    "image_bytes": 120627,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:51542",
+    "source_row": 1557,
+    "image_sha256": "af70fc835a3e89742379f65e296ac3f2411b9fbfdda88e519ff24d6fe68a9a7c",
+    "image_bytes": 996918,
+    "width": 1712,
+    "height": 2196
+  },
+  {
+    "sample_id": "docvqa:18828",
+    "source_row": 1584,
+    "image_sha256": "28e04a0cc07860df481afaae4598439335658c4bebd549424e2a7205d7b07365",
+    "image_bytes": 94627,
+    "width": 1695,
+    "height": 2150
+  },
+  {
+    "sample_id": "docvqa:51610",
+    "source_row": 1599,
+    "image_sha256": "a01f6a56eacd6ad2d0b2c3d20aba096f09046b3dbabf8ed9bcabef30d9603948",
+    "image_bytes": 126533,
+    "width": 1700,
+    "height": 2200
+  },
+  {
+    "sample_id": "docvqa:51676",
+    "source_row": 1664,
+    "image_sha256": "2183600e8a1a5696be6e5b501f8ca4a2a7e402234129802115cdd679a9849f77",
+    "image_bytes": 873453,
+    "width": 1653,
+    "height": 2162
+  },
+  {
+    "sample_id": "docvqa:59915",
+    "source_row": 1706,
+    "image_sha256": "26d5465aafb6db75638c70272594680f877e2858225fbcf53d67252c2b8ff993",
+    "image_bytes": 295633,
+    "width": 2197,
+    "height": 1686
+  },
+  {
+    "sample_id": "docvqa:59924",
+    "source_row": 1714,
+    "image_sha256": "c4651582e0062cb80b3125370eba9ac5deb1fddacb088d21de24387bd1ffe780",
+    "image_bytes": 1016093,
+    "width": 1752,
+    "height": 2257
+  },
+  {
+    "sample_id": "docvqa:18978",
+    "source_row": 1726,
+    "image_sha256": "3cc8c114f5f48baffe154d25a9b43cce2946ab2b5e5f7b2752365267f1f81340",
+    "image_bytes": 85492,
+    "width": 1695,
+    "height": 2292
+  },
+  {
+    "sample_id": "docvqa:59940",
+    "source_row": 1728,
+    "image_sha256": "cab5b0d43ecd262a22af982f74234bd75c066f3e80f6250efff0e110758b9789",
+    "image_bytes": 505987,
+    "width": 1256,
+    "height": 1034
+  },
+  {
+    "sample_id": "docvqa:7034",
+    "source_row": 1749,
+    "image_sha256": "bbcbd8387f6b97ce119745df2aa0d0b00fbe009195911baac7eb392843dc6f49",
+    "image_bytes": 79736,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:46126",
+    "source_row": 1814,
+    "image_sha256": "7838b85c65fe15336c8c1fc3149f75ff433642c0a29166d0fa7cd09b40d1d630",
+    "image_bytes": 702496,
+    "width": 5313,
+    "height": 7150
+  },
+  {
+    "sample_id": "docvqa:19089",
+    "source_row": 1821,
+    "image_sha256": "32313adc796b980900744cfc6dc45a1f81a8da94dd6d57ab467bb1d560c10db3",
+    "image_bytes": 84334,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:19119",
+    "source_row": 1836,
+    "image_sha256": "32313adc796b980900744cfc6dc45a1f81a8da94dd6d57ab467bb1d560c10db3",
+    "image_bytes": 84334,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:60141",
+    "source_row": 1874,
+    "image_sha256": "430987b80af854eb6b1cebdc988410bd2719082d85532ef28133b7dc2c3c87fd",
+    "image_bytes": 143939,
+    "width": 1646,
+    "height": 2339
+  },
+  {
+    "sample_id": "docvqa:47369",
+    "source_row": 1887,
+    "image_sha256": "0993bb6762d0c8c8d14cbd49d08f7accd86fe13ca23dc19ffd27cfcaf11b11ba",
+    "image_bytes": 1704837,
+    "width": 1773,
+    "height": 2280
+  },
+  {
+    "sample_id": "docvqa:19252",
+    "source_row": 1922,
+    "image_sha256": "827ebfde51e5bc828aa85292a5195280da422e4cf8c34c6ff23165585e770457",
+    "image_bytes": 79907,
+    "width": 1700,
+    "height": 2280
+  },
+  {
+    "sample_id": "docvqa:52183",
+    "source_row": 1943,
+    "image_sha256": "47b27087b566c663fce3a3705b8562714f55380aba352f85f116c6939691cb46",
+    "image_bytes": 62420,
+    "width": 1600,
+    "height": 2100
+  },
+  {
+    "sample_id": "docvqa:52215",
+    "source_row": 1972,
+    "image_sha256": "e739cce3ead5dbc0d991e76531840236d09ff7df19dd8585d5669c717f688953",
+    "image_bytes": 1024910,
+    "width": 1689,
+    "height": 2198
+  },
+  {
+    "sample_id": "docvqa:3064",
+    "source_row": 1973,
+    "image_sha256": "5d77b216be7e814e704a44c5cc1ca81ab3b5b319efffa3c32264710b6da52769",
+    "image_bytes": 501301,
+    "width": 957,
+    "height": 990
+  },
+  {
+    "sample_id": "docvqa:60429",
+    "source_row": 1994,
+    "image_sha256": "a918422a954768b78249bfeaece2df004bbf3cc032c87cc342dc48b21be381d4",
+    "image_bytes": 99878,
+    "width": 1676,
+    "height": 2173
+  },
+  {
+    "sample_id": "docvqa:60432",
+    "source_row": 1997,
+    "image_sha256": "a918422a954768b78249bfeaece2df004bbf3cc032c87cc342dc48b21be381d4",
+    "image_bytes": 99878,
+    "width": 1676,
+    "height": 2173
+  },
+  {
+    "sample_id": "docvqa:60438",
+    "source_row": 2006,
+    "image_sha256": "b046f7f3f83a47c9cba673536c4723064c15ec6359132e49aa70ab7c329932f9",
+    "image_bytes": 431271,
+    "width": 1653,
+    "height": 2123
+  },
+  {
+    "sample_id": "docvqa:3116",
+    "source_row": 2018,
+    "image_sha256": "5138b57a5630d877e3ccdeae632741af01d14e85a93673ecb3c2e1122b3419e8",
+    "image_bytes": 654966,
+    "width": 1705,
+    "height": 2218
+  },
+  {
+    "sample_id": "docvqa:60476",
+    "source_row": 2032,
+    "image_sha256": "a910e98a244d0a3d00ae40cf1280b4684bc1b7bd0df287e56821e71cfdcb8930",
+    "image_bytes": 1419306,
+    "width": 3042,
+    "height": 1164
+  },
+  {
+    "sample_id": "docvqa:60496",
+    "source_row": 2051,
+    "image_sha256": "feb3c120351840194b6cf5e848929f003e4266fb1a3a40e1f1f487e34882d3d0",
+    "image_bytes": 1411616,
+    "width": 1786,
+    "height": 2299
+  },
+  {
+    "sample_id": "docvqa:60499",
+    "source_row": 2054,
+    "image_sha256": "2040f5123834c5224cab4e1940a06f60049e8deeb43558de5f8c3921cc8caa41",
+    "image_bytes": 2047624,
+    "width": 3158,
+    "height": 2146
+  },
+  {
+    "sample_id": "docvqa:60511",
+    "source_row": 2066,
+    "image_sha256": "ca9371ae4a65487378f476b7e5454d79d45333b7443a41f4fd50e79d95b04dd1",
+    "image_bytes": 2158199,
+    "width": 1781,
+    "height": 2282
+  },
+  {
+    "sample_id": "docvqa:60827",
+    "source_row": 2207,
+    "image_sha256": "4276ff283e70977da31e051e9223196fdca99ffad5d6ceaff2e90e761bcaa86a",
+    "image_bytes": 1123034,
+    "width": 1865,
+    "height": 2305
+  },
+  {
+    "sample_id": "docvqa:60929",
+    "source_row": 2251,
+    "image_sha256": "3cd1355dc00e2c651c5e96bc3d43e4980065ad75facce5d1b3be6e5203260fb6",
+    "image_bytes": 1056640,
+    "width": 1691,
+    "height": 2188
+  },
+  {
+    "sample_id": "docvqa:60938",
+    "source_row": 2260,
+    "image_sha256": "03cc2dd48c8459ed5f27f9d61a653656608c928f049c14c08c78c1c5b1460d8e",
+    "image_bytes": 1441087,
+    "width": 1785,
+    "height": 2284
+  },
+  {
+    "sample_id": "docvqa:61001",
+    "source_row": 2291,
+    "image_sha256": "0ca600c2c69529d7bc6988f5dc462cc91151de363cf59effbafd1b1256d08a5e",
+    "image_bytes": 219126,
+    "width": 1849,
+    "height": 836
+  },
+  {
+    "sample_id": "docvqa:3847",
+    "source_row": 2376,
+    "image_sha256": "50dfb38f1347634cb763cf9d0cbfe941e668055a979d25dd63c0bc5478ec40ec",
+    "image_bytes": 805772,
+    "width": 1729,
+    "height": 2224
+  },
+  {
+    "sample_id": "docvqa:36688",
+    "source_row": 2423,
+    "image_sha256": "89a6dab8ddaff2db4c4f1cf86debaa94880140e1d745e68c7dc82060351d1f57",
+    "image_bytes": 1329319,
+    "width": 1784,
+    "height": 2294
+  },
+  {
+    "sample_id": "docvqa:61304",
+    "source_row": 2450,
+    "image_sha256": "9c3ba4e6bc405d28c6efb4f7ece89f42803eb2c76120694e58ee65664514540d",
+    "image_bytes": 1867711,
+    "width": 1689,
+    "height": 2240
+  },
+  {
+    "sample_id": "docvqa:61373",
+    "source_row": 2486,
+    "image_sha256": "653e277f7b71c5084299be5f11d55e15b0d07e395041dc06ba7d795b5db55f00",
+    "image_bytes": 1764559,
+    "width": 1686,
+    "height": 2238
+  },
+  {
+    "sample_id": "docvqa:36860",
+    "source_row": 2525,
+    "image_sha256": "e11f171bc94526bf613b30a373089a759674a971ed59bbdb317840fff989908c",
+    "image_bytes": 1685780,
+    "width": 1788,
+    "height": 2290
+  },
+  {
+    "sample_id": "docvqa:45106",
+    "source_row": 2556,
+    "image_sha256": "e064378418eeea8333de5a57920c6c3c066a22262c4bccd6aa8d6d74c550845e",
+    "image_bytes": 464238,
+    "width": 1099,
+    "height": 846
+  },
+  {
+    "sample_id": "docvqa:61499",
+    "source_row": 2565,
+    "image_sha256": "f8268203ead0e4b1cc58e38b960769bd50d69aae3924a5d536f030f5395fb239",
+    "image_bytes": 1946147,
+    "width": 1753,
+    "height": 2255
+  },
+  {
+    "sample_id": "docvqa:61507",
+    "source_row": 2573,
+    "image_sha256": "b9fbce068bb2286d2b7893a0c0a760df703bfc2080f18ab6c999034f37512b6e",
+    "image_bytes": 1813719,
+    "width": 1662,
+    "height": 2240
+  },
+  {
+    "sample_id": "docvqa:61509",
+    "source_row": 2575,
+    "image_sha256": "b9fbce068bb2286d2b7893a0c0a760df703bfc2080f18ab6c999034f37512b6e",
+    "image_bytes": 1813719,
+    "width": 1662,
+    "height": 2240
+  },
+  {
+    "sample_id": "docvqa:61551",
+    "source_row": 2608,
+    "image_sha256": "64bde72a4225b37b970054e1f743018adb0f916eb217f2069c6a3bdc3d9129dc",
+    "image_bytes": 2019616,
+    "width": 2311,
+    "height": 1828
+  },
+  {
+    "sample_id": "docvqa:50317",
+    "source_row": 2636,
+    "image_sha256": "1a1eedd8922ee800b9778a2c72e60ed07ea4bf3ece3a2f127884c3684d2a6c9a",
+    "image_bytes": 1217056,
+    "width": 1755,
+    "height": 2252
+  },
+  {
+    "sample_id": "docvqa:59487",
+    "source_row": 2700,
+    "image_sha256": "ca2b528bae2ac75bf292618a629383a911313303866f018a28d74c30748889a0",
+    "image_bytes": 2078658,
+    "width": 2847,
+    "height": 1748
+  },
+  {
+    "sample_id": "docvqa:53537",
+    "source_row": 2703,
+    "image_sha256": "55a30cfbe0a600e4758091c780fa507729bdbcc7a4177487239a3af85c1ad4d3",
+    "image_bytes": 67771,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:50322",
+    "source_row": 2707,
+    "image_sha256": "1a1eedd8922ee800b9778a2c72e60ed07ea4bf3ece3a2f127884c3684d2a6c9a",
+    "image_bytes": 1217056,
+    "width": 1755,
+    "height": 2252
+  },
+  {
+    "sample_id": "docvqa:53573",
+    "source_row": 2722,
+    "image_sha256": "091a02392410af73ea9a1aed628e2631a7305a3527c1e3e58da6fb680330c6fe",
+    "image_bytes": 46823,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:61764",
+    "source_row": 2729,
+    "image_sha256": "f73bcb4a08d105e14a776929dc30c3a782555a238f94d1f0e5c0fb2862701878",
+    "image_bytes": 1684222,
+    "width": 1783,
+    "height": 2285
+  },
+  {
+    "sample_id": "docvqa:45422",
+    "source_row": 2763,
+    "image_sha256": "b98456385497ea25ebb624d723556810b58b07e6dec2ae45e2493addc671cdb3",
+    "image_bytes": 40183,
+    "width": 1697,
+    "height": 2202
+  },
+  {
+    "sample_id": "docvqa:37234",
+    "source_row": 2775,
+    "image_sha256": "48f86e857d7dcaf23d4105b2dcdeff2de9b14d761bf41d0c2a2e6a52b665b446",
+    "image_bytes": 1268066,
+    "width": 1783,
+    "height": 2284
+  },
+  {
+    "sample_id": "docvqa:37246",
+    "source_row": 2778,
+    "image_sha256": "48f86e857d7dcaf23d4105b2dcdeff2de9b14d761bf41d0c2a2e6a52b665b446",
+    "image_bytes": 1268066,
+    "width": 1783,
+    "height": 2284
+  },
+  {
+    "sample_id": "docvqa:53730",
+    "source_row": 2816,
+    "image_sha256": "455c65e775d54c8a2a9cb732f25503682c9280a6c7e11da594de3255d67808f9",
+    "image_bytes": 69745,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:61972",
+    "source_row": 2841,
+    "image_sha256": "aadc925d476a1cf7a9b3f69b70544078fb258c914007eae4885c27248db8ab3c",
+    "image_bytes": 1585543,
+    "width": 1737,
+    "height": 2244
+  },
+  {
+    "sample_id": "docvqa:59541",
+    "source_row": 2852,
+    "image_sha256": "c8dea8134328a43bfed26def5070c81e1f48c3b8b982f34fd8c1b3cf02475495",
+    "image_bytes": 1472317,
+    "width": 1482,
+    "height": 1763
+  },
+  {
+    "sample_id": "docvqa:45645",
+    "source_row": 2871,
+    "image_sha256": "eb5a466169934bf9511799a66daea54df98db7b88b52bdec25404f2dbf712e20",
+    "image_bytes": 822678,
+    "width": 1701,
+    "height": 2201
+  },
+  {
+    "sample_id": "docvqa:5825",
+    "source_row": 2906,
+    "image_sha256": "0b4ee01271d1283280adac0703644de599c6e89e74c449425dcba2fdd7f99239",
+    "image_bytes": 80711,
+    "width": 1715,
+    "height": 2212
+  },
+  {
+    "sample_id": "docvqa:45738",
+    "source_row": 2939,
+    "image_sha256": "bc3cc724c5347f2d8064c4b9b442a8402ff16b7999c5f082b3963e7350888206",
+    "image_bytes": 142003,
+    "width": 1706,
+    "height": 2286
+  },
+  {
+    "sample_id": "docvqa:45771",
+    "source_row": 2968,
+    "image_sha256": "6391bba318f3ae3dae54d8dbe4efbdf445809b2f3310497114778860215b2513",
+    "image_bytes": 54769,
+    "width": 1703,
+    "height": 2297
+  },
+  {
+    "sample_id": "docvqa:37666",
+    "source_row": 3021,
+    "image_sha256": "41f4044fd0cfa623b2938e756d4f7ef8ccac2aafedd8586ddb76dcfa4b46bb5e",
+    "image_bytes": 693410,
+    "width": 1772,
+    "height": 2265
+  },
+  {
+    "sample_id": "docvqa:62377",
+    "source_row": 3124,
+    "image_sha256": "436ba82842931f9f45b289866957438ebf3c6dfdc92085e40fa96487eda959ee",
+    "image_bytes": 858721,
+    "width": 1662,
+    "height": 2137
+  },
+  {
+    "sample_id": "docvqa:54267",
+    "source_row": 3147,
+    "image_sha256": "500be483a2dec68f485e33af4eebbe0fde1296d33685c6102fd3c89b0e3ab952",
+    "image_bytes": 64257,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:46109",
+    "source_row": 3163,
+    "image_sha256": "aa57f07d6ffff7e5be90f9a42cddbb4938539bfbccac8f88aeb0e0818d2034b1",
+    "image_bytes": 171767,
+    "width": 1704,
+    "height": 2284
+  },
+  {
+    "sample_id": "docvqa:62541",
+    "source_row": 3213,
+    "image_sha256": "2ca3ca4dbc54c46a7e6ba64a9028e6f0327296b693c21848b5ebe08316ca7dc7",
+    "image_bytes": 1365023,
+    "width": 1714,
+    "height": 2200
+  },
+  {
+    "sample_id": "docvqa:46230",
+    "source_row": 3251,
+    "image_sha256": "c60a2be937852895a39046419031b380df228577b7a2dd57649d5a4f50b6adcc",
+    "image_bytes": 70520,
+    "width": 1722,
+    "height": 2212
+  },
+  {
+    "sample_id": "docvqa:5276",
+    "source_row": 3260,
+    "image_sha256": "25eb53d2e3962fcd0baf08254bb73326d28a7c849f42c902d2f287a32ef3c0c8",
+    "image_bytes": 619288,
+    "width": 1704,
+    "height": 1105
+  },
+  {
+    "sample_id": "docvqa:62646",
+    "source_row": 3270,
+    "image_sha256": "c17be75e0eaf31ef7ea7bb14b93be10e8ac90aefbc54301e3c49b9362f260770",
+    "image_bytes": 1880578,
+    "width": 1796,
+    "height": 2300
+  },
+  {
+    "sample_id": "docvqa:5946",
+    "source_row": 3302,
+    "image_sha256": "0134d7a4a228a1ed096e1cfea40900cfda00ea9cae590511dad8ef0935b039b9",
+    "image_bytes": 93246,
+    "width": 1714,
+    "height": 2210
+  },
+  {
+    "sample_id": "docvqa:46309",
+    "source_row": 3303,
+    "image_sha256": "a5ee2ac25ed47fb3bc81457378d7ac082842a43ca1e4ea0200ab26146485328e",
+    "image_bytes": 36593,
+    "width": 1702,
+    "height": 2319
+  },
+  {
+    "sample_id": "docvqa:46334",
+    "source_row": 3314,
+    "image_sha256": "404e712e30c0c95f57a20d4ba4d855c0a2df14ab5337849f3680fcb05dbd807a",
+    "image_bytes": 79273,
+    "width": 1700,
+    "height": 2280
+  },
+  {
+    "sample_id": "docvqa:5373",
+    "source_row": 3315,
+    "image_sha256": "43e6edb7ed3b019f6a2df817b16d6a88b535652a346612e23e2d4bece3065601",
+    "image_bytes": 54374,
+    "width": 2356,
+    "height": 1677
+  },
+  {
+    "sample_id": "docvqa:62846",
+    "source_row": 3411,
+    "image_sha256": "5281db5d1927fb32012cb15ac0d5410590f59291e3dce6335d4093160c156ce9",
+    "image_bytes": 1549238,
+    "width": 1848,
+    "height": 2324
+  },
+  {
+    "sample_id": "docvqa:62861",
+    "source_row": 3419,
+    "image_sha256": "952a3ac27fd261a4506499ac6047c315a81d80124d4d3c0fecaf863a3da1ff0d",
+    "image_bytes": 1420415,
+    "width": 1766,
+    "height": 2265
+  },
+  {
+    "sample_id": "docvqa:46496",
+    "source_row": 3427,
+    "image_sha256": "927a63a639b23fbcb4bd13a53599497c371e27939db1ed135388f587851e89aa",
+    "image_bytes": 80291,
+    "width": 2311,
+    "height": 1702
+  },
+  {
+    "sample_id": "docvqa:5591",
+    "source_row": 3467,
+    "image_sha256": "90986aac7b78c96e7df4ad1524ea5aebd2d6e6d4f1d14e8c63d8e99c4f52f273",
+    "image_bytes": 92649,
+    "width": 1700,
+    "height": 2200
+  },
+  {
+    "sample_id": "docvqa:5621",
+    "source_row": 3496,
+    "image_sha256": "771ad2a6b96a6c00ecff94d1d59e83ed5965c16407b5428b0555b1f18da4787e",
+    "image_bytes": 114409,
+    "width": 1703,
+    "height": 2203
+  },
+  {
+    "sample_id": "docvqa:62972",
+    "source_row": 3503,
+    "image_sha256": "2eee7cf5a4e1484ef5c2f1489e93db1272464201a3221ad03528ca0066ad25b4",
+    "image_bytes": 1312521,
+    "width": 2284,
+    "height": 1790
+  },
+  {
+    "sample_id": "docvqa:5642",
+    "source_row": 3508,
+    "image_sha256": "86b9dfcd18d4e0b0a7f1ed337d5f5e4a6d8702de822b8c852dbfa182438238b2",
+    "image_bytes": 134362,
+    "width": 1717,
+    "height": 2213
+  },
+  {
+    "sample_id": "docvqa:5648",
+    "source_row": 3512,
+    "image_sha256": "86b9dfcd18d4e0b0a7f1ed337d5f5e4a6d8702de822b8c852dbfa182438238b2",
+    "image_bytes": 134362,
+    "width": 1717,
+    "height": 2213
+  },
+  {
+    "sample_id": "docvqa:5650",
+    "source_row": 3513,
+    "image_sha256": "47b279784f696e05ce3a393123363038c0fdc046d267e13283eba2eb47f9eb9f",
+    "image_bytes": 79161,
+    "width": 1736,
+    "height": 2229
+  },
+  {
+    "sample_id": "docvqa:5667",
+    "source_row": 3529,
+    "image_sha256": "aad4d064c1a08b3de2c83e90a10e899d116236d1b0d87ebb7051936125bf82c1",
+    "image_bytes": 112137,
+    "width": 1702,
+    "height": 2201
+  },
+  {
+    "sample_id": "docvqa:5671",
+    "source_row": 3541,
+    "image_sha256": "aad4d064c1a08b3de2c83e90a10e899d116236d1b0d87ebb7051936125bf82c1",
+    "image_bytes": 112137,
+    "width": 1702,
+    "height": 2201
+  },
+  {
+    "sample_id": "docvqa:63045",
+    "source_row": 3556,
+    "image_sha256": "2a4c1be70191b9deebf44821e6281767bd63e159cab06974cb3485f75cbab056",
+    "image_bytes": 1351527,
+    "width": 1712,
+    "height": 2252
+  },
+  {
+    "sample_id": "docvqa:46744",
+    "source_row": 3607,
+    "image_sha256": "4478e5be3073d40cf1c91c0791f1de27e4266bb196abcf70e0b689be4c359b0b",
+    "image_bytes": 103199,
+    "width": 1699,
+    "height": 2203
+  },
+  {
+    "sample_id": "docvqa:5811",
+    "source_row": 3630,
+    "image_sha256": "56f22c46762b803369f5d683bbeb7f8c8dc24a4bb4905518ced81560e2d96dc3",
+    "image_bytes": 77577,
+    "width": 1701,
+    "height": 2200
+  },
+  {
+    "sample_id": "docvqa:63158",
+    "source_row": 3631,
+    "image_sha256": "d6b475542d97d768a0be1d604b50467419c0302c608041d247ba1bc15679e29f",
+    "image_bytes": 1282182,
+    "width": 1787,
+    "height": 2287
+  },
+  {
+    "sample_id": "docvqa:63248",
+    "source_row": 3707,
+    "image_sha256": "c0f8083947f435905faf6f98949d835577657925435089b6c506a36aa8668384",
+    "image_bytes": 1508979,
+    "width": 2284,
+    "height": 1807
+  },
+  {
+    "sample_id": "docvqa:55093",
+    "source_row": 3735,
+    "image_sha256": "d2f0464748cc9c9658b6040a1c491340cd06ad072557a6c1d298fb976563a47e",
+    "image_bytes": 35251,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:55124",
+    "source_row": 3763,
+    "image_sha256": "82324edca0bd9b14b738f43b3b9cb93903c0ee59e35095dd77037d746f4a390f",
+    "image_bytes": 204007,
+    "width": 1811,
+    "height": 2497
+  },
+  {
+    "sample_id": "docvqa:55126",
+    "source_row": 3765,
+    "image_sha256": "82324edca0bd9b14b738f43b3b9cb93903c0ee59e35095dd77037d746f4a390f",
+    "image_bytes": 204007,
+    "width": 1811,
+    "height": 2497
+  },
+  {
+    "sample_id": "docvqa:55160",
+    "source_row": 3790,
+    "image_sha256": "4b426075be46a807f9c4f997fa9bb2a763e5ddf3a54937eb62b4780b077692c9",
+    "image_bytes": 48637,
+    "width": 1691,
+    "height": 2357
+  },
+  {
+    "sample_id": "docvqa:55236",
+    "source_row": 3843,
+    "image_sha256": "c9e7ad706bebd4064c7ecdf8ac8154d2bbde381a6dc2bcb7affcbe74351e31d7",
+    "image_bytes": 117186,
+    "width": 1571,
+    "height": 2185
+  },
+  {
+    "sample_id": "docvqa:22505",
+    "source_row": 3876,
+    "image_sha256": "492e51de380d779a0f1817480a0fe2f38cc3d380bbbb441526656b576653a41b",
+    "image_bytes": 1583585,
+    "width": 1756,
+    "height": 2260
+  },
+  {
+    "sample_id": "docvqa:61789",
+    "source_row": 3905,
+    "image_sha256": "ef3d8e649e2eea2e4f7fd160c6947ad3f8767a4c7774b2ea8011e8d645a17542",
+    "image_bytes": 1033558,
+    "width": 1807,
+    "height": 2290
+  },
+  {
+    "sample_id": "docvqa:38991",
+    "source_row": 3961,
+    "image_sha256": "4b48ff24c9b944dad2e8758eef9ec51acd27b10df4ec8804229e1e3f91f2fdec",
+    "image_bytes": 2450358,
+    "width": 2192,
+    "height": 3318
+  },
+  {
+    "sample_id": "docvqa:55454",
+    "source_row": 4005,
+    "image_sha256": "9dfe8d2fe7b0ed128cd18918e102d326e87049a2ab2b4f0938c297d517f20b40",
+    "image_bytes": 119492,
+    "width": 1589,
+    "height": 2216
+  },
+  {
+    "sample_id": "docvqa:63729",
+    "source_row": 4060,
+    "image_sha256": "7612a1c850d69325cd75c809b6c8afa4343e583c6a26856d06e37ac82dcd8271",
+    "image_bytes": 1471626,
+    "width": 1786,
+    "height": 2280
+  },
+  {
+    "sample_id": "docvqa:63769",
+    "source_row": 4086,
+    "image_sha256": "690584670ceb261264e1899c814fdc594bd4d0986e8edcdf644b4210ee0dacfc",
+    "image_bytes": 1885522,
+    "width": 1862,
+    "height": 2358
+  },
+  {
+    "sample_id": "docvqa:63779",
+    "source_row": 4093,
+    "image_sha256": "33a34f74247627fa5fc8e7bc8f6412f55705568ee242f9f258fe1619d6203d7a",
+    "image_bytes": 995337,
+    "width": 1850,
+    "height": 2341
+  },
+  {
+    "sample_id": "docvqa:31025",
+    "source_row": 4104,
+    "image_sha256": "d46e9916ae3ff2dc95fbcc8f1fa4911d36b69f9589e51f9e9c3faae9a91c1896",
+    "image_bytes": 1681707,
+    "width": 1682,
+    "height": 2187
+  },
+  {
+    "sample_id": "docvqa:47425",
+    "source_row": 4112,
+    "image_sha256": "a0ffbba9e0d76cad338a92e7d796b9d171dbfe1de152f3168aafb0bf3b6fcb7e",
+    "image_bytes": 828439,
+    "width": 986,
+    "height": 1832
+  },
+  {
+    "sample_id": "docvqa:63853",
+    "source_row": 4145,
+    "image_sha256": "bb383f67415073a1c0180b6bc293a9d693473d867308bb61710aba6af83addb4",
+    "image_bytes": 793811,
+    "width": 1785,
+    "height": 2287
+  },
+  {
+    "sample_id": "docvqa:47487",
+    "source_row": 4162,
+    "image_sha256": "a5a8c1227ee877958fae06deeae5925c49aa14410223c60417bf4ed1c3f312d9",
+    "image_bytes": 358864,
+    "width": 1490,
+    "height": 654
+  },
+  {
+    "sample_id": "docvqa:63901",
+    "source_row": 4180,
+    "image_sha256": "fda66a54cd3674b79999cefc11ce05bcff49c264f1fa7ed148e3ad777bc4ef7c",
+    "image_bytes": 1616161,
+    "width": 1792,
+    "height": 2284
+  },
+  {
+    "sample_id": "docvqa:47567",
+    "source_row": 4211,
+    "image_sha256": "cab24b8101f70433d7fd3f9e46b445bdf6d637282f1e0eb0e37a390e67d10dfc",
+    "image_bytes": 1323784,
+    "width": 1788,
+    "height": 2284
+  },
+  {
+    "sample_id": "docvqa:6772",
+    "source_row": 4261,
+    "image_sha256": "a0ccf8bdfab9b11417dc1f0a3d9d29cca07f7637350da4d9e9fad34a8c453e25",
+    "image_bytes": 85132,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:6774",
+    "source_row": 4264,
+    "image_sha256": "580774328c2924255fbcb59d2169aeafda8c0775a78fd7fbd9561112104d03ea",
+    "image_bytes": 61856,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:55947",
+    "source_row": 4277,
+    "image_sha256": "f0ad3f95ad6fdadf933d7b80d043944fbaeb8927046e0943c4a8c5239d80d70f",
+    "image_bytes": 52445,
+    "width": 2162,
+    "height": 1695
+  },
+  {
+    "sample_id": "docvqa:64149",
+    "source_row": 4291,
+    "image_sha256": "1bcad87d0c6d5c3f0a19756a5754a264dff9675dd81dca34cdda398fc45c0af5",
+    "image_bytes": 470936,
+    "width": 2284,
+    "height": 1783
+  },
+  {
+    "sample_id": "docvqa:6845",
+    "source_row": 4333,
+    "image_sha256": "2370ef6b12b4cd7bbed7c1c1d63cb1f50e23616c6b2c903e6f85b4b8618e49cb",
+    "image_bytes": 66390,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:15060",
+    "source_row": 4349,
+    "image_sha256": "de0b19480f94d4f43e475fa55ce223217f16f0e38ee5f5eeb72845650a4d9332",
+    "image_bytes": 159806,
+    "width": 1700,
+    "height": 2384
+  },
+  {
+    "sample_id": "docvqa:56039",
+    "source_row": 4370,
+    "image_sha256": "7acf6ff2baab95bd0f8bf7bc267267a9ab6e3cab38e19e5d95c9070dbc2e1941",
+    "image_bytes": 164908,
+    "width": 1582,
+    "height": 2135
+  },
+  {
+    "sample_id": "docvqa:47929",
+    "source_row": 4448,
+    "image_sha256": "8da8f99b8a7d575732b1c081593692b701c548ab7e8ceeb92ff5ba898943a052",
+    "image_bytes": 745790,
+    "width": 1782,
+    "height": 2282
+  },
+  {
+    "sample_id": "docvqa:7012",
+    "source_row": 4481,
+    "image_sha256": "57a9bfd033810fe7828adf09e95aac19fc2467dc59baa272971165ca4d5ac226",
+    "image_bytes": 37916,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:7013",
+    "source_row": 4486,
+    "image_sha256": "57a9bfd033810fe7828adf09e95aac19fc2467dc59baa272971165ca4d5ac226",
+    "image_bytes": 37916,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:7027",
+    "source_row": 4505,
+    "image_sha256": "bbcbd8387f6b97ce119745df2aa0d0b00fbe009195911baac7eb392843dc6f49",
+    "image_bytes": 79736,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:56261",
+    "source_row": 4539,
+    "image_sha256": "969aa9b57089f90fe47bbba3bf9a9fdc9c13aad36fe474871cb13109a79df203",
+    "image_bytes": 100024,
+    "width": 1700,
+    "height": 2200
+  },
+  {
+    "sample_id": "docvqa:15325",
+    "source_row": 4557,
+    "image_sha256": "6bb5e5e98cc14459b822dc9c0782e6497067fe434ff560656a10380a5cdc8cfa",
+    "image_bytes": 302215,
+    "width": 1701,
+    "height": 2386
+  },
+  {
+    "sample_id": "docvqa:56470",
+    "source_row": 4712,
+    "image_sha256": "80d7295b92388bc476600f10d7b01b47f42079604f81037ad5644984566fab68",
+    "image_bytes": 1109901,
+    "width": 1752,
+    "height": 1443
+  },
+  {
+    "sample_id": "docvqa:64674",
+    "source_row": 4722,
+    "image_sha256": "fc6e9061420961b7b09fd77963dd2ba71486a8677c9bc9d4c073a14f0b9fb5f4",
+    "image_bytes": 910899,
+    "width": 1772,
+    "height": 2272
+  },
+  {
+    "sample_id": "docvqa:56515",
+    "source_row": 4747,
+    "image_sha256": "74302a465ab89b35b9ad931c692dff54e35ae0bec6211a4bf5bc3f09a5a52e7e",
+    "image_bytes": 74956,
+    "width": 2164,
+    "height": 1695
+  },
+  {
+    "sample_id": "docvqa:56516",
+    "source_row": 4748,
+    "image_sha256": "74302a465ab89b35b9ad931c692dff54e35ae0bec6211a4bf5bc3f09a5a52e7e",
+    "image_bytes": 74956,
+    "width": 2164,
+    "height": 1695
+  },
+  {
+    "sample_id": "docvqa:50315",
+    "source_row": 4770,
+    "image_sha256": "94650fec7bfb9d376549d28e0db449e7f0542c94da210172249aa14af192cdfa",
+    "image_bytes": 428282,
+    "width": 891,
+    "height": 1140
+  },
+  {
+    "sample_id": "docvqa:64865",
+    "source_row": 4848,
+    "image_sha256": "7b13717ff97aebc271533af2176722bba5c98591b50f29c3201de4f80a482b1a",
+    "image_bytes": 1060468,
+    "width": 3712,
+    "height": 1290
+  },
+  {
+    "sample_id": "docvqa:64886",
+    "source_row": 4856,
+    "image_sha256": "ed368df19c7d5039531b71ee3eea6189aff2830af407e628c8c88f5c028305ad",
+    "image_bytes": 1248404,
+    "width": 1782,
+    "height": 2283
+  },
+  {
+    "sample_id": "docvqa:64887",
+    "source_row": 4857,
+    "image_sha256": "ed368df19c7d5039531b71ee3eea6189aff2830af407e628c8c88f5c028305ad",
+    "image_bytes": 1248404,
+    "width": 1782,
+    "height": 2283
+  },
+  {
+    "sample_id": "docvqa:64901",
+    "source_row": 4869,
+    "image_sha256": "eb341ba2142cccf3ae291990cee98f640cd0c9243bde4031ba5fe984f5c5746a",
+    "image_bytes": 1475590,
+    "width": 2184,
+    "height": 1686
+  },
+  {
+    "sample_id": "docvqa:32211",
+    "source_row": 4930,
+    "image_sha256": "7da55bf931b5ded8e25e676b72057c7ad2f5884a208473969cb914d5be514513",
+    "image_bytes": 1079261,
+    "width": 1799,
+    "height": 1202
+  },
+  {
+    "sample_id": "docvqa:32214",
+    "source_row": 4931,
+    "image_sha256": "7da55bf931b5ded8e25e676b72057c7ad2f5884a208473969cb914d5be514513",
+    "image_bytes": 1079261,
+    "width": 1799,
+    "height": 1202
+  },
+  {
+    "sample_id": "docvqa:56857",
+    "source_row": 4985,
+    "image_sha256": "aac62b7458fb040d7f869b3c9ef5b61ccece5b8b9a9c09a61ffec796d0cfbef0",
+    "image_bytes": 943565,
+    "width": 1328,
+    "height": 1668
+  },
+  {
+    "sample_id": "docvqa:56883",
+    "source_row": 5003,
+    "image_sha256": "8265e03af253f2b673bc22e785876b6241843a3442088f59124f13aca9a084ed",
+    "image_bytes": 83036,
+    "width": 1695,
+    "height": 2167
+  },
+  {
+    "sample_id": "docvqa:65115",
+    "source_row": 5031,
+    "image_sha256": "d63f7e24b5360f9dfdd117aa0bb92a70044411e5cf84c6638384af99a707434f",
+    "image_bytes": 1288419,
+    "width": 1672,
+    "height": 1902
+  },
+  {
+    "sample_id": "docvqa:65117",
+    "source_row": 5033,
+    "image_sha256": "d63f7e24b5360f9dfdd117aa0bb92a70044411e5cf84c6638384af99a707434f",
+    "image_bytes": 1288419,
+    "width": 1672,
+    "height": 1902
+  },
+  {
+    "sample_id": "docvqa:56984",
+    "source_row": 5081,
+    "image_sha256": "24413c9e0bf8ab1844629ace8bf4ca3ff22589bf396b46c2e664feccab359042",
+    "image_bytes": 111081,
+    "width": 1654,
+    "height": 2276
+  },
+  {
+    "sample_id": "docvqa:57083",
+    "source_row": 5129,
+    "image_sha256": "b535288a081da941c8ee5cd990464b612ef4331caf7be63f83c772e2043794ef",
+    "image_bytes": 107480,
+    "width": 1811,
+    "height": 2497
+  },
+  {
+    "sample_id": "docvqa:32554",
+    "source_row": 5153,
+    "image_sha256": "33327afea6aaf5156bda9f71f197ed683ff3364fbd8b1aca5f505361a511c767",
+    "image_bytes": 1297391,
+    "width": 1778,
+    "height": 2277
+  },
+  {
+    "sample_id": "docvqa:57141",
+    "source_row": 5164,
+    "image_sha256": "197611ccf2c9e101222babda8350658d7a6afb993cfcf64e13c23c0dbfe50845",
+    "image_bytes": 113946,
+    "width": 1446,
+    "height": 2031
+  },
+  {
+    "sample_id": "docvqa:57142",
+    "source_row": 5165,
+    "image_sha256": "197611ccf2c9e101222babda8350658d7a6afb993cfcf64e13c23c0dbfe50845",
+    "image_bytes": 113946,
+    "width": 1446,
+    "height": 2031
+  },
+  {
+    "sample_id": "docvqa:57168",
+    "source_row": 5189,
+    "image_sha256": "e0c4736999b0c9c7ecb3ce23936428594cfe9f3911dc628a1bb13e9669c672c2",
+    "image_bytes": 2286767,
+    "width": 1798,
+    "height": 3093
+  },
+  {
+    "sample_id": "docvqa:65364",
+    "source_row": 5194,
+    "image_sha256": "ec56864e345300dcf1fe72507578e7ce42ef1ccdc6300be2612c2d1cd0edd972",
+    "image_bytes": 1418772,
+    "width": 1786,
+    "height": 2282
+  },
+  {
+    "sample_id": "docvqa:65373",
+    "source_row": 5202,
+    "image_sha256": "6caf733bff4ae0406c9b74c1d77f0a5eb77730537fd15d137586cd347abbf46f",
+    "image_bytes": 1350673,
+    "width": 1783,
+    "height": 2283
+  },
+  {
+    "sample_id": "docvqa:57204",
+    "source_row": 5230,
+    "image_sha256": "3119aa2709cd65dc8d683a37e3ba5d0961a3be8a220c9e26a5cc8698c9af4d14",
+    "image_bytes": 125982,
+    "width": 1811,
+    "height": 2497
+  },
+  {
+    "sample_id": "docvqa:65404",
+    "source_row": 5236,
+    "image_sha256": "9652b636cd1459a3f891c402a3506f7b62c71b9585dd1b2d2f633565d97a2134",
+    "image_bytes": 1026628,
+    "width": 1773,
+    "height": 2280
+  },
+  {
+    "sample_id": "docvqa:8074",
+    "source_row": 5247,
+    "image_sha256": "9a0157b57a323c07738638eeabc33b4ba05bef5b5d8fe23b40959f5c17a52536",
+    "image_bytes": 69785,
+    "width": 1692,
+    "height": 2245
+  },
+  {
+    "sample_id": "docvqa:49055",
+    "source_row": 5262,
+    "image_sha256": "11e973035dfb74ddaff886fb457c1b1cfcdb686db53ad1cc8da533ee838a57a5",
+    "image_bytes": 2010183,
+    "width": 1745,
+    "height": 2231
+  },
+  {
+    "sample_id": "docvqa:57246",
+    "source_row": 5263,
+    "image_sha256": "6bbfae8693a295ffdfd222c62277e98d9a8f3df1c67bb85048aeddf01a42149f",
+    "image_bytes": 373464,
+    "width": 1700,
+    "height": 2384
+  },
+  {
+    "sample_id": "docvqa:57295",
+    "source_row": 5304,
+    "image_sha256": "ad74a9ca424d3d75cfdc889f58aff7de2e212c56f50077396b13be80667a7cca",
+    "image_bytes": 1639553,
+    "width": 1742,
+    "height": 2431
+  },
+  {
+    "sample_id": "docvqa:49125",
+    "source_row": 5331,
+    "image_sha256": "a100518c5d578bbc131200756dc6d75bbe9be492a325402001877aa27d0b3028",
+    "image_bytes": 1525672,
+    "width": 1510,
+    "height": 2238
+  },
+  {
+    "sample_id": "docvqa:49126",
+    "source_row": 5332,
+    "image_sha256": "a100518c5d578bbc131200756dc6d75bbe9be492a325402001877aa27d0b3028",
+    "image_bytes": 1525672,
+    "width": 1510,
+    "height": 2238
+  },
+  {
+    "sample_id": "docvqa:49132",
+    "source_row": 5337,
+    "image_sha256": "94c94d97f703358867a12b912b291955aac12ebf30aa14744acb1c41d9d8968d",
+    "image_bytes": 848829,
+    "width": 1814,
+    "height": 2310
+  }
+]

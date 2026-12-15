@@ -1,0 +1,22 @@
+{
+  "config_sha256": "a83c445338e27ab333b18279bca48131544747b57108aec9117cb5fed8b46937",
+  "runner_sha256": "b8a0739f0ce2262b5c094cd294e6638d5b3c4593664ab9081fb4fc1e04c3a1cc",
+  "datasets": {
+    "hrbench4k": 800,
+    "chartqa": 200,
+    "docvqa": 200,
+    "vstar": 191
+  },
+  "allowed_gpu_pool": [
+    0,
+    1,
+    3,
+    4,
+    7
+  ],
+  "never_use_gpu6": true,
+  "min_free_memory_mib": 18000,
+  "max_util_before_start": 15,
+  "same_weights_no_training_no_domain_tuning": true,
+  "decode_budget_note": "64 shared across methods; prior TextVQA20 not directly pooled"
+}
