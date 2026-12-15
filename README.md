@@ -8,6 +8,8 @@ Traceable Visual Evidence Cropping：可追溯视觉证据裁剪与 Training-Fre
 
 阅读 [复现记录](REPRODUCTION.md)、[审计报告](AUDIT_REPORT.md)、[远程资源流程](docs/REMOTE_COMPUTE.md)、[迭代记录](CHANGELOG.md)。
 
+新增 [四数据集冻结测试](reports/MULTIBENCH_V1_RESULTS.md)：DocVQA 200条、ChartQA 200条、完整V*Bench 191题、完整HR-Bench 4K 800条（200题四轮选项置换）。V4相对原始ViCrop分别提高 **16.70 / 6.00 / 7.85 / 10.25 pp**；除V*Bench外，八比较校正区间均高于零。但四组均未证明超过同预算整图对照，V5边缘支持也无稳定收益，不升级为默认方案。DocVQA/ChartQA为抽样，MC使用确定性字母解析；不宣称排行榜SOTA。五种方法统一64输出token，不能与此前20-token TextVQA结果合并。
+
 最新 [1001 条独立冻结验证](reports/FINAL_VALIDATION1001.md)：原始 ViCrop **77.05**，缓存预算方案 **80.33（+3.28 pp；校正后区间 [+0.82,+5.74]）**，简单全图预算 **80.68**。此前独立 501 条同一方案为 +4.93 pp。提升得到两轮支持，但缓存方案更慢，且未超过简单全图对照，裁剪定位收益尚未证明；完整负结果保留在 [迭代结果](reports/ITERATION_RESULTS.md)。
 
 新增 [自适应选层与视觉支持消融](reports/RELIABILITY_V5_RESULTS.md)：501 条开发上，自适应融合未超过原始22层；单层软视觉支持有初步收益，保留为 [实验配置](configs/support22_experimental.json)，尚未独立验证。该分支不将多层融合或软视觉先验宣称为原创。

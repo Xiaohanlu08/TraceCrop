@@ -1,0 +1,65 @@
+{
+  "completed_datasets": {
+    "chartqa": {
+      "samples": 200,
+      "unique_images": 192,
+      "metric": "chartqa_relaxed",
+      "accuracy_percent": {
+        "direct": 77.0,
+        "vicrop": 79.5,
+        "budget_direct": 84.0,
+        "cache_fixed": 85.5,
+        "supported22": 79.5
+      },
+      "failed_methods": {
+        "direct": 0,
+        "vicrop": 0,
+        "budget_direct": 0,
+        "cache_fixed": 0,
+        "supported22": 0
+      }
+    },
+    "vstar": {
+      "samples": 191,
+      "unique_images": 191,
+      "metric": "choice_letter",
+      "accuracy_percent": {
+        "direct": 54.45026178010471,
+        "vicrop": 61.25654450261781,
+        "budget_direct": 66.49214659685863,
+        "cache_fixed": 69.10994764397905,
+        "supported22": 61.78010471204188
+      },
+      "failed_methods": {
+        "direct": 0,
+        "vicrop": 0,
+        "budget_direct": 0,
+        "cache_fixed": 0,
+        "supported22": 0
+      }
+    },
+    "docvqa": {
+      "samples": 200,
+      "unique_images": 180,
+      "metric": "anls_lmms",
+      "accuracy_percent": {
+        "direct": 69.76367619163914,
+        "vicrop": 72.3979727129195,
+        "budget_direct": 88.52489279667515,
+        "cache_fixed": 89.09771258228318,
+        "supported22": 70.89574977753225
+      },
+      "failed_methods": {
+        "direct": 0,
+        "vicrop": 0,
+        "budget_direct": 0,
+        "cache_fixed": 0,
+        "supported22": 0
+      }
+    }
+  },
+  "dataset_errors": {
+    "hrbench4k": "CalledProcessError(-15, ['/mnt/hys/work/TraceCrop/.venv/bin/python', '/mnt/hys/work/TraceCrop/scripts/run_isolated.py', '--runner', 'research_multibench', '--questions', '/mnt/hys/work/TraceCrop/data/multibench_v1/hrbench4k/questions.jsonl', '--model', '/mnt/hys/work/Mcot/models/Qwen2.5-VL-3B-Instruct', '--upstream', '/mnt/hys/work/TraceCrop/external/mllms_know', '--output', '/mnt/hys/work/TraceCrop/outputs/multibench_v1_hrbench4k', '--config', '/mnt/hys/work/TraceCrop/configs/multibench_v1.json', '--deny-probe', '/mnt/hys/work/TraceCrop/data/multibench_v1/hrbench4k/ground_truth.jsonl', '--deny-probe', '/mnt/hys/work/TraceCrop/data/multibench_v1/cache/hrbench4k/hr_bench_4k.parquet'])"
+  },
+  "no_combined_cross_metric_average": true
+}

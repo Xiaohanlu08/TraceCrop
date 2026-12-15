@@ -1,0 +1,1562 @@
+{
+  "dataset": "chartqa",
+  "samples": 200,
+  "unique_images": 192,
+  "metric": "chartqa_relaxed",
+  "score_scale": "0-100; do not average unlike metrics across datasets",
+  "predictions_sha256": "5ecb057a6502aaae15b2947040e68ba810c34b9c0b347f67fb27362125bfeb66",
+  "reference_git_blobs": {
+    "lmms_metrics.py": "27860c909f3466fd8a6c05defd5703014a46497f",
+    "chartqa_utils.py": "50da6f5a1f882257f9689d288e7f3734a05f0b50"
+  },
+  "failed_methods": {
+    "direct": 0,
+    "vicrop": 0,
+    "budget_direct": 0,
+    "cache_fixed": 0,
+    "supported22": 0
+  },
+  "invalid_choice_format": {
+    "direct": 0,
+    "vicrop": 0,
+    "budget_direct": 0,
+    "cache_fixed": 0,
+    "supported22": 0
+  },
+  "accuracy_percent": {
+    "direct": 77.0,
+    "vicrop": 79.5,
+    "budget_direct": 84.0,
+    "cache_fixed": 85.5,
+    "supported22": 79.5
+  },
+  "by_category_percent": {
+    "human_test": {
+      "direct": 62.0,
+      "vicrop": 67.0,
+      "budget_direct": 73.0,
+      "cache_fixed": 76.0,
+      "supported22": 68.0
+    },
+    "augmented_test": {
+      "direct": 92.0,
+      "vicrop": 92.0,
+      "budget_direct": 95.0,
+      "cache_fixed": 95.0,
+      "supported22": 91.0
+    }
+  },
+  "primary_contrasts": {
+    "cache_fixed minus vicrop": {
+      "delta_pp": 6.0,
+      "image_cluster_bootstrap_95_percent_pp": [
+        2.450980392156863,
+        10.050251256281408
+      ],
+      "eight_primary_contrasts_interval_percent_pp": [
+        1.0101010101010102,
+        11.557788944723619
+      ],
+      "family_size": 8,
+      "familywise_individual_interval_level_percent": 99.375,
+      "soft_score_increased": 14,
+      "soft_score_decreased": 2
+    },
+    "supported22 minus vicrop": {
+      "delta_pp": 0.0,
+      "image_cluster_bootstrap_95_percent_pp": [
+        -2.0,
+        2.0100502512562812
+      ],
+      "eight_primary_contrasts_interval_percent_pp": [
+        -2.9268292682926833,
+        3.0
+      ],
+      "family_size": 8,
+      "familywise_individual_interval_level_percent": 99.375,
+      "soft_score_increased": 2,
+      "soft_score_decreased": 2
+    }
+  },
+  "exploratory_vs_budget": {
+    "cache_fixed": {
+      "delta_pp": 1.5,
+      "image_cluster_bootstrap_95_percent_pp": [
+        -0.5076142131979695,
+        3.9603960396039604
+      ],
+      "eight_primary_contrasts_interval_percent_pp": [
+        -1.477832512315271,
+        4.9504950495049505
+      ],
+      "family_size": 8,
+      "familywise_individual_interval_level_percent": 99.375,
+      "soft_score_increased": 4,
+      "soft_score_decreased": 1
+    },
+    "supported22": {
+      "delta_pp": -4.5,
+      "image_cluster_bootstrap_95_percent_pp": [
+        -9.0,
+        0.0
+      ],
+      "eight_primary_contrasts_interval_percent_pp": [
+        -10.784313725490197,
+        1.4925373134328357
+      ],
+      "family_size": 8,
+      "familywise_individual_interval_level_percent": 99.375,
+      "soft_score_increased": 6,
+      "soft_score_decreased": 15
+    }
+  },
+  "costs": {
+    "direct": {
+      "successful_samples": 200,
+      "token_limit_hits": 0,
+      "standalone_prefill_visual_tokens": 239.635,
+      "standalone_forward_calls": 4.475,
+      "standalone_dense_attention_pairs": 83787.675,
+      "accounted_seconds": 0.18649377963505687,
+      "observed_peak_allocated_bytes": 7838874142.72
+    },
+    "vicrop": {
+      "successful_samples": 200,
+      "token_limit_hits": 0,
+      "standalone_prefill_visual_tokens": 793.11,
+      "standalone_forward_calls": 6.485,
+      "standalone_dense_attention_pairs": 295090.93,
+      "accounted_seconds": 0.4265596232842654,
+      "observed_peak_allocated_bytes": 7958663690.24
+    },
+    "budget_direct": {
+      "successful_samples": 200,
+      "token_limit_hits": 0,
+      "standalone_prefill_visual_tokens": 560.77,
+      "standalone_forward_calls": 4.48,
+      "standalone_dense_attention_pairs": 384854.22,
+      "accounted_seconds": 0.33561313156969846,
+      "observed_peak_allocated_bytes": 8569723724.8
+    },
+    "cache_fixed": {
+      "successful_samples": 200,
+      "token_limit_hits": 0,
+      "standalone_prefill_visual_tokens": 621.095,
+      "standalone_forward_calls": 6.565,
+      "standalone_dense_attention_pairs": 458396.92,
+      "accounted_seconds": 0.6061336656380445,
+      "observed_peak_allocated_bytes": 8569965219.84
+    },
+    "supported22": {
+      "successful_samples": 200,
+      "token_limit_hits": 0,
+      "standalone_prefill_visual_tokens": 793.11,
+      "standalone_forward_calls": 6.47,
+      "standalone_dense_attention_pairs": 295085.75,
+      "accounted_seconds": 0.43661753221414984,
+      "observed_peak_allocated_bytes": 7958659939.84
+    }
+  },
+  "per_sample_scores": {
+    "chartqa:6": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:27": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:39": {
+      "direct": 0.0,
+      "vicrop": 1.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:42": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:66": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:77": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:113": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:120": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:143": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:179": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:190": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:203": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:215": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 1.0
+    },
+    "chartqa:246": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:256": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:269": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:287": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:288": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:308": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:315": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:336": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:355": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:356": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:361": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:377": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:387": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:393": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:406": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:435": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:454": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:455": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:481": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:484": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:487": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:500": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:519": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:532": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:536": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:541": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:546": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:568": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:571": {
+      "direct": 0.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:581": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:584": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:593": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:600": {
+      "direct": 0.0,
+      "vicrop": 1.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:601": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:637": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:639": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:647": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:648": {
+      "direct": 1.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:653": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:664": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:666": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:675": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:686": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:688": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:694": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:732": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:759": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:760": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:763": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:769": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:777": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:791": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:798": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:801": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:828": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:842": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:852": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:866": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:880": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:882": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:884": {
+      "direct": 0.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:887": {
+      "direct": 0.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:897": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:912": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:913": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:922": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:936": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:992": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1027": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1053": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:1054": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:1066": {
+      "direct": 0.0,
+      "vicrop": 1.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1068": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1087": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:1096": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1112": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:1117": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1163": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:1164": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1181": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1183": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:1199": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1201": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1205": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1210": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1243": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1249": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:1272": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:1279": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1285": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1320": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1321": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1336": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1344": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1370": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1372": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1387": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1392": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:1400": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1418": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1422": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1426": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1429": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1442": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1444": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1449": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1460": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1463": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:1466": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1477": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1480": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:1498": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1508": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1524": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1537": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1542": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1548": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1551": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1569": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1586": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1594": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1606": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1614": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1624": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1658": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1678": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1699": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:1700": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1704": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1716": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1730": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1746": {
+      "direct": 0.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1757": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1762": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1773": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1774": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1786": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1811": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1854": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1866": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1873": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1874": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1912": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1923": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1969": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1977": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:1982": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:1998": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2000": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2007": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2034": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2046": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2101": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2106": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2121": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2128": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2152": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2154": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2155": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2166": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2173": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2186": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2188": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2198": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2200": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2215": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 1.0
+    },
+    "chartqa:2240": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2252": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2260": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2299": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2306": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2310": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2314": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2315": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2322": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2331": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2341": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2355": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:2361": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2409": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2410": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2422": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2471": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2480": {
+      "direct": 0.0,
+      "vicrop": 0.0,
+      "budget_direct": 0.0,
+      "cache_fixed": 0.0,
+      "supported22": 0.0
+    },
+    "chartqa:2486": {
+      "direct": 1.0,
+      "vicrop": 0.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 0.0
+    },
+    "chartqa:2488": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    },
+    "chartqa:2499": {
+      "direct": 1.0,
+      "vicrop": 1.0,
+      "budget_direct": 1.0,
+      "cache_fixed": 1.0,
+      "supported22": 1.0
+    }
+  }
+}

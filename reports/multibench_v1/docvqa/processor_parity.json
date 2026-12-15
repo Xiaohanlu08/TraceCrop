@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "sample_id": "docvqa:49324",
+  "source_image_sha256": "781bb4feb3b554e393231485a2883e44719765534e036d77e77a7cd65a20e182",
+  "checks": [
+    {
+      "images": 1,
+      "cap": 256,
+      "all_tensor_values_exact": true
+    },
+    {
+      "images": 1,
+      "cap": 768,
+      "all_tensor_values_exact": true
+    },
+    {
+      "images": 2,
+      "cap": 256,
+      "all_tensor_values_exact": true
+    },
+    {
+      "images": 2,
+      "cap": 704,
+      "all_tensor_values_exact": true
+    }
+  ]
+}

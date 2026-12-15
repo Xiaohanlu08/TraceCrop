@@ -1,0 +1,4 @@
+# Install in the same isolated Python environment used for inference.
+-r requirements-smoke.txt
+requests==2.34.2
+pyarrow==25.0.1

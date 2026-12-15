@@ -1,0 +1,19 @@
+{
+  "phase":"frozen-cross-domain-evaluation-v1",
+  "max_new_tokens":64,
+  "native_visual_cap":256,
+  "methods":[
+    {"name":"direct","kind":"direct"},
+    {"name":"vicrop","kind":"baseline"},
+    {"name":"budget_direct","kind":"budget_direct"},
+    {"name":"cache_fixed","kind":"cache_fixed"},
+    {"name":"supported22","kind":"supported22"}
+  ],
+  "generation_note":"Common greedy64-token budget for document answers; prior TextVQA runs used20, so absolute cross-protocol scores must not be conflated.",
+  "frozen_policy_note":"V4 allocation and V5 single-layer soft prior unchanged; no cross-domain parameter selection.",
+  "inference_input":"Questions already contain the fixed domain answer-format suffix; no labels or oracle regions.",
+  "failure_policy":"Failed method answers score zero; keep all frozen IDs and record each error. No silent sample removal.",
+  "primary_contrasts":["cache_fixed minus vicrop","supported22 minus vicrop"],
+  "multiple_comparison_family_size":8,
+  "mc_metric":"strict deterministic unambiguous option-letter parsing; no GPT judge"
+}

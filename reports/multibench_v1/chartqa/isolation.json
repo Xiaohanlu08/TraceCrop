@@ -1,0 +1,13 @@
+{
+  "landlock_abi": 6,
+  "ground_truth_read_probes": [
+    {
+      "file": "ground_truth.jsonl",
+      "result": "PermissionError"
+    },
+    {
+      "file": "test-00000-of-00001.parquet",
+      "result": "PermissionError"
+    }
+  ]
+}

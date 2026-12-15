@@ -19,7 +19,7 @@ parser.add_argument("--upstream",required=True)
 parser.add_argument("--output",required=True)
 parser.add_argument("--deny-probe",required=True,action="append")
 parser.add_argument("--cuda-probe-only",action="store_true")
-parser.add_argument("--runner",choices=["smoke","research","research_v2","research_v5","budget_direct","cache_parity_probe","cached_research","direct_native"],default="smoke")
+parser.add_argument("--runner",choices=["smoke","research","research_v2","research_v5","research_multibench","budget_direct","cache_parity_probe","cached_research","direct_native"],default="smoke")
 parser.add_argument("--config")
 args=parser.parse_args()
 if sys.platform!="linux":

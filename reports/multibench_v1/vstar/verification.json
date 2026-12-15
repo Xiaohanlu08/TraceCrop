@@ -1,0 +1,8 @@
+{
+  "samples": 191,
+  "status": "passed",
+  "actual_processor_token_counts_verified": true,
+  "boxes_within_original_image": true,
+  "support_original_crop_geometry_and_visual_budget_match": true,
+  "retained_failures": []
+}
