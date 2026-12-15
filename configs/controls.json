@@ -1,0 +1,11 @@
+{
+  "phase": "controls-before-research",
+  "methods": [
+    {"name": "direct", "kind": "direct"},
+    {"name": "vicrop", "kind": "baseline"},
+    {"name": "random_padded", "kind": "random"},
+    {"name": "center_padded", "kind": "center"},
+    {"name": "counterfactual_padded", "kind": "counterfactual"},
+    {"name": "highres_padded", "kind": "highres"}
+  ]
+}

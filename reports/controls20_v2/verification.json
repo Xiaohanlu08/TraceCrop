@@ -1,0 +1,36 @@
+{
+  "samples": 20,
+  "status": "passed",
+  "attention_finite": true,
+  "crop_budgets_matched": true,
+  "runner_sha256": "3f0cb771878775a8c3c5d0b35179ed11da3b91a480f591140e1ffcd98e19e767",
+  "config": {
+    "phase": "controls-before-research",
+    "methods": [
+      {
+        "name": "direct",
+        "kind": "direct"
+      },
+      {
+        "name": "vicrop",
+        "kind": "baseline"
+      },
+      {
+        "name": "random_padded",
+        "kind": "random"
+      },
+      {
+        "name": "center_padded",
+        "kind": "center"
+      },
+      {
+        "name": "counterfactual_padded",
+        "kind": "counterfactual"
+      },
+      {
+        "name": "highres_padded",
+        "kind": "highres"
+      }
+    ]
+  }
+}
