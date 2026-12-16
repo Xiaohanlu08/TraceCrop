@@ -1,0 +1,42 @@
+{
+  "scope": "Exact finite probability constructions and finite-grid checks only; no new VLM evaluation or novelty claim",
+  "status": "passed",
+  "xor": {
+    "single_A_information_bits": 0.0,
+    "single_B_information_bits": 0.0,
+    "pair_AB_information_bits": 1.0,
+    "distractor_C_information_bits": 0.18872187554086717,
+    "greedy_C_then_A_information_bits": 0.18872187554086717,
+    "optimal_AB_information_bits": 1.0,
+    "meaning": "Per-region greedy information selection can fail without submodularity"
+  },
+  "information_vs_decision": {
+    "prior_entropy_bits": 0.4689955935892812,
+    "expected_posterior_entropy_bits": 0.2,
+    "ambiguous_outcome_probability": 0.2,
+    "ambiguous_outcome_entropy_bits": 1,
+    "prior_zero_one_risk": 0.1,
+    "expected_posterior_zero_one_risk": 0.1,
+    "meaning": "Positive expected information gain need not strictly lower zero-one Bayes risk; a realized posterior entropy can increase"
+  },
+  "confidence_misspecification": {
+    "true_P_answer_1": 0.7,
+    "plausible_model_P_answer_1": 0.7,
+    "confident_wrong_model_P_answer_1": 0.01,
+    "plausible_model_risk": 0.3,
+    "confident_wrong_model_risk": 0.7,
+    "meaning": "Entropy minimization over misspecified model outputs does not establish accuracy improvement"
+  },
+  "global_leakage": {
+    "real_output": 1,
+    "local_only_removal_output": 1,
+    "all_branches_removal_output": 0,
+    "meaning": "Crop-only ablation does not identify image-content necessity when evidence remains globally"
+  },
+  "bounded_risk": {
+    "three_class_grid_pairs_and_decisions": 1350,
+    "accepted_robust_flips": 72,
+    "assumption": "True posterior p is in the stated TV ball around q; the radius is NOT known for our VLM",
+    "meaning": "Predicted improvement exceeding 2*TV guarantees improvement under this assumption; grid checks are not the analytic proof"
+  }
+}
