@@ -8,6 +8,8 @@ Traceable Visual Evidence Cropping：可追溯视觉证据裁剪与 Training-Fre
 
 阅读 [复现记录](REPRODUCTION.md)、[审计报告](AUDIT_REPORT.md)、[远程资源流程](docs/REMOTE_COMPUTE.md)、[迭代记录](CHANGELOG.md)。
 
+最新 [三agent交叉评审与强方法比较](reports/MULTI_AGENT_RESEARCH_REVIEW.md)：独立审阅理论、原文强方法及本项目失败后，再交叉反驳。优先级改为证据候选覆盖与布局保真，先复现HiDe/组织强对照并做定位×组织消融；假设引导探索居次，复杂critic暂缓。1001题事后诊断776题答案一致、171题候选全零，不能靠固定库重排修复；没有新的GPU成绩或创新成立声明。
+
 新增 [理论驱动的研究分析](reports/THEORY_DRIVEN_RESEARCH.md)：从贝叶斯决策、信息交互、匹配干预与鲁棒风险四个角度推导方法改动；核查FOVEA、Eyegent等直接先例，明确适用假设。可执行反例验证贪心选区、熵下降与局部反事实的局限；尚未实现新的VLM方法或取得新的准确率结果。
 
 最新 [固定分辨率视觉证据 V7/V8](reports/NATIVE_EVIDENCE_RESULTS.md)：已实现21种方法，开发81+501题后冻结候选，在新图片1001题上确认。原始ViCrop 73.23，简单置信度选择74.65，跨视图共同评分74.12，加入自适应反事实修正73.90；两种复杂候选均未超过简单选择，五个主要比较区间均包含零。保持原始整图像素和最终读图预算，但额外验证明显增加推理计算量；不将模块组合宣称为已成立创新或SOTA。后文V4属于历史工程探索，不作为当前方法创新主线。
