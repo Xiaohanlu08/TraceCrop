@@ -63,7 +63,7 @@ if "source_v7_manifest" in manifest:
         if name not in old_names:
             for baseline in ["vicrop","confidence_select","entropy_select","evidence_gap"]:
                 contrasts[name+" minus "+baseline]=contrast(name,baseline)
-report={"scope":"previously unblinded development only; no independent confirmation or SOTA claim",
+report={"scope":manifest.get("evaluation_scope","previously unblinded development only; no independent confirmation or SOTA claim"),
     "metric":"MMF standard TextVQA soft VQA;20-token greedy outputs","samples":len(rows),"unique_images":len(blocks),
     "accuracy_percent":{name:100*statistics.mean(values) for name,values in scores.items()},"contrasts":contrasts,
     "predictions_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),
