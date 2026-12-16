@@ -59,3 +59,13 @@ class VisualEvidenceTest(unittest.TestCase):
         ll=np.random.default_rng(7).normal(size=(3,3,3))
         selected,_=choose_outputs(["RED"," red ","Red"],ll,[1,2,3])
         self.assertEqual(selected["robust_evidence"],0)
+
+    def test_corroboration_is_a_separate_constraint(self):
+        ll=np.full((3,3,3),-3.)
+        ll[1,0,1]=-1
+        a,_=choose_outputs(["old","new","old"],ll,[1,1,1])
+        self.assertEqual(a["robust_evidence"],1)
+        self.assertEqual(a["corroborated_evidence"],0)
+        b,_=choose_outputs(["old","new","new"],ll,[1,1,1])
+        self.assertEqual(b["corroborated_evidence"],1)
+        self.assertEqual(b["consensus_only"],1)

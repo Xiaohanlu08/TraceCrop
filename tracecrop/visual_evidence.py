@@ -77,6 +77,9 @@ def choose_outputs(answers,loglikelihood,entropy,tolerance=1e-6):
         "confidence_select":int(np.argmax(self_real)),"entropy_select":int(np.argmin(entropy)),
         "evidence_gap":gated(gap),"single_null_margin":gated(single),
         "robust_single":gated(robust,(0,1)),"robust_evidence":gated(robust)}
+    corroborated=bool(keys[1] and keys[1]==keys[2] and keys[1]!=keys[0])
+    outputs["consensus_only"]=1 if corroborated else 0
+    outputs["corroborated_evidence"]=outputs["robust_evidence"] if corroborated else 0
     return outputs,{"self_loglikelihood":self_real.tolist(),"first_token_entropy":entropy.tolist(),
         "self_evidence_gap":gap.tolist(),"raw_answer_margin":raw.tolist(),"single_null_margin":single.tolist(),
         "robust_margin":robust.tolist(),"tolerance":tolerance}

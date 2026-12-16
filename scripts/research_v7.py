@@ -67,6 +67,9 @@ def score(inputs,tokens):
     base_positions,_=model.get_rope_index(inputs.input_ids,image_grid_thw=inputs.image_grid_thw,attention_mask=inputs.attention_mask)
     continuation=(torch.arange(len(tokens),device=model.device)+base_positions.max()+1).view(1,1,-1).expand(3,1,-1)
     positions=torch.cat([base_positions,continuation],dim=2)
+    if cfg.get("force_probe_for_audit",False):
+        reference_positions,_=model.get_rope_index(ids,image_grid_thw=inputs.image_grid_thw,attention_mask=mask)
+        assert torch.equal(positions,reference_positions),"Teacher-forcing position mismatch"
     output=model(input_ids=ids,attention_mask=mask,position_ids=positions,
         pixel_values=inputs.pixel_values,image_grid_thw=inputs.image_grid_thw,use_cache=False)
     logp=output.logits[0,context_length-1:context_length+len(tokens)-1].float().log_softmax(-1)
@@ -186,11 +189,22 @@ with torch.inference_mode():
                 generated.append(token_ids)
                 answers.append(answer)
                 generation_cost.append(cost)
+        # Same three-image format and identical local grids as C, but both
+        # local views contain A: isolates complementary content from format.
+        duplicate_views=[crop_a.resize(crop.size,Image.Resampling.BICUBIC) for crop in views[2]] if pair_enabled else views[0]
+        duplicate_inputs=prepare([image,*duplicate_views],prompt) if pair_enabled else a_inputs
+        assert torch.equal(duplicate_inputs.image_grid_thw,prepared[2].image_grid_thw)
+        assert torch.equal(duplicate_inputs.pixel_values[:raw_pixels],native.pixel_values)
+        if pair_enabled:
+            duplicate_tokens,duplicate_answer,duplicate_cost=generate(duplicate_inputs)
+        else:
+            duplicate_tokens,duplicate_answer,duplicate_cost=generated[0],answers[0],{key:0 for key in stats}
         bank=np.zeros((3,3,3),dtype=np.float64)
         entropy=np.zeros(3,dtype=np.float64)
         score_calls_before=dict(stats)
         agreement=answers[0]==answers[1]==answers[2]
-        if not agreement:
+        skip_scoring=agreement and not cfg.get("force_probe_for_audit",False)
+        if not skip_scoring:
             for i,crops in enumerate(views):
                 duplicate=next((j for j in range(i) if views[i] is views[j] or (i==1 and reference==alternative)),None)
                 if duplicate is not None:
@@ -209,6 +223,7 @@ with torch.inference_mode():
                         trace_seconds+=time.perf_counter()-writing
                     inputs=prepare([image,*nulls],prompt)
                     assert torch.equal(inputs.image_grid_thw,prepared[i].image_grid_thw)
+                    assert torch.equal(inputs.input_ids,prepared[i].input_ids)
                     assert torch.equal(inputs.pixel_values[:raw_pixels],native.pixel_values)
                     contexts.append(inputs)
                 for condition,inputs in enumerate(contexts):
@@ -223,25 +238,32 @@ with torch.inference_mode():
         selected,diagnostic=choose_outputs(answers,bank,entropy,cfg["numerical_tolerance"])
         seed=int(hashlib.sha256(row["sample_id"].encode()).hexdigest()[:8],16)
         selected["random_select"]=seed%3
+        selected["duplicate_pair"]=3
         score_cost=delta(score_calls_before)
         torch.cuda.synchronize()
         elapsed=time.perf_counter()-started-trace_seconds
         total=delta(before)
-        predictions={name:{"status":"ok","answer":answers[selected[name]],"selected_view":selected[name],
-            "final_visual_tokens":count(prepared[selected[name]]),"global_visual_tokens":n,"crop_token_upper_bound":c0} for name in cfg["methods"]}
+        all_answers=answers+[duplicate_answer]
+        all_prepared=prepared+[duplicate_inputs]
+        predictions={name:{"status":"ok","answer":all_answers[selected[name]],"selected_view":selected[name],
+            "final_visual_tokens":count(all_prepared[selected[name]]),"global_visual_tokens":n,"crop_token_upper_bound":c0} for name in cfg["methods"]}
         original_cost={key:extraction_cost[0][key]+extraction_cost[1][key]+generation_cost[0][key] for key in stats}
         for i,(crops,inputs) in enumerate(zip(views,prepared)):
             for j,crop in enumerate(crops):
                 crop.save(trace/("view"+str(i)+"_real_"+str(j)+".png"))
             (trace/("view"+str(i)+"_input.json")).write_text(json.dumps({"input_ids":inputs.input_ids.tolist(),"image_grid_thw":inputs.image_grid_thw.tolist()}))
+        for j,crop in enumerate(duplicate_views):
+            crop.save(trace/("view3_real_"+str(j)+".png"))
+        (trace/"view3_input.json").write_text(json.dumps({"input_ids":duplicate_inputs.input_ids.tolist(),"image_grid_thw":duplicate_inputs.image_grid_thw.tolist()}))
         result={"sample_id":row["sample_id"],"question":row["question"],"status":"ok","predictions":predictions,
             "image_sha256":hashlib.sha256(Path(row["image_path"]).read_bytes()).hexdigest(),"native_grid":native.image_grid_thw.tolist(),
             "global_pixels_exactly_unchanged":True,"reference_bbox":reference,"alternative_bbox":alternative,
             "pair_enabled":pair_enabled,"pair_iou":iou(reference,alternative),"proposal":proposal_info,
-            "generated_answers":answers,"generated_token_ids":generated,"score_bank":bank.tolist() if not agreement else None,
-            "scoring_skipped_identical_answers":agreement,"selection_diagnostic":diagnostic,
+            "generated_answers":answers,"generated_token_ids":generated,"score_bank":bank.tolist() if not skip_scoring else None,
+            "duplicate_pair_answer":duplicate_answer,"duplicate_pair_token_ids":duplicate_tokens,"duplicate_pair_cost":duplicate_cost,
+            "scoring_skipped_identical_answers":skip_scoring,"selection_diagnostic":diagnostic,
             "costs":{"complete_bank":total,"original_vicrop_standalone":original_cost,"extraction":extraction,"scoring":score_cost,
                 "generation":generation_cost,"accounted_seconds":elapsed}}
         with (out/"predictions.jsonl").open("a") as stream:
             stream.write(json.dumps(result)+"\n")
-        print(json.dumps({"completed":index+1,"total":len(rows),"pair_enabled":pair_enabled,"scoring_skipped":agreement}),flush=True)
+        print(json.dumps({"completed":index+1,"total":len(rows),"pair_enabled":pair_enabled,"scoring_skipped":skip_scoring}),flush=True)

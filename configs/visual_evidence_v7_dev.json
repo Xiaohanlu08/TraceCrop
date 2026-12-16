@@ -2,7 +2,7 @@
   "phase":"fixed-global-resolution-development-visual-evidence-v7",
   "global_cap":256,
   "max_new_tokens":20,
-  "methods":["vicrop","query_crop","paired_crop","random_select","confidence_select","entropy_select","evidence_gap","single_null_margin","robust_single","robust_evidence"],
+  "methods":["vicrop","query_crop","paired_crop","duplicate_pair","random_select","confidence_select","entropy_select","consensus_only","evidence_gap","single_null_margin","robust_single","robust_evidence","corroborated_evidence"],
   "top_heads":8,
   "pair_max_iou":0.5,
   "numerical_tolerance":1e-6,
