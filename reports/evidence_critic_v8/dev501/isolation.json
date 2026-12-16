@@ -1,0 +1,9 @@
+{
+  "landlock_abi": 6,
+  "ground_truth_read_probes": [
+    {
+      "file": "ground_truth.jsonl",
+      "result": "PermissionError"
+    }
+  ]
+}

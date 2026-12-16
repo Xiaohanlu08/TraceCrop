@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "samples": 501,
+  "null_files_checked": 768,
+  "all_21_decisions_reconstructed": true,
+  "native_global_grid_and_runtime_pixel_assertions": true,
+  "reader_tokens_within_original": true,
+  "all_original_13_outputs_unchanged_by_replay": true,
+  "label_denial_processes_checked": 5
+}

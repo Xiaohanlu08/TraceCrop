@@ -1,0 +1,57 @@
+{
+  "phase": "frozen untouched image-disjoint confirmation",
+  "samples": 1001,
+  "images": 625,
+  "prior_image_hashes": 2537,
+  "prior_id_overlap": 0,
+  "prior_sha256_overlap": 0,
+  "policy_sha256": "636caddb8abbf3626415b61cafbf6b4864105b80340f873dbdb08f1d02edb4d5",
+  "selection_sha256": "d6e365a7d37e5b435e08a9cb9f0b639f3fa5b739bfa8c2bf3a49e130d366357c",
+  "questions_sha256": "bc0da23146dde5839556f47db24b60ae213fc1948c9e2c94b62ca1de5eb9dfde",
+  "frozen_files": {
+    "scripts/research_v7.py": "e543b1b67745416bb474f2e091594fd6824b21fd12687f8913a7b2da37b68ed1",
+    "scripts/research_v8.py": "2831d8676a11e9419c339502baee0b4237c76afe65de724c3c3240de77dbae0a",
+    "tracecrop/visual_evidence.py": "4eff0d15d198f28eebcb48159f6ba9bafae3a1a76fddbe8db3faa553f34e75a7",
+    "tracecrop/evidence_critic.py": "a6764314ca8f743a376789ac3bbec36404fe10a916a35b7009401a3a28a36293",
+    "tracecrop/attention.py": "9ee5983d81ae415f31808a50083ee55c294fe72790eedd9d2382de8aea352603",
+    "configs/visual_evidence_v7_dev.json": "c31b424bf318f9fe18c4d86e102e98198085c8ced95b848c15459ccfccbb379e",
+    "configs/evidence_critic_v8_dev.json": "e0bd09af3c8047978cbaf629da046b439ac25e4f6cdea35954dbd928b46c676a"
+  },
+  "source_policy_unchanged_from_development": true,
+  "selected_candidates": [
+    "shared_mean",
+    "plausible_adaptive"
+  ],
+  "primary_contrasts": [
+    [
+      "shared_mean",
+      "vicrop"
+    ],
+    [
+      "plausible_adaptive",
+      "vicrop"
+    ],
+    [
+      "shared_mean",
+      "confidence_select"
+    ],
+    [
+      "plausible_adaptive",
+      "confidence_select"
+    ],
+    [
+      "plausible_adaptive",
+      "shared_mean"
+    ]
+  ],
+  "family_size": 5,
+  "gpu_pool": [
+    1,
+    3,
+    4,
+    5,
+    7
+  ],
+  "gpu6_excluded": true,
+  "stopping_rule": "complete all frozen IDs; no accuracy-based stop"
+}

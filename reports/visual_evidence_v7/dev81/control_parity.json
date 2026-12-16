@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "samples": 81,
+  "global_grid_and_pixel_assertions_unchanged": true,
+  "original_answer_bbox_attention_exact_parity": true,
+  "native_image_bytes_match_prior_cohort": true,
+  "every_selected_output_reconstructed_from_own_generation_and_score_bank": true,
+  "reader_tokens_never_exceed_original": true,
+  "duplicate_pair_same_grid_and_tokens_as_complementary_pair": true,
+  "crop_bounds_and_null_dimensions_checked": true,
+  "null_crop_files_checked": 80,
+  "shuffle_channel_histograms_checked": 40,
+  "finite_raw_maps_and_identical_shard_sources": true
+}
