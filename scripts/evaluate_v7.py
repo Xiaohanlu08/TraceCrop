@@ -27,7 +27,8 @@ spec=importlib.util.spec_from_file_location("mmf_reference",reference)
 module=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
 evaluator=module.TextVQAAccuracyEvaluator()
-names=read(path.parent/"manifest.json")["config"]["methods"]
+manifest=read(path.parent/"manifest.json")
+names=manifest["config"]["methods"]
 scores={name:[] for name in names}
 groups=collections.defaultdict(list)
 for i,row in enumerate(rows):
@@ -56,6 +57,12 @@ for name in names:
 for name in ["query_crop","paired_crop","duplicate_pair","confidence_select","entropy_select","evidence_gap","single_null_margin"]:
     contrasts[name+" minus vicrop"]=contrast(name,"vicrop")
 contrasts["paired_crop minus duplicate_pair"]=contrast("paired_crop","duplicate_pair")
+if "source_v7_manifest" in manifest:
+    old_names=manifest["source_v7_manifest"]["config"]["methods"]
+    for name in names:
+        if name not in old_names:
+            for baseline in ["vicrop","confidence_select","entropy_select","evidence_gap"]:
+                contrasts[name+" minus "+baseline]=contrast(name,baseline)
 report={"scope":"previously unblinded development only; no independent confirmation or SOTA claim",
     "metric":"MMF standard TextVQA soft VQA;20-token greedy outputs","samples":len(rows),"unique_images":len(blocks),
     "accuracy_percent":{name:100*statistics.mean(values) for name,values in scores.items()},"contrasts":contrasts,
