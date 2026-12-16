@@ -60,4 +60,4 @@
 
 开发阶段原始 ViCrop 在全部 582 题的答案、框和注意力图与旧原始对照完全一致。独立确认抽样排除本项目历次已用图片 ID 及 SHA256；与模型预训练是否重叠未知。推理进程 Landlock 隔离禁止读取标签，五个确认分片与一个重放进程均通过两个标签拒读检查。所有 21 种选择结果由原生成答案和概率库逐条重建；局部输入网格、实际 token、重复裁剪对照、反事实尺寸和打乱像素直方图均检查。
 
-见 [确认审计](native_evidence_confirmation/audit.json)、[冻结执行计划](native_evidence_confirmation/plan.json)、[模型运行后校验](native_evidence_confirmation/post_run_model_verification.json)。原始 trace 保留服务器与本机私有归档，公开结果包含预测、分数、配置、来源及逐文件 SHA256 索引，不重新分发数据集图片或模型。43 项测试通过。
+见 [确认审计](native_evidence_confirmation/audit.json)、[冻结执行计划](native_evidence_confirmation/plan.json)、[模型运行后校验](native_evidence_confirmation/post_run_model_verification.json)。本机独立 MMF 重新评分全部六组共3166条记录并重算五个主要比较，与服务器最大浮点差异为 4.45e-14（容差1e-10），见 [本机复算](native_evidence_confirmation/local_regrade.json)。原始 trace 保留服务器与本机私有归档，21554个文件逐一比对索引，见 [归档校验](native_evidence_confirmation/local_archive_verification.json)。公开结果包含预测、分数、配置、来源及逐文件 SHA256 索引，不重新分发数据集图片或模型。43 项测试通过。

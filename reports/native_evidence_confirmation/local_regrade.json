@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "cohorts": 6,
+  "prediction_records": 3166,
+  "maximum_numeric_difference": 4.440892098500626e-14,
+  "numeric_tolerance": 1e-10,
+  "independent_local_MMF_grading": true,
+  "all_five_primary_contrasts_recomputed": true
+}
