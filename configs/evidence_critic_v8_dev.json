@@ -1,0 +1,8 @@
+{
+  "phase":"post-V7 exploratory development, not preregistered V7 hypotheses",
+  "methods":["shared_mean","shared_median","shared_contrast","shared_adaptive","plausible_adaptive","cross_critic","cross_critic_adaptive","joint_critic"],
+  "numerical_tolerance":1e-6,
+  "source":"complete fixed-native V7 own-answer probability bank",
+  "scope":"No labels, resolution increase, new model calls or training; source inference compute remains charged. Development selection requires later untouched confirmation.",
+  "mechanism":"Evaluate the same candidate across common/other evidence views; attenuate contrast when two corruption controls disagree; test a joint-view rival critic that requires positive counterevidence before overriding the strongest-confidence answer."
+}

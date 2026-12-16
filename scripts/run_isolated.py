@@ -19,7 +19,8 @@ parser.add_argument("--upstream",required=True)
 parser.add_argument("--output",required=True)
 parser.add_argument("--deny-probe",required=True,action="append")
 parser.add_argument("--cuda-probe-only",action="store_true")
-parser.add_argument("--runner",choices=["smoke","research","research_v2","research_v5","research_v6","research_v7","research_multibench","budget_direct","cache_parity_probe","cached_research","direct_native"],default="smoke")
+parser.add_argument("--runner",choices=["smoke","research","research_v2","research_v5","research_v6","research_v7","research_v8","research_multibench","budget_direct","cache_parity_probe","cached_research","direct_native"],default="smoke")
+parser.add_argument("--bank")
 parser.add_argument("--config")
 args=parser.parse_args()
 if sys.platform!="linux":
@@ -42,6 +43,10 @@ if args.runner.startswith("research") or args.runner=="cached_research":
     assert args.config,"Research runner needs a frozen configuration"
     read_paths|={root/"tracecrop",Path(args.config).resolve()}
     list_only_paths.add(root)  # package discovery, without permitting file reads
+if args.runner=="research_v8":
+    assert args.bank,"Critic replay requires an exact own-output bank"
+    bank=Path(args.bank).resolve()
+    read_paths|={bank,bank.parent/"manifest.json"}
 if args.runner=="cache_parity_probe":
     read_paths.add(root/"tracecrop")
     list_only_paths.add(root)
@@ -105,4 +110,7 @@ sys.argv=[str(runner),"--questions",str(questions),"--model",str(model),
     "--upstream",str(upstream),"--output",str(output),"--precreated-isolated-output"]
 if args.config:
     sys.argv.extend(["--config",str(Path(args.config).resolve())])
+if args.bank:
+    assert args.runner=="research_v8"
+    sys.argv.extend(["--bank",str(Path(args.bank).resolve())])
 runpy.run_path(str(runner),run_name="__main__")
