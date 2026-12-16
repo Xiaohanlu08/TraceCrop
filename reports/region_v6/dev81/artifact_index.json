@@ -1,0 +1,5692 @@
+[
+  {
+    "path": "0/attention.npy",
+    "bytes": 2564,
+    "sha256": "f2f977f4a51b3b7338d3b3c163ecb50407594df3901181c52330dce746146aff"
+  },
+  {
+    "path": "0/budget_direct_input.json",
+    "bytes": 5720,
+    "sha256": "4173977361ad4dde701cf6e38af525cc29cf4023ca58712314c4c0ff0a1e3580"
+  },
+  {
+    "path": "0/cache_fixed_crop.png",
+    "bytes": 93836,
+    "sha256": "4ec7f0e5dca5ec707f613176a31f6fb50c420a201dc51fcf4b21c4ccf6e4f6f0"
+  },
+  {
+    "path": "0/cache_fixed_input.json",
+    "bytes": 5677,
+    "sha256": "9064b03fa5a995fcba7561d8a5108031bb427a56ce10bf85fc6e6b23cf10160a"
+  },
+  {
+    "path": "0/general_maps.npz",
+    "bytes": 10245,
+    "sha256": "47136ee0c461078abe128b10bd5f2a05430a49e11c1259d3057edada878008fc"
+  },
+  {
+    "path": "0/multiconstraint_crop.png",
+    "bytes": 93836,
+    "sha256": "4ec7f0e5dca5ec707f613176a31f6fb50c420a201dc51fcf4b21c4ccf6e4f6f0"
+  },
+  {
+    "path": "0/multiconstraint_input.json",
+    "bytes": 5677,
+    "sha256": "9064b03fa5a995fcba7561d8a5108031bb427a56ce10bf85fc6e6b23cf10160a"
+  },
+  {
+    "path": "0/question_maps.npz",
+    "bytes": 10446,
+    "sha256": "bee0cc1220928b056ceeeacf0dc1ab4ae8dbf3f464f430cf6cf3e745d8f6bbaa"
+  },
+  {
+    "path": "0/region22_crop.png",
+    "bytes": 91630,
+    "sha256": "39de92cdf5876eb4b5c262c684b53b3d7d9580895cf8f10cb7f748006cc34a5a"
+  },
+  {
+    "path": "0/region22_input.json",
+    "bytes": 5677,
+    "sha256": "9064b03fa5a995fcba7561d8a5108031bb427a56ce10bf85fc6e6b23cf10160a"
+  },
+  {
+    "path": "0/region7_crop.png",
+    "bytes": 93836,
+    "sha256": "4ec7f0e5dca5ec707f613176a31f6fb50c420a201dc51fcf4b21c4ccf6e4f6f0"
+  },
+  {
+    "path": "0/region7_input.json",
+    "bytes": 5677,
+    "sha256": "9064b03fa5a995fcba7561d8a5108031bb427a56ce10bf85fc6e6b23cf10160a"
+  },
+  {
+    "path": "0/stable22_crop.png",
+    "bytes": 91630,
+    "sha256": "39de92cdf5876eb4b5c262c684b53b3d7d9580895cf8f10cb7f748006cc34a5a"
+  },
+  {
+    "path": "0/stable22_input.json",
+    "bytes": 5677,
+    "sha256": "9064b03fa5a995fcba7561d8a5108031bb427a56ce10bf85fc6e6b23cf10160a"
+  },
+  {
+    "path": "1/attention.npy",
+    "bytes": 2564,
+    "sha256": "3a88cf4285a6e9a3fcc65f244445e2a66712f6ec2a7301ca2363eaec3d59db3f"
+  },
+  {
+    "path": "1/budget_direct_input.json",
+    "bytes": 5742,
+    "sha256": "3e3745ba971bc01a07c1ea8eaaf9def11fc5424eb5cca655ee25b4ce933882f0"
+  },
+  {
+    "path": "1/cache_fixed_crop.png",
+    "bytes": 93928,
+    "sha256": "e538a6d2ebf65b86745b629e2c5b943b64d1173f59af130373b04f599b89898e"
+  },
+  {
+    "path": "1/cache_fixed_input.json",
+    "bytes": 5699,
+    "sha256": "8661b320015fea2be480ad72e1877edb92adda6014e48ddab285344315163c1a"
+  },
+  {
+    "path": "1/general_maps.npz",
+    "bytes": 10261,
+    "sha256": "527f082b277705eb61b549e267486e4fbf62695d0554da12559d4bf67094a874"
+  },
+  {
+    "path": "1/multiconstraint_crop.png",
+    "bytes": 93928,
+    "sha256": "e538a6d2ebf65b86745b629e2c5b943b64d1173f59af130373b04f599b89898e"
+  },
+  {
+    "path": "1/multiconstraint_input.json",
+    "bytes": 5699,
+    "sha256": "8661b320015fea2be480ad72e1877edb92adda6014e48ddab285344315163c1a"
+  },
+  {
+    "path": "1/question_maps.npz",
+    "bytes": 10435,
+    "sha256": "554ff5cb8bcdb30de3d1548b4bd8418db2e5385517df6910fc100e83d47d9b62"
+  },
+  {
+    "path": "1/region22_crop.png",
+    "bytes": 93928,
+    "sha256": "e538a6d2ebf65b86745b629e2c5b943b64d1173f59af130373b04f599b89898e"
+  },
+  {
+    "path": "1/region22_input.json",
+    "bytes": 5699,
+    "sha256": "8661b320015fea2be480ad72e1877edb92adda6014e48ddab285344315163c1a"
+  },
+  {
+    "path": "1/region7_crop.png",
+    "bytes": 93928,
+    "sha256": "e538a6d2ebf65b86745b629e2c5b943b64d1173f59af130373b04f599b89898e"
+  },
+  {
+    "path": "1/region7_input.json",
+    "bytes": 5699,
+    "sha256": "8661b320015fea2be480ad72e1877edb92adda6014e48ddab285344315163c1a"
+  },
+  {
+    "path": "1/stable22_crop.png",
+    "bytes": 93928,
+    "sha256": "e538a6d2ebf65b86745b629e2c5b943b64d1173f59af130373b04f599b89898e"
+  },
+  {
+    "path": "1/stable22_input.json",
+    "bytes": 5699,
+    "sha256": "8661b320015fea2be480ad72e1877edb92adda6014e48ddab285344315163c1a"
+  },
+  {
+    "path": "10/attention.npy",
+    "bytes": 2832,
+    "sha256": "7413edce7bcac0c13978e0e548e52ae5f39c42e2efbd47f8cd64397283b7b113"
+  },
+  {
+    "path": "10/budget_direct_input.json",
+    "bytes": 6107,
+    "sha256": "5333a38c8f264c698539b79674ed8359aa453b6e481c477badfe4004a803d309"
+  },
+  {
+    "path": "10/cache_fixed_crop.png",
+    "bytes": 58932,
+    "sha256": "20c9c3a3c3592d02ad1b2ee8e84c4cbeb23877340880b7e8bba09500b0cf06e5"
+  },
+  {
+    "path": "10/cache_fixed_input.json",
+    "bytes": 6224,
+    "sha256": "ec19db15ed0b6bccc6f1f3add773fec3e40661679b9616623f0e8eb794b0d548"
+  },
+  {
+    "path": "10/general_maps.npz",
+    "bytes": 11244,
+    "sha256": "8fb17075d4cc3180a115f81743a1616158384943fa4930845bb1f30bdf00e629"
+  },
+  {
+    "path": "10/multiconstraint_crop.png",
+    "bytes": 57746,
+    "sha256": "4d08fb67187722344f4d9b3dba84db861f0a05cd907866623dc35ad3e87b6bf4"
+  },
+  {
+    "path": "10/multiconstraint_input.json",
+    "bytes": 6224,
+    "sha256": "ec19db15ed0b6bccc6f1f3add773fec3e40661679b9616623f0e8eb794b0d548"
+  },
+  {
+    "path": "10/question_maps.npz",
+    "bytes": 11236,
+    "sha256": "5f6ccbbac8c78e048d23784846a04adeda6ad139696b2cd8c8c9a524227617dc"
+  },
+  {
+    "path": "10/region22_crop.png",
+    "bytes": 57746,
+    "sha256": "4d08fb67187722344f4d9b3dba84db861f0a05cd907866623dc35ad3e87b6bf4"
+  },
+  {
+    "path": "10/region22_input.json",
+    "bytes": 6224,
+    "sha256": "ec19db15ed0b6bccc6f1f3add773fec3e40661679b9616623f0e8eb794b0d548"
+  },
+  {
+    "path": "10/region7_crop.png",
+    "bytes": 57746,
+    "sha256": "4d08fb67187722344f4d9b3dba84db861f0a05cd907866623dc35ad3e87b6bf4"
+  },
+  {
+    "path": "10/region7_input.json",
+    "bytes": 6224,
+    "sha256": "ec19db15ed0b6bccc6f1f3add773fec3e40661679b9616623f0e8eb794b0d548"
+  },
+  {
+    "path": "10/stable22_crop.png",
+    "bytes": 57746,
+    "sha256": "4d08fb67187722344f4d9b3dba84db861f0a05cd907866623dc35ad3e87b6bf4"
+  },
+  {
+    "path": "10/stable22_input.json",
+    "bytes": 6224,
+    "sha256": "ec19db15ed0b6bccc6f1f3add773fec3e40661679b9616623f0e8eb794b0d548"
+  },
+  {
+    "path": "11/attention.npy",
+    "bytes": 2564,
+    "sha256": "a47e5ac41d7b3f45d0cc3fb9b48ebe3f3e822703350205e55d3f1d2d877ad3ac"
+  },
+  {
+    "path": "11/budget_direct_input.json",
+    "bytes": 5733,
+    "sha256": "a2f1f2bce9797d27fe18b96a87d27b4b3819dbe327f8b388b8844bc334dfe9ac"
+  },
+  {
+    "path": "11/cache_fixed_crop.png",
+    "bytes": 83051,
+    "sha256": "771bebc892d9ddaf3d9d36936e9372e02408cd7edee3c9c9acf38334524bbfca"
+  },
+  {
+    "path": "11/cache_fixed_input.json",
+    "bytes": 5690,
+    "sha256": "5195516cf9597159d8c6fdca82c9edf22d01ce786ea540d5dd1c91454d84ba3e"
+  },
+  {
+    "path": "11/general_maps.npz",
+    "bytes": 10366,
+    "sha256": "dc6be1a7fd39469f061ab67fb802e25b95e661d609391d737799300c71b135c6"
+  },
+  {
+    "path": "11/multiconstraint_crop.png",
+    "bytes": 87768,
+    "sha256": "f53f5be4182ae87d869f7f6888c42c9f54e2b0d292ddb5c6e352ad0b7346b8db"
+  },
+  {
+    "path": "11/multiconstraint_input.json",
+    "bytes": 5690,
+    "sha256": "5195516cf9597159d8c6fdca82c9edf22d01ce786ea540d5dd1c91454d84ba3e"
+  },
+  {
+    "path": "11/question_maps.npz",
+    "bytes": 10365,
+    "sha256": "ebe10fc69d0d49631dc4435d9422e5fdf3917f34f5c26325f6f7a2af075e9bec"
+  },
+  {
+    "path": "11/region22_crop.png",
+    "bytes": 87768,
+    "sha256": "f53f5be4182ae87d869f7f6888c42c9f54e2b0d292ddb5c6e352ad0b7346b8db"
+  },
+  {
+    "path": "11/region22_input.json",
+    "bytes": 5690,
+    "sha256": "5195516cf9597159d8c6fdca82c9edf22d01ce786ea540d5dd1c91454d84ba3e"
+  },
+  {
+    "path": "11/region7_crop.png",
+    "bytes": 87768,
+    "sha256": "f53f5be4182ae87d869f7f6888c42c9f54e2b0d292ddb5c6e352ad0b7346b8db"
+  },
+  {
+    "path": "11/region7_input.json",
+    "bytes": 5690,
+    "sha256": "5195516cf9597159d8c6fdca82c9edf22d01ce786ea540d5dd1c91454d84ba3e"
+  },
+  {
+    "path": "11/stable22_crop.png",
+    "bytes": 83403,
+    "sha256": "c04297ec12ec930149368ce1adb1ea67780dc5828dc60fbeeeff8206cd88ea4d"
+  },
+  {
+    "path": "11/stable22_input.json",
+    "bytes": 5690,
+    "sha256": "5195516cf9597159d8c6fdca82c9edf22d01ce786ea540d5dd1c91454d84ba3e"
+  },
+  {
+    "path": "12/attention.npy",
+    "bytes": 2636,
+    "sha256": "284eeb4190bae1506506e08dce51f9d334b62988379ccce2df5255867774fe0e"
+  },
+  {
+    "path": "12/budget_direct_input.json",
+    "bytes": 5711,
+    "sha256": "e4ec670c974009ec8708a3a3d4e4f4d65be1b03d6818513931001dad4f593b47"
+  },
+  {
+    "path": "12/cache_fixed_crop.png",
+    "bytes": 92608,
+    "sha256": "4d5ebc42b5601718a96bde67a731c5460f327d5ea578a6a8d40e2a0b933841af"
+  },
+  {
+    "path": "12/cache_fixed_input.json",
+    "bytes": 5828,
+    "sha256": "0fac1b104c46459680fdfbb576c602cb5a8145d921bd91a2f468ed56c445bbd3"
+  },
+  {
+    "path": "12/general_maps.npz",
+    "bytes": 10775,
+    "sha256": "cb37a87f2e83eb71cb0571e8e66dfa7321d44c47f66d89050ac281ebe3f191cc"
+  },
+  {
+    "path": "12/multiconstraint_crop.png",
+    "bytes": 96755,
+    "sha256": "d54792e6f304030a6704ed46d061cb42959d7d98d8bd1fc277201cedd7eb0219"
+  },
+  {
+    "path": "12/multiconstraint_input.json",
+    "bytes": 5828,
+    "sha256": "0fac1b104c46459680fdfbb576c602cb5a8145d921bd91a2f468ed56c445bbd3"
+  },
+  {
+    "path": "12/question_maps.npz",
+    "bytes": 10764,
+    "sha256": "e49f095df14418304b01e7e67e0ebf0a197e14dd397974665db3058b67f111f5"
+  },
+  {
+    "path": "12/region22_crop.png",
+    "bytes": 96755,
+    "sha256": "d54792e6f304030a6704ed46d061cb42959d7d98d8bd1fc277201cedd7eb0219"
+  },
+  {
+    "path": "12/region22_input.json",
+    "bytes": 5828,
+    "sha256": "0fac1b104c46459680fdfbb576c602cb5a8145d921bd91a2f468ed56c445bbd3"
+  },
+  {
+    "path": "12/region7_crop.png",
+    "bytes": 96853,
+    "sha256": "133db03486bd1f8ec30093916e5b5b454632acbbb15f002345be7c4615dbf288"
+  },
+  {
+    "path": "12/region7_input.json",
+    "bytes": 5828,
+    "sha256": "0fac1b104c46459680fdfbb576c602cb5a8145d921bd91a2f468ed56c445bbd3"
+  },
+  {
+    "path": "12/stable22_crop.png",
+    "bytes": 96755,
+    "sha256": "d54792e6f304030a6704ed46d061cb42959d7d98d8bd1fc277201cedd7eb0219"
+  },
+  {
+    "path": "12/stable22_input.json",
+    "bytes": 5828,
+    "sha256": "0fac1b104c46459680fdfbb576c602cb5a8145d921bd91a2f468ed56c445bbd3"
+  },
+  {
+    "path": "13/attention.npy",
+    "bytes": 2636,
+    "sha256": "53ff9326ee53a9692bdad7bf657f829bfdd8fdad3d83438b656e70128d75e0c2"
+  },
+  {
+    "path": "13/budget_direct_input.json",
+    "bytes": 5728,
+    "sha256": "7ea4a4ba6f247f1fab783bfc4345f3604eaed261a91046a1c947f5d9bf348a0a"
+  },
+  {
+    "path": "13/cache_fixed_crop.png",
+    "bytes": 89037,
+    "sha256": "fff2cbbce12fef70f45b391643d444cb9fbd325f01bc17fd80826a3b747a9fba"
+  },
+  {
+    "path": "13/cache_fixed_input.json",
+    "bytes": 5845,
+    "sha256": "aaf49131af2631eb0acd962ebfd6211341cdd4c6154a2518a402f2d8be7f141f"
+  },
+  {
+    "path": "13/general_maps.npz",
+    "bytes": 10788,
+    "sha256": "10f07a773e9ca079556c97ee82494e2f000de50eb857d729c48fdec0e5c08aec"
+  },
+  {
+    "path": "13/multiconstraint_crop.png",
+    "bytes": 90510,
+    "sha256": "b3190593e781ae75ae7c9526a0f5769c52839e433225cbbcf7818f34cc2d50cf"
+  },
+  {
+    "path": "13/multiconstraint_input.json",
+    "bytes": 5845,
+    "sha256": "aaf49131af2631eb0acd962ebfd6211341cdd4c6154a2518a402f2d8be7f141f"
+  },
+  {
+    "path": "13/question_maps.npz",
+    "bytes": 10703,
+    "sha256": "46fe937d48b63e5252cd89bf583bf7ec23c5e6e04adedb495d02d871f8dd8165"
+  },
+  {
+    "path": "13/region22_crop.png",
+    "bytes": 92540,
+    "sha256": "c7611d73f63a6b64a843737a6c776e815045be2870e919ae4b7cf77e56855b30"
+  },
+  {
+    "path": "13/region22_input.json",
+    "bytes": 5845,
+    "sha256": "aaf49131af2631eb0acd962ebfd6211341cdd4c6154a2518a402f2d8be7f141f"
+  },
+  {
+    "path": "13/region7_crop.png",
+    "bytes": 92540,
+    "sha256": "c7611d73f63a6b64a843737a6c776e815045be2870e919ae4b7cf77e56855b30"
+  },
+  {
+    "path": "13/region7_input.json",
+    "bytes": 5845,
+    "sha256": "aaf49131af2631eb0acd962ebfd6211341cdd4c6154a2518a402f2d8be7f141f"
+  },
+  {
+    "path": "13/stable22_crop.png",
+    "bytes": 90802,
+    "sha256": "03159419ae098ea6a41ebb76395410e82457dcd5366e7cfa2b289a63ce8db111"
+  },
+  {
+    "path": "13/stable22_input.json",
+    "bytes": 5845,
+    "sha256": "aaf49131af2631eb0acd962ebfd6211341cdd4c6154a2518a402f2d8be7f141f"
+  },
+  {
+    "path": "14/attention.npy",
+    "bytes": 2636,
+    "sha256": "3e90e12bd07a5fb1c3833fbea8edd2bc6a428291fc87fc10312ce4cb7b0d3a90"
+  },
+  {
+    "path": "14/budget_direct_input.json",
+    "bytes": 5714,
+    "sha256": "35f7136a3275e90fadaf27192c283957ee4f1e7faabf8776730b12c08a4e6841"
+  },
+  {
+    "path": "14/cache_fixed_crop.png",
+    "bytes": 82876,
+    "sha256": "b2431953c6d4654d1eb34c478e5fb6d1b61c5bc65ac39105820e4f2dcab38ffb"
+  },
+  {
+    "path": "14/cache_fixed_input.json",
+    "bytes": 5831,
+    "sha256": "10bc437ac408bc96b66c365ec0bfb5e521171d42b62f8ac200686017e84303b2"
+  },
+  {
+    "path": "14/general_maps.npz",
+    "bytes": 10626,
+    "sha256": "184906df0bfc6c87531a7638e1ff2d57e12aad6a02303de2e77bbc642874ff04"
+  },
+  {
+    "path": "14/multiconstraint_crop.png",
+    "bytes": 82533,
+    "sha256": "93885afa238e8320a65ca59d2c85ad0b87fe5a7c8aa9d938cdf71c596017bb4b"
+  },
+  {
+    "path": "14/multiconstraint_input.json",
+    "bytes": 5831,
+    "sha256": "10bc437ac408bc96b66c365ec0bfb5e521171d42b62f8ac200686017e84303b2"
+  },
+  {
+    "path": "14/question_maps.npz",
+    "bytes": 10552,
+    "sha256": "122a40342e156875d099dd1e21da483a1f9b4e5ac20329aeaf9d2c32f90b3b1d"
+  },
+  {
+    "path": "14/region22_crop.png",
+    "bytes": 82533,
+    "sha256": "93885afa238e8320a65ca59d2c85ad0b87fe5a7c8aa9d938cdf71c596017bb4b"
+  },
+  {
+    "path": "14/region22_input.json",
+    "bytes": 5831,
+    "sha256": "10bc437ac408bc96b66c365ec0bfb5e521171d42b62f8ac200686017e84303b2"
+  },
+  {
+    "path": "14/region7_crop.png",
+    "bytes": 82533,
+    "sha256": "93885afa238e8320a65ca59d2c85ad0b87fe5a7c8aa9d938cdf71c596017bb4b"
+  },
+  {
+    "path": "14/region7_input.json",
+    "bytes": 5831,
+    "sha256": "10bc437ac408bc96b66c365ec0bfb5e521171d42b62f8ac200686017e84303b2"
+  },
+  {
+    "path": "14/stable22_crop.png",
+    "bytes": 82533,
+    "sha256": "93885afa238e8320a65ca59d2c85ad0b87fe5a7c8aa9d938cdf71c596017bb4b"
+  },
+  {
+    "path": "14/stable22_input.json",
+    "bytes": 5831,
+    "sha256": "10bc437ac408bc96b66c365ec0bfb5e521171d42b62f8ac200686017e84303b2"
+  },
+  {
+    "path": "15/attention.npy",
+    "bytes": 2636,
+    "sha256": "d4e2b46a82395a4fe927ef1e94c44d421a402fe4c4f6aad6df8330319d300d83"
+  },
+  {
+    "path": "15/budget_direct_input.json",
+    "bytes": 5719,
+    "sha256": "071d78e23b53650ec9117e66120504bb81873f9d5ce284aa0c8e8ecfbfc48ee1"
+  },
+  {
+    "path": "15/cache_fixed_crop.png",
+    "bytes": 82661,
+    "sha256": "010470377674d8155fbc685cb26967e2ca840b46480b6b0fb1ac50b6d8837081"
+  },
+  {
+    "path": "15/cache_fixed_input.json",
+    "bytes": 5836,
+    "sha256": "f150e8b99ba2e6dbf75307470b4b99f35c40d27f6462315e5ceae380e26444f7"
+  },
+  {
+    "path": "15/general_maps.npz",
+    "bytes": 10588,
+    "sha256": "d3729f7819a1518014e089713029e9c77d316ebfc6dc1c5a04cab3745b8d8c7c"
+  },
+  {
+    "path": "15/multiconstraint_crop.png",
+    "bytes": 82661,
+    "sha256": "010470377674d8155fbc685cb26967e2ca840b46480b6b0fb1ac50b6d8837081"
+  },
+  {
+    "path": "15/multiconstraint_input.json",
+    "bytes": 5836,
+    "sha256": "f150e8b99ba2e6dbf75307470b4b99f35c40d27f6462315e5ceae380e26444f7"
+  },
+  {
+    "path": "15/question_maps.npz",
+    "bytes": 10759,
+    "sha256": "67f2127f85a3e33bf73692602ad9b846b318c58567e52f737af86861d536ed9b"
+  },
+  {
+    "path": "15/region22_crop.png",
+    "bytes": 85240,
+    "sha256": "7d802ebdcfa42dbb0d709da99d43f321e9474d7cccfaf1de77f483df141ec86e"
+  },
+  {
+    "path": "15/region22_input.json",
+    "bytes": 5836,
+    "sha256": "f150e8b99ba2e6dbf75307470b4b99f35c40d27f6462315e5ceae380e26444f7"
+  },
+  {
+    "path": "15/region7_crop.png",
+    "bytes": 83700,
+    "sha256": "ef661d3f0427dd5370725089bb6bd3214c432b85f980e5c15e2fe2b44c03aeab"
+  },
+  {
+    "path": "15/region7_input.json",
+    "bytes": 5836,
+    "sha256": "f150e8b99ba2e6dbf75307470b4b99f35c40d27f6462315e5ceae380e26444f7"
+  },
+  {
+    "path": "15/stable22_crop.png",
+    "bytes": 86106,
+    "sha256": "6182a49fd7f41873bcf38b974ef6e9ee7ebf30f3e314cea2018eefca621e90fc"
+  },
+  {
+    "path": "15/stable22_input.json",
+    "bytes": 5836,
+    "sha256": "f150e8b99ba2e6dbf75307470b4b99f35c40d27f6462315e5ceae380e26444f7"
+  },
+  {
+    "path": "16/attention.npy",
+    "bytes": 2564,
+    "sha256": "582affc72959fac4e8c2dc5cfa3e3b201e99643c83f31052bdcc8c9eae6c6e62"
+  },
+  {
+    "path": "16/budget_direct_input.json",
+    "bytes": 5735,
+    "sha256": "bf0965935cf1889a9d17811518218ce88f9f12cf8bde57240b927290ee4d735d"
+  },
+  {
+    "path": "16/cache_fixed_crop.png",
+    "bytes": 81245,
+    "sha256": "db414c7cf779c0186ff115596fe9dd80ac1fb2d9c3f98834e5af7481441c5e34"
+  },
+  {
+    "path": "16/cache_fixed_input.json",
+    "bytes": 5692,
+    "sha256": "ffe11f3726eb3d8baa5fee1537b69be7944a4323e31bb211037877386faea318"
+  },
+  {
+    "path": "16/general_maps.npz",
+    "bytes": 10475,
+    "sha256": "75729b867dcab46225267260179c163e24b2cc7bdcdb6af1f149d35cd616236e"
+  },
+  {
+    "path": "16/multiconstraint_crop.png",
+    "bytes": 81336,
+    "sha256": "1dd4f451bd5e13a580e7f47a2b99cd43b60aaf6a8ac896b3ecd377b61699781a"
+  },
+  {
+    "path": "16/multiconstraint_input.json",
+    "bytes": 5692,
+    "sha256": "ffe11f3726eb3d8baa5fee1537b69be7944a4323e31bb211037877386faea318"
+  },
+  {
+    "path": "16/question_maps.npz",
+    "bytes": 10393,
+    "sha256": "1b89c463691f2ffcc239bb7c2c8a82fcc489dccca820a848b80516fb7457a1e2"
+  },
+  {
+    "path": "16/region22_crop.png",
+    "bytes": 81336,
+    "sha256": "1dd4f451bd5e13a580e7f47a2b99cd43b60aaf6a8ac896b3ecd377b61699781a"
+  },
+  {
+    "path": "16/region22_input.json",
+    "bytes": 5692,
+    "sha256": "ffe11f3726eb3d8baa5fee1537b69be7944a4323e31bb211037877386faea318"
+  },
+  {
+    "path": "16/region7_crop.png",
+    "bytes": 81336,
+    "sha256": "1dd4f451bd5e13a580e7f47a2b99cd43b60aaf6a8ac896b3ecd377b61699781a"
+  },
+  {
+    "path": "16/region7_input.json",
+    "bytes": 5692,
+    "sha256": "ffe11f3726eb3d8baa5fee1537b69be7944a4323e31bb211037877386faea318"
+  },
+  {
+    "path": "16/stable22_crop.png",
+    "bytes": 81336,
+    "sha256": "1dd4f451bd5e13a580e7f47a2b99cd43b60aaf6a8ac896b3ecd377b61699781a"
+  },
+  {
+    "path": "16/stable22_input.json",
+    "bytes": 5692,
+    "sha256": "ffe11f3726eb3d8baa5fee1537b69be7944a4323e31bb211037877386faea318"
+  },
+  {
+    "path": "17/attention.npy",
+    "bytes": 2564,
+    "sha256": "3d96527d8f488a2c12893d711be70a68698b00d6a35ee77ab89b90b826f064b6"
+  },
+  {
+    "path": "17/budget_direct_input.json",
+    "bytes": 5816,
+    "sha256": "1c9834b67916a1ef51bcaf0d7a451ec30837d0bfe5ed71573e38a1a634997a2b"
+  },
+  {
+    "path": "17/cache_fixed_crop.png",
+    "bytes": 96952,
+    "sha256": "521738cf31b9be26ff97857a0ae5b637c03d1be26e09126aab013d25ce6eb577"
+  },
+  {
+    "path": "17/cache_fixed_input.json",
+    "bytes": 5709,
+    "sha256": "0be4a64330ea270d9dc877dac61498f494dffe5617c4bfb4f17cf829d67bf201"
+  },
+  {
+    "path": "17/general_maps.npz",
+    "bytes": 10260,
+    "sha256": "bffe02b3c983297662775d39cde8c180e1adea4093eb0bd39d01ef5d52ee99d9"
+  },
+  {
+    "path": "17/multiconstraint_crop.png",
+    "bytes": 99188,
+    "sha256": "415ff1512e600dc81c3f2022032fc1665f255ae0a0c82e0fa1d573747c32ac81"
+  },
+  {
+    "path": "17/multiconstraint_input.json",
+    "bytes": 5709,
+    "sha256": "0be4a64330ea270d9dc877dac61498f494dffe5617c4bfb4f17cf829d67bf201"
+  },
+  {
+    "path": "17/question_maps.npz",
+    "bytes": 10239,
+    "sha256": "42deaf51dcb82c996868d1b9c157ac1075c74ff11c7a794d21d1c5c2dfc98759"
+  },
+  {
+    "path": "17/region22_crop.png",
+    "bytes": 99188,
+    "sha256": "415ff1512e600dc81c3f2022032fc1665f255ae0a0c82e0fa1d573747c32ac81"
+  },
+  {
+    "path": "17/region22_input.json",
+    "bytes": 5709,
+    "sha256": "0be4a64330ea270d9dc877dac61498f494dffe5617c4bfb4f17cf829d67bf201"
+  },
+  {
+    "path": "17/region7_crop.png",
+    "bytes": 99188,
+    "sha256": "415ff1512e600dc81c3f2022032fc1665f255ae0a0c82e0fa1d573747c32ac81"
+  },
+  {
+    "path": "17/region7_input.json",
+    "bytes": 5709,
+    "sha256": "0be4a64330ea270d9dc877dac61498f494dffe5617c4bfb4f17cf829d67bf201"
+  },
+  {
+    "path": "17/stable22_crop.png",
+    "bytes": 99188,
+    "sha256": "415ff1512e600dc81c3f2022032fc1665f255ae0a0c82e0fa1d573747c32ac81"
+  },
+  {
+    "path": "17/stable22_input.json",
+    "bytes": 5709,
+    "sha256": "0be4a64330ea270d9dc877dac61498f494dffe5617c4bfb4f17cf829d67bf201"
+  },
+  {
+    "path": "18/attention.npy",
+    "bytes": 2564,
+    "sha256": "e819a642b6d1ec94512d69977eae7657610d4ad78a5944b3c56beb17f421ebc7"
+  },
+  {
+    "path": "18/budget_direct_input.json",
+    "bytes": 5833,
+    "sha256": "64deafd48ffa254ab13917634806335c61bc83c08519d3c94067ed53ce88b5e0"
+  },
+  {
+    "path": "18/cache_fixed_crop.png",
+    "bytes": 73888,
+    "sha256": "0ee9ffe12cf6058cd85da2b5102d7760a776b59e9a2c6e31cbb0422f00d25f52"
+  },
+  {
+    "path": "18/cache_fixed_input.json",
+    "bytes": 5726,
+    "sha256": "8cc3bf62a86ca6f906ee4965567060d69f31b174b6598b5664d426e4ae79b83c"
+  },
+  {
+    "path": "18/general_maps.npz",
+    "bytes": 10219,
+    "sha256": "f3e79f071ac14c0d737adac5bfab7da18232831a71960feac9a7cba594567f59"
+  },
+  {
+    "path": "18/multiconstraint_crop.png",
+    "bytes": 86481,
+    "sha256": "db98ddbe5ee5701cd98e5c45a20ad580998fee89f492aa9446061d5a799701d7"
+  },
+  {
+    "path": "18/multiconstraint_input.json",
+    "bytes": 5726,
+    "sha256": "8cc3bf62a86ca6f906ee4965567060d69f31b174b6598b5664d426e4ae79b83c"
+  },
+  {
+    "path": "18/question_maps.npz",
+    "bytes": 10258,
+    "sha256": "50b1d8d28f354f69cb6ee0640696516386cc9047beeb68ecc62b15731916aa88"
+  },
+  {
+    "path": "18/region22_crop.png",
+    "bytes": 86481,
+    "sha256": "db98ddbe5ee5701cd98e5c45a20ad580998fee89f492aa9446061d5a799701d7"
+  },
+  {
+    "path": "18/region22_input.json",
+    "bytes": 5726,
+    "sha256": "8cc3bf62a86ca6f906ee4965567060d69f31b174b6598b5664d426e4ae79b83c"
+  },
+  {
+    "path": "18/region7_crop.png",
+    "bytes": 86481,
+    "sha256": "db98ddbe5ee5701cd98e5c45a20ad580998fee89f492aa9446061d5a799701d7"
+  },
+  {
+    "path": "18/region7_input.json",
+    "bytes": 5726,
+    "sha256": "8cc3bf62a86ca6f906ee4965567060d69f31b174b6598b5664d426e4ae79b83c"
+  },
+  {
+    "path": "18/stable22_crop.png",
+    "bytes": 86481,
+    "sha256": "db98ddbe5ee5701cd98e5c45a20ad580998fee89f492aa9446061d5a799701d7"
+  },
+  {
+    "path": "18/stable22_input.json",
+    "bytes": 5726,
+    "sha256": "8cc3bf62a86ca6f906ee4965567060d69f31b174b6598b5664d426e4ae79b83c"
+  },
+  {
+    "path": "19/attention.npy",
+    "bytes": 2564,
+    "sha256": "3b6b4f6858ff2a9d7881e7092ea09aacde82efa8f157d2044f38e8a5da6cf5bc"
+  },
+  {
+    "path": "19/budget_direct_input.json",
+    "bytes": 5735,
+    "sha256": "ae1119f95d46ca9e6b2decbe90c82845e73ab8c2fdb24d3fe2a96f5129168c21"
+  },
+  {
+    "path": "19/cache_fixed_crop.png",
+    "bytes": 85939,
+    "sha256": "08d7cf13f4a973d16b10d0e73b1e550e596b8fdfb77d625c6f7eda0200a47b3c"
+  },
+  {
+    "path": "19/cache_fixed_input.json",
+    "bytes": 5692,
+    "sha256": "a5a3f65644df8b8163d4eaa09ac400d8ad9e06ce7b49806ac1d4da2c42c04aa8"
+  },
+  {
+    "path": "19/general_maps.npz",
+    "bytes": 10462,
+    "sha256": "34d5bee16907859df6f6c0724434dc64c53f71150f2ac295ec273f7173f63486"
+  },
+  {
+    "path": "19/multiconstraint_crop.png",
+    "bytes": 86269,
+    "sha256": "21aa1bb970cedf44d886ef9722411824c49b3e68732a2ed231f75699705c7570"
+  },
+  {
+    "path": "19/multiconstraint_input.json",
+    "bytes": 5692,
+    "sha256": "a5a3f65644df8b8163d4eaa09ac400d8ad9e06ce7b49806ac1d4da2c42c04aa8"
+  },
+  {
+    "path": "19/question_maps.npz",
+    "bytes": 10347,
+    "sha256": "f0a50d353c4c2db6156c8ccdf7dcc281050dd05b8735909b896c351830495211"
+  },
+  {
+    "path": "19/region22_crop.png",
+    "bytes": 86269,
+    "sha256": "21aa1bb970cedf44d886ef9722411824c49b3e68732a2ed231f75699705c7570"
+  },
+  {
+    "path": "19/region22_input.json",
+    "bytes": 5692,
+    "sha256": "a5a3f65644df8b8163d4eaa09ac400d8ad9e06ce7b49806ac1d4da2c42c04aa8"
+  },
+  {
+    "path": "19/region7_crop.png",
+    "bytes": 86269,
+    "sha256": "21aa1bb970cedf44d886ef9722411824c49b3e68732a2ed231f75699705c7570"
+  },
+  {
+    "path": "19/region7_input.json",
+    "bytes": 5692,
+    "sha256": "a5a3f65644df8b8163d4eaa09ac400d8ad9e06ce7b49806ac1d4da2c42c04aa8"
+  },
+  {
+    "path": "19/stable22_crop.png",
+    "bytes": 86269,
+    "sha256": "21aa1bb970cedf44d886ef9722411824c49b3e68732a2ed231f75699705c7570"
+  },
+  {
+    "path": "19/stable22_input.json",
+    "bytes": 5692,
+    "sha256": "a5a3f65644df8b8163d4eaa09ac400d8ad9e06ce7b49806ac1d4da2c42c04aa8"
+  },
+  {
+    "path": "2/attention.npy",
+    "bytes": 2564,
+    "sha256": "9fc197df9e9ea405479f35d0eae1c9febd4cce0d16e5a72db5e8e746d04c8c9d"
+  },
+  {
+    "path": "2/budget_direct_input.json",
+    "bytes": 5735,
+    "sha256": "e4324cd01a1a996d3fc7d6d463e94ff2fb410d3a31359e2c97317347dc83002f"
+  },
+  {
+    "path": "2/cache_fixed_crop.png",
+    "bytes": 54657,
+    "sha256": "5058222808e8d9f58476749fa86cb24688a3befa5333aa4f378ad7e7a29de280"
+  },
+  {
+    "path": "2/cache_fixed_input.json",
+    "bytes": 5692,
+    "sha256": "1e1659d65ed29aa3f46b3766a5a26fded5a41f7e8c4e914548e8b90dccf3ced2"
+  },
+  {
+    "path": "2/general_maps.npz",
+    "bytes": 10297,
+    "sha256": "f2bb3880f14578e1129443d20ae70a63c828af22796d69ba267a0bd4fc13b949"
+  },
+  {
+    "path": "2/multiconstraint_crop.png",
+    "bytes": 55614,
+    "sha256": "979d9c438c79308bb236a7f1c9b55088eb5e97a1b74730a2cc617cb54b0d6101"
+  },
+  {
+    "path": "2/multiconstraint_input.json",
+    "bytes": 5692,
+    "sha256": "1e1659d65ed29aa3f46b3766a5a26fded5a41f7e8c4e914548e8b90dccf3ced2"
+  },
+  {
+    "path": "2/question_maps.npz",
+    "bytes": 10281,
+    "sha256": "9c0a0cb7050bb99ff0554713de580112f0570b85980898e3c9545d7a25867a7c"
+  },
+  {
+    "path": "2/region22_crop.png",
+    "bytes": 54657,
+    "sha256": "5058222808e8d9f58476749fa86cb24688a3befa5333aa4f378ad7e7a29de280"
+  },
+  {
+    "path": "2/region22_input.json",
+    "bytes": 5692,
+    "sha256": "1e1659d65ed29aa3f46b3766a5a26fded5a41f7e8c4e914548e8b90dccf3ced2"
+  },
+  {
+    "path": "2/region7_crop.png",
+    "bytes": 66432,
+    "sha256": "9b0418d2b945f2b25cb46891fc9334742928f5e4a3a539df5679f87e1245ce6f"
+  },
+  {
+    "path": "2/region7_input.json",
+    "bytes": 5692,
+    "sha256": "1e1659d65ed29aa3f46b3766a5a26fded5a41f7e8c4e914548e8b90dccf3ced2"
+  },
+  {
+    "path": "2/stable22_crop.png",
+    "bytes": 55614,
+    "sha256": "979d9c438c79308bb236a7f1c9b55088eb5e97a1b74730a2cc617cb54b0d6101"
+  },
+  {
+    "path": "2/stable22_input.json",
+    "bytes": 5692,
+    "sha256": "1e1659d65ed29aa3f46b3766a5a26fded5a41f7e8c4e914548e8b90dccf3ced2"
+  },
+  {
+    "path": "20/attention.npy",
+    "bytes": 2564,
+    "sha256": "2f66136382100fe661240e194e088272fc4161b880811efdee9cf53a3dd8b41e"
+  },
+  {
+    "path": "20/budget_direct_input.json",
+    "bytes": 5728,
+    "sha256": "bc2af03db1d3c17d8e77235f8e08fe76236f5278123d40d638b13642ca76f8b2"
+  },
+  {
+    "path": "20/cache_fixed_crop.png",
+    "bytes": 85939,
+    "sha256": "08d7cf13f4a973d16b10d0e73b1e550e596b8fdfb77d625c6f7eda0200a47b3c"
+  },
+  {
+    "path": "20/cache_fixed_input.json",
+    "bytes": 5685,
+    "sha256": "6e90b6441c150931d64e0349cf969ef3ff470f136d2b5b71f5918c75c2c849a7"
+  },
+  {
+    "path": "20/general_maps.npz",
+    "bytes": 10486,
+    "sha256": "ef8c9a3f5b5499945d38e96fff4dd4d1667e184f0f53d560e9e36c692f55b4e3"
+  },
+  {
+    "path": "20/multiconstraint_crop.png",
+    "bytes": 86269,
+    "sha256": "21aa1bb970cedf44d886ef9722411824c49b3e68732a2ed231f75699705c7570"
+  },
+  {
+    "path": "20/multiconstraint_input.json",
+    "bytes": 5685,
+    "sha256": "6e90b6441c150931d64e0349cf969ef3ff470f136d2b5b71f5918c75c2c849a7"
+  },
+  {
+    "path": "20/question_maps.npz",
+    "bytes": 10362,
+    "sha256": "c8b444a211de9ac08df43e153022bfe6059fb623a6f64a5a301a3816869a472c"
+  },
+  {
+    "path": "20/region22_crop.png",
+    "bytes": 86269,
+    "sha256": "21aa1bb970cedf44d886ef9722411824c49b3e68732a2ed231f75699705c7570"
+  },
+  {
+    "path": "20/region22_input.json",
+    "bytes": 5685,
+    "sha256": "6e90b6441c150931d64e0349cf969ef3ff470f136d2b5b71f5918c75c2c849a7"
+  },
+  {
+    "path": "20/region7_crop.png",
+    "bytes": 86269,
+    "sha256": "21aa1bb970cedf44d886ef9722411824c49b3e68732a2ed231f75699705c7570"
+  },
+  {
+    "path": "20/region7_input.json",
+    "bytes": 5685,
+    "sha256": "6e90b6441c150931d64e0349cf969ef3ff470f136d2b5b71f5918c75c2c849a7"
+  },
+  {
+    "path": "20/stable22_crop.png",
+    "bytes": 86269,
+    "sha256": "21aa1bb970cedf44d886ef9722411824c49b3e68732a2ed231f75699705c7570"
+  },
+  {
+    "path": "20/stable22_input.json",
+    "bytes": 5685,
+    "sha256": "6e90b6441c150931d64e0349cf969ef3ff470f136d2b5b71f5918c75c2c849a7"
+  },
+  {
+    "path": "21/attention.npy",
+    "bytes": 2628,
+    "sha256": "a6fa3b88328edcaba74be1c9109d0e5d72eea02153cd15044a633d47d15ddb97"
+  },
+  {
+    "path": "21/budget_direct_input.json",
+    "bytes": 5897,
+    "sha256": "3b842e3a0c7757a417ea272f93b95db01c1a3c0616d76969969804804ab92d27"
+  },
+  {
+    "path": "21/cache_fixed_crop.png",
+    "bytes": 55551,
+    "sha256": "3a1802642f1fc6622bf40d0728296324e12c9d0964ff53793b0e1d2f841deeba"
+  },
+  {
+    "path": "21/cache_fixed_input.json",
+    "bytes": 5822,
+    "sha256": "bff8e5b80025627898ebf7aa2b0dccf121e392a025a48afb11ecf7c99862d215"
+  },
+  {
+    "path": "21/general_maps.npz",
+    "bytes": 10526,
+    "sha256": "d3d47f520d476406e963c5d427276158ce235a38ad5765f479bb2c2f3b81b92e"
+  },
+  {
+    "path": "21/multiconstraint_crop.png",
+    "bytes": 59672,
+    "sha256": "6f33d1637dbe49326df02234d41b963c46554f2ad290741f48a2c2e84f9fabb9"
+  },
+  {
+    "path": "21/multiconstraint_input.json",
+    "bytes": 5822,
+    "sha256": "bff8e5b80025627898ebf7aa2b0dccf121e392a025a48afb11ecf7c99862d215"
+  },
+  {
+    "path": "21/question_maps.npz",
+    "bytes": 10439,
+    "sha256": "c0b07a0b2502dd8637382f3f1152cee4659a11dfcb98ab6c2acbecbcf348ef96"
+  },
+  {
+    "path": "21/region22_crop.png",
+    "bytes": 54813,
+    "sha256": "f3bf9ffb302eefe22510c7323e65d592f0e43f5725b908717f3c8cc02d08aaa6"
+  },
+  {
+    "path": "21/region22_input.json",
+    "bytes": 5822,
+    "sha256": "bff8e5b80025627898ebf7aa2b0dccf121e392a025a48afb11ecf7c99862d215"
+  },
+  {
+    "path": "21/region7_crop.png",
+    "bytes": 59672,
+    "sha256": "6f33d1637dbe49326df02234d41b963c46554f2ad290741f48a2c2e84f9fabb9"
+  },
+  {
+    "path": "21/region7_input.json",
+    "bytes": 5822,
+    "sha256": "bff8e5b80025627898ebf7aa2b0dccf121e392a025a48afb11ecf7c99862d215"
+  },
+  {
+    "path": "21/stable22_crop.png",
+    "bytes": 54813,
+    "sha256": "f3bf9ffb302eefe22510c7323e65d592f0e43f5725b908717f3c8cc02d08aaa6"
+  },
+  {
+    "path": "21/stable22_input.json",
+    "bytes": 5822,
+    "sha256": "bff8e5b80025627898ebf7aa2b0dccf121e392a025a48afb11ecf7c99862d215"
+  },
+  {
+    "path": "22/attention.npy",
+    "bytes": 2628,
+    "sha256": "b4e2bf6b44ae86c8c00881ef5300ecd7ba5a844a7297fcfe1b1f4c0a10fc9dc5"
+  },
+  {
+    "path": "22/budget_direct_input.json",
+    "bytes": 5889,
+    "sha256": "22c85b8a9fe34d7e89568cf6978c04a6be1a63ff0c1c8f2cac1e9b29ce2087bd"
+  },
+  {
+    "path": "22/cache_fixed_crop.png",
+    "bytes": 62095,
+    "sha256": "46b4aa05daf8787c350ea28aea8567b5a653787a2a5438f15408e24ae5b78f58"
+  },
+  {
+    "path": "22/cache_fixed_input.json",
+    "bytes": 5814,
+    "sha256": "dade22ef72d97ed63d362f76f5f6906b22e68eba666ab69c6a73fec6d276d0d2"
+  },
+  {
+    "path": "22/general_maps.npz",
+    "bytes": 10513,
+    "sha256": "227ba70a78f7927348e54a05684ebf4f9e453352976edb675e2ce32e84852829"
+  },
+  {
+    "path": "22/multiconstraint_crop.png",
+    "bytes": 59672,
+    "sha256": "6f33d1637dbe49326df02234d41b963c46554f2ad290741f48a2c2e84f9fabb9"
+  },
+  {
+    "path": "22/multiconstraint_input.json",
+    "bytes": 5814,
+    "sha256": "dade22ef72d97ed63d362f76f5f6906b22e68eba666ab69c6a73fec6d276d0d2"
+  },
+  {
+    "path": "22/question_maps.npz",
+    "bytes": 10544,
+    "sha256": "e5db33c5abf4b59e1bb87ee6f86de8ebc645b5986317bf5437ace2790eb00b32"
+  },
+  {
+    "path": "22/region22_crop.png",
+    "bytes": 61378,
+    "sha256": "50935af3e6f859a315ee0aa22047462ad6703e6fd333f51190524b179d381d6e"
+  },
+  {
+    "path": "22/region22_input.json",
+    "bytes": 5814,
+    "sha256": "dade22ef72d97ed63d362f76f5f6906b22e68eba666ab69c6a73fec6d276d0d2"
+  },
+  {
+    "path": "22/region7_crop.png",
+    "bytes": 59672,
+    "sha256": "6f33d1637dbe49326df02234d41b963c46554f2ad290741f48a2c2e84f9fabb9"
+  },
+  {
+    "path": "22/region7_input.json",
+    "bytes": 5814,
+    "sha256": "dade22ef72d97ed63d362f76f5f6906b22e68eba666ab69c6a73fec6d276d0d2"
+  },
+  {
+    "path": "22/stable22_crop.png",
+    "bytes": 61378,
+    "sha256": "50935af3e6f859a315ee0aa22047462ad6703e6fd333f51190524b179d381d6e"
+  },
+  {
+    "path": "22/stable22_input.json",
+    "bytes": 5814,
+    "sha256": "dade22ef72d97ed63d362f76f5f6906b22e68eba666ab69c6a73fec6d276d0d2"
+  },
+  {
+    "path": "23/attention.npy",
+    "bytes": 2528,
+    "sha256": "46c4cd690d0f128644c70c084636972e1f0bdadf177c4c937424b369b5c1b684"
+  },
+  {
+    "path": "23/budget_direct_input.json",
+    "bytes": 5654,
+    "sha256": "d221cce4558b5c4d52049b179e17a150d0f427c7015f48582cca52bfc62a5699"
+  },
+  {
+    "path": "23/cache_fixed_crop.png",
+    "bytes": 69422,
+    "sha256": "d6eeb037246f1917c83a3afdf47ae59a6f14c9bbf2140b19becd5b19dc6ab9d7"
+  },
+  {
+    "path": "23/cache_fixed_input.json",
+    "bytes": 5619,
+    "sha256": "8693f3350df9c2a4b127cba809afc589a9a15d136c95865196df9da6f5115b8f"
+  },
+  {
+    "path": "23/general_maps.npz",
+    "bytes": 10181,
+    "sha256": "010f9148409cf8117da76bb85d0971761e67e5e1b72fca9ed5c96a4f77c9a372"
+  },
+  {
+    "path": "23/multiconstraint_crop.png",
+    "bytes": 70431,
+    "sha256": "70cde7afe3b190ea03c498ff8fb772a1d25c742ece8d7c8b4c1ed9beb671470b"
+  },
+  {
+    "path": "23/multiconstraint_input.json",
+    "bytes": 5619,
+    "sha256": "8693f3350df9c2a4b127cba809afc589a9a15d136c95865196df9da6f5115b8f"
+  },
+  {
+    "path": "23/question_maps.npz",
+    "bytes": 10272,
+    "sha256": "6e94d55ba5ea714258797576fb9b38bd82cc3db203e1a9c5f7d0387cf44a97a7"
+  },
+  {
+    "path": "23/region22_crop.png",
+    "bytes": 77613,
+    "sha256": "344f4a4e871561ed8110262f0cb87aded923d2dabfed36fdb61a2b63486befda"
+  },
+  {
+    "path": "23/region22_input.json",
+    "bytes": 5619,
+    "sha256": "8693f3350df9c2a4b127cba809afc589a9a15d136c95865196df9da6f5115b8f"
+  },
+  {
+    "path": "23/region7_crop.png",
+    "bytes": 70431,
+    "sha256": "70cde7afe3b190ea03c498ff8fb772a1d25c742ece8d7c8b4c1ed9beb671470b"
+  },
+  {
+    "path": "23/region7_input.json",
+    "bytes": 5619,
+    "sha256": "8693f3350df9c2a4b127cba809afc589a9a15d136c95865196df9da6f5115b8f"
+  },
+  {
+    "path": "23/stable22_crop.png",
+    "bytes": 77613,
+    "sha256": "344f4a4e871561ed8110262f0cb87aded923d2dabfed36fdb61a2b63486befda"
+  },
+  {
+    "path": "23/stable22_input.json",
+    "bytes": 5619,
+    "sha256": "8693f3350df9c2a4b127cba809afc589a9a15d136c95865196df9da6f5115b8f"
+  },
+  {
+    "path": "24/attention.npy",
+    "bytes": 2564,
+    "sha256": "500de5086d4c625994c86cc3b0d2c0abc20a79f00340d6224b082d15c57f29cf"
+  },
+  {
+    "path": "24/budget_direct_input.json",
+    "bytes": 5750,
+    "sha256": "8b605658164f711ce408c5bd0de303e4f359333bef3c8e24df9b56867946f546"
+  },
+  {
+    "path": "24/cache_fixed_crop.png",
+    "bytes": 79042,
+    "sha256": "fbc00bf7fb143ac2c215b31e2d793c2e0644eb60ecefe705a01855a7e550c7dc"
+  },
+  {
+    "path": "24/cache_fixed_input.json",
+    "bytes": 5707,
+    "sha256": "b5bf2309d807e6d84e5d8fc5b4cd4a547d8f527992f7be489ef0637b21a449db"
+  },
+  {
+    "path": "24/general_maps.npz",
+    "bytes": 10179,
+    "sha256": "10654c934a8caa0f50f3722230e28576d3e81a2239f013071af394d4c9456c45"
+  },
+  {
+    "path": "24/multiconstraint_crop.png",
+    "bytes": 87308,
+    "sha256": "3befd1626e3a1773f41b498af905349afc58d943c58ace284af66ee0c36d4b7c"
+  },
+  {
+    "path": "24/multiconstraint_input.json",
+    "bytes": 5707,
+    "sha256": "b5bf2309d807e6d84e5d8fc5b4cd4a547d8f527992f7be489ef0637b21a449db"
+  },
+  {
+    "path": "24/question_maps.npz",
+    "bytes": 10283,
+    "sha256": "75333bf054be6461b9f0f5f720ee165440f14333c39fe5411f70575254052839"
+  },
+  {
+    "path": "24/region22_crop.png",
+    "bytes": 87308,
+    "sha256": "3befd1626e3a1773f41b498af905349afc58d943c58ace284af66ee0c36d4b7c"
+  },
+  {
+    "path": "24/region22_input.json",
+    "bytes": 5707,
+    "sha256": "b5bf2309d807e6d84e5d8fc5b4cd4a547d8f527992f7be489ef0637b21a449db"
+  },
+  {
+    "path": "24/region7_crop.png",
+    "bytes": 87308,
+    "sha256": "3befd1626e3a1773f41b498af905349afc58d943c58ace284af66ee0c36d4b7c"
+  },
+  {
+    "path": "24/region7_input.json",
+    "bytes": 5707,
+    "sha256": "b5bf2309d807e6d84e5d8fc5b4cd4a547d8f527992f7be489ef0637b21a449db"
+  },
+  {
+    "path": "24/stable22_crop.png",
+    "bytes": 87308,
+    "sha256": "3befd1626e3a1773f41b498af905349afc58d943c58ace284af66ee0c36d4b7c"
+  },
+  {
+    "path": "24/stable22_input.json",
+    "bytes": 5707,
+    "sha256": "b5bf2309d807e6d84e5d8fc5b4cd4a547d8f527992f7be489ef0637b21a449db"
+  },
+  {
+    "path": "25/attention.npy",
+    "bytes": 2564,
+    "sha256": "fb7c36baa1949d9dd9c7cc9c91ce1d98381b22e782c01c7e2547e7e97a0da227"
+  },
+  {
+    "path": "25/budget_direct_input.json",
+    "bytes": 5757,
+    "sha256": "15d9d8a687a018f4ba7dbca76f951fd5d424a97db962d1056e248acfff082360"
+  },
+  {
+    "path": "25/cache_fixed_crop.png",
+    "bytes": 87450,
+    "sha256": "bafa14b16353a1a64efe2ca6f1146b4cb3fb04c4a5269b64f176c5b26dcc7df2"
+  },
+  {
+    "path": "25/cache_fixed_input.json",
+    "bytes": 5714,
+    "sha256": "acc6fd3cb5eef11db56b7915125e79f5a0e5d0713edbbd4ada1949d9590a0b9d"
+  },
+  {
+    "path": "25/general_maps.npz",
+    "bytes": 10188,
+    "sha256": "56762299eac266c456e0e6817ca0de2ba850e5a821e4aab41406fd076b206417"
+  },
+  {
+    "path": "25/multiconstraint_crop.png",
+    "bytes": 89546,
+    "sha256": "c3101418b6b168fb358ce06cd1d8a07fa8ea052ec5fec1977bfd2df3a92d51e9"
+  },
+  {
+    "path": "25/multiconstraint_input.json",
+    "bytes": 5714,
+    "sha256": "acc6fd3cb5eef11db56b7915125e79f5a0e5d0713edbbd4ada1949d9590a0b9d"
+  },
+  {
+    "path": "25/question_maps.npz",
+    "bytes": 10253,
+    "sha256": "8e54a65c856c26679daad997079516787c23efa8906842776620d0114b84c314"
+  },
+  {
+    "path": "25/region22_crop.png",
+    "bytes": 87450,
+    "sha256": "bafa14b16353a1a64efe2ca6f1146b4cb3fb04c4a5269b64f176c5b26dcc7df2"
+  },
+  {
+    "path": "25/region22_input.json",
+    "bytes": 5714,
+    "sha256": "acc6fd3cb5eef11db56b7915125e79f5a0e5d0713edbbd4ada1949d9590a0b9d"
+  },
+  {
+    "path": "25/region7_crop.png",
+    "bytes": 89546,
+    "sha256": "c3101418b6b168fb358ce06cd1d8a07fa8ea052ec5fec1977bfd2df3a92d51e9"
+  },
+  {
+    "path": "25/region7_input.json",
+    "bytes": 5714,
+    "sha256": "acc6fd3cb5eef11db56b7915125e79f5a0e5d0713edbbd4ada1949d9590a0b9d"
+  },
+  {
+    "path": "25/stable22_crop.png",
+    "bytes": 87450,
+    "sha256": "bafa14b16353a1a64efe2ca6f1146b4cb3fb04c4a5269b64f176c5b26dcc7df2"
+  },
+  {
+    "path": "25/stable22_input.json",
+    "bytes": 5714,
+    "sha256": "acc6fd3cb5eef11db56b7915125e79f5a0e5d0713edbbd4ada1949d9590a0b9d"
+  },
+  {
+    "path": "26/attention.npy",
+    "bytes": 2612,
+    "sha256": "3a119e99080eb6a447e8768619688d155616ccb959152b1acebfc4480cbb8f30"
+  },
+  {
+    "path": "26/budget_direct_input.json",
+    "bytes": 5846,
+    "sha256": "9a5adc94ed722aeefb557f91586d2cf4d751615654c72c6c6a82b1cd9938bd9a"
+  },
+  {
+    "path": "26/cache_fixed_crop.png",
+    "bytes": 36758,
+    "sha256": "d30325d3491c060738e87e1fe430617bc2a268635ea630d0d43011b84b0297cc"
+  },
+  {
+    "path": "26/cache_fixed_input.json",
+    "bytes": 5787,
+    "sha256": "49f59573faa5e4656751cb92847bd630ba01abc356572ba690a48af5d695f269"
+  },
+  {
+    "path": "26/general_maps.npz",
+    "bytes": 10541,
+    "sha256": "34f073a3ecc9edf2041aaeb484ccceeb976ebcd02fefb73f9a633afe62a68288"
+  },
+  {
+    "path": "26/multiconstraint_crop.png",
+    "bytes": 60611,
+    "sha256": "20f0efdc0ac013829f752400d024421aa2f35c5b592d78feb43b4b1abf89ddf1"
+  },
+  {
+    "path": "26/multiconstraint_input.json",
+    "bytes": 5787,
+    "sha256": "49f59573faa5e4656751cb92847bd630ba01abc356572ba690a48af5d695f269"
+  },
+  {
+    "path": "26/question_maps.npz",
+    "bytes": 10501,
+    "sha256": "821b90848382ab9df38a345f0e0ab72d7a59168f968416937467143c40a8db8f"
+  },
+  {
+    "path": "26/region22_crop.png",
+    "bytes": 60916,
+    "sha256": "685a4d82e03af3368b0c88894a94e93ddeaca5fc1208b9974d63d36f88d39335"
+  },
+  {
+    "path": "26/region22_input.json",
+    "bytes": 5787,
+    "sha256": "49f59573faa5e4656751cb92847bd630ba01abc356572ba690a48af5d695f269"
+  },
+  {
+    "path": "26/region7_crop.png",
+    "bytes": 60611,
+    "sha256": "20f0efdc0ac013829f752400d024421aa2f35c5b592d78feb43b4b1abf89ddf1"
+  },
+  {
+    "path": "26/region7_input.json",
+    "bytes": 5787,
+    "sha256": "49f59573faa5e4656751cb92847bd630ba01abc356572ba690a48af5d695f269"
+  },
+  {
+    "path": "26/stable22_crop.png",
+    "bytes": 60916,
+    "sha256": "685a4d82e03af3368b0c88894a94e93ddeaca5fc1208b9974d63d36f88d39335"
+  },
+  {
+    "path": "26/stable22_input.json",
+    "bytes": 5787,
+    "sha256": "49f59573faa5e4656751cb92847bd630ba01abc356572ba690a48af5d695f269"
+  },
+  {
+    "path": "27/attention.npy",
+    "bytes": 2732,
+    "sha256": "93ff4c74f193e432f9584002261cc61f62d94242c9df9c8df49e33cd6c3e0134"
+  },
+  {
+    "path": "27/budget_direct_input.json",
+    "bytes": 6088,
+    "sha256": "465b4091ceae07c1fc06230fa61179451332314c195de6517c28659ce95ab886"
+  },
+  {
+    "path": "27/cache_fixed_crop.png",
+    "bytes": 74598,
+    "sha256": "efeb9240f2da6e203ee47693392c27aab4ba2847507279ee02b398aa599660e9"
+  },
+  {
+    "path": "27/cache_fixed_input.json",
+    "bytes": 6029,
+    "sha256": "c6be63156c13b26c3666ca545655190150e6b2ec53f4bc7cc955e3f109bd55d4"
+  },
+  {
+    "path": "27/general_maps.npz",
+    "bytes": 11105,
+    "sha256": "ec9dbf5f276fb46f8398d77d4cefe830398c8771a6e84d3976b2139b4f003fc4"
+  },
+  {
+    "path": "27/multiconstraint_crop.png",
+    "bytes": 73630,
+    "sha256": "574eafcdb614023dd91187d862af679926e756c942509a1fdba6f0612d2cb17a"
+  },
+  {
+    "path": "27/multiconstraint_input.json",
+    "bytes": 6029,
+    "sha256": "c6be63156c13b26c3666ca545655190150e6b2ec53f4bc7cc955e3f109bd55d4"
+  },
+  {
+    "path": "27/question_maps.npz",
+    "bytes": 10982,
+    "sha256": "f7561a38779939f7b2250e360eb19718e54ac11f3fee914fd04cb16db9417b38"
+  },
+  {
+    "path": "27/region22_crop.png",
+    "bytes": 75244,
+    "sha256": "f8e6e88994b519eb8211f94a50f52fee13df3097b79831caa5654ab45fabdec7"
+  },
+  {
+    "path": "27/region22_input.json",
+    "bytes": 6029,
+    "sha256": "c6be63156c13b26c3666ca545655190150e6b2ec53f4bc7cc955e3f109bd55d4"
+  },
+  {
+    "path": "27/region7_crop.png",
+    "bytes": 72171,
+    "sha256": "e492f95e28235717555d558cf202474f901aa7ba6c83b145b180e6941504dcae"
+  },
+  {
+    "path": "27/region7_input.json",
+    "bytes": 6029,
+    "sha256": "c6be63156c13b26c3666ca545655190150e6b2ec53f4bc7cc955e3f109bd55d4"
+  },
+  {
+    "path": "27/stable22_crop.png",
+    "bytes": 73630,
+    "sha256": "574eafcdb614023dd91187d862af679926e756c942509a1fdba6f0612d2cb17a"
+  },
+  {
+    "path": "27/stable22_input.json",
+    "bytes": 6029,
+    "sha256": "c6be63156c13b26c3666ca545655190150e6b2ec53f4bc7cc955e3f109bd55d4"
+  },
+  {
+    "path": "28/attention.npy",
+    "bytes": 2732,
+    "sha256": "a351ef4d7c528c109e2895f929fa5aeca5a3a859f5c5cdbbd653b87a8ded1d1e"
+  },
+  {
+    "path": "28/budget_direct_input.json",
+    "bytes": 6076,
+    "sha256": "a0db8fc93b6661440120bf33829e87b7017071782b9331ddb5cacd4cf20f94b8"
+  },
+  {
+    "path": "28/cache_fixed_crop.png",
+    "bytes": 59549,
+    "sha256": "9c820bcedaf87c634c37ece4c1ddc058471f3e137f3b262c5b01f609f0ea38d2"
+  },
+  {
+    "path": "28/cache_fixed_input.json",
+    "bytes": 6017,
+    "sha256": "9c27191a51edb2abd236b68ead9a1cbbea58011d5f6d8c405ba101cc3434531c"
+  },
+  {
+    "path": "28/general_maps.npz",
+    "bytes": 11137,
+    "sha256": "16a9ff6a70ef25e9d30e9a9f188e1d02b270c148f6fbdbedaaf44f6c6ecfdb58"
+  },
+  {
+    "path": "28/multiconstraint_crop.png",
+    "bytes": 59800,
+    "sha256": "ba5bcf2b276f163e3667d99cd31745bad7b2cb16f8d9d94c48b82fdf5d0d64b5"
+  },
+  {
+    "path": "28/multiconstraint_input.json",
+    "bytes": 6017,
+    "sha256": "9c27191a51edb2abd236b68ead9a1cbbea58011d5f6d8c405ba101cc3434531c"
+  },
+  {
+    "path": "28/question_maps.npz",
+    "bytes": 10938,
+    "sha256": "044eebdc7da665e05954997e77b4c6525f8be4f317eff668f63038f4971009dc"
+  },
+  {
+    "path": "28/region22_crop.png",
+    "bytes": 59960,
+    "sha256": "5cad53f07d5be863b51d15c6b557edc51fc705b9e7e5d34f3cd40ad1c8652db0"
+  },
+  {
+    "path": "28/region22_input.json",
+    "bytes": 6017,
+    "sha256": "9c27191a51edb2abd236b68ead9a1cbbea58011d5f6d8c405ba101cc3434531c"
+  },
+  {
+    "path": "28/region7_crop.png",
+    "bytes": 59960,
+    "sha256": "5cad53f07d5be863b51d15c6b557edc51fc705b9e7e5d34f3cd40ad1c8652db0"
+  },
+  {
+    "path": "28/region7_input.json",
+    "bytes": 6017,
+    "sha256": "9c27191a51edb2abd236b68ead9a1cbbea58011d5f6d8c405ba101cc3434531c"
+  },
+  {
+    "path": "28/stable22_crop.png",
+    "bytes": 59800,
+    "sha256": "ba5bcf2b276f163e3667d99cd31745bad7b2cb16f8d9d94c48b82fdf5d0d64b5"
+  },
+  {
+    "path": "28/stable22_input.json",
+    "bytes": 6017,
+    "sha256": "9c27191a51edb2abd236b68ead9a1cbbea58011d5f6d8c405ba101cc3434531c"
+  },
+  {
+    "path": "29/attention.npy",
+    "bytes": 2564,
+    "sha256": "efb658603505b18c28face315ff7411b26a01b348f8301f0a0c89313572a1523"
+  },
+  {
+    "path": "29/budget_direct_input.json",
+    "bytes": 5741,
+    "sha256": "f6b000250fd57813e2878841dd8a87c8c705977c44e38da100e250153069684c"
+  },
+  {
+    "path": "29/cache_fixed_crop.png",
+    "bytes": 59693,
+    "sha256": "c5a97cbcafe8ecd79015c22d4ba951512583d0d2b02df7707a25be9f90e67f94"
+  },
+  {
+    "path": "29/cache_fixed_input.json",
+    "bytes": 5698,
+    "sha256": "f02368049f25cbc4003ee41d907cfba67eb177f4aa8495b7faad14d57ef5a812"
+  },
+  {
+    "path": "29/general_maps.npz",
+    "bytes": 10342,
+    "sha256": "b10404adbb206f1f5a1a7eb87d11ebd6adb684cdf14f7fae99676cac8eb46453"
+  },
+  {
+    "path": "29/multiconstraint_crop.png",
+    "bytes": 57905,
+    "sha256": "c7971035ffc2932c625ccf616d70bc507649ae36bc63612786224cb3d49aba3c"
+  },
+  {
+    "path": "29/multiconstraint_input.json",
+    "bytes": 5698,
+    "sha256": "f02368049f25cbc4003ee41d907cfba67eb177f4aa8495b7faad14d57ef5a812"
+  },
+  {
+    "path": "29/question_maps.npz",
+    "bytes": 10245,
+    "sha256": "3f4627eb331fc8a2ed4d4219e8323fe3617f281a2968243de1f0c9167205db1a"
+  },
+  {
+    "path": "29/region22_crop.png",
+    "bytes": 57905,
+    "sha256": "c7971035ffc2932c625ccf616d70bc507649ae36bc63612786224cb3d49aba3c"
+  },
+  {
+    "path": "29/region22_input.json",
+    "bytes": 5698,
+    "sha256": "f02368049f25cbc4003ee41d907cfba67eb177f4aa8495b7faad14d57ef5a812"
+  },
+  {
+    "path": "29/region7_crop.png",
+    "bytes": 57905,
+    "sha256": "c7971035ffc2932c625ccf616d70bc507649ae36bc63612786224cb3d49aba3c"
+  },
+  {
+    "path": "29/region7_input.json",
+    "bytes": 5698,
+    "sha256": "f02368049f25cbc4003ee41d907cfba67eb177f4aa8495b7faad14d57ef5a812"
+  },
+  {
+    "path": "29/stable22_crop.png",
+    "bytes": 57905,
+    "sha256": "c7971035ffc2932c625ccf616d70bc507649ae36bc63612786224cb3d49aba3c"
+  },
+  {
+    "path": "29/stable22_input.json",
+    "bytes": 5698,
+    "sha256": "f02368049f25cbc4003ee41d907cfba67eb177f4aa8495b7faad14d57ef5a812"
+  },
+  {
+    "path": "3/attention.npy",
+    "bytes": 2636,
+    "sha256": "4992fedd7bceeb561aba5283fc2925426dcb11791c302628e64c13e10f01dd2f"
+  },
+  {
+    "path": "3/budget_direct_input.json",
+    "bytes": 5713,
+    "sha256": "3da9565b5cb2b6b3f06d16dfdfdb9eb7565531111eda4adc06b4b7d9b63e4e10"
+  },
+  {
+    "path": "3/cache_fixed_crop.png",
+    "bytes": 90430,
+    "sha256": "4a672d0b4bcee28e6edd685084cc39c80d7408dcbd1753d35701e49a1587bb53"
+  },
+  {
+    "path": "3/cache_fixed_input.json",
+    "bytes": 5830,
+    "sha256": "96d1f18457a9e5dbf3c76763f9fdaa2346dfd3d8d83c07a05ff83acfe187fc2d"
+  },
+  {
+    "path": "3/general_maps.npz",
+    "bytes": 10655,
+    "sha256": "2ba06a7c2963bad3c6ad438b3a82cf80e7de8e0b67ab212246c7870097c1a265"
+  },
+  {
+    "path": "3/multiconstraint_crop.png",
+    "bytes": 90430,
+    "sha256": "4a672d0b4bcee28e6edd685084cc39c80d7408dcbd1753d35701e49a1587bb53"
+  },
+  {
+    "path": "3/multiconstraint_input.json",
+    "bytes": 5830,
+    "sha256": "96d1f18457a9e5dbf3c76763f9fdaa2346dfd3d8d83c07a05ff83acfe187fc2d"
+  },
+  {
+    "path": "3/question_maps.npz",
+    "bytes": 10565,
+    "sha256": "83dc937d5aaf1df26fad4dfba80340b5f236738de8e4ed77c89a5f72eb3a52b2"
+  },
+  {
+    "path": "3/region22_crop.png",
+    "bytes": 91991,
+    "sha256": "89e64f0aa095350be25c1bdc9a9da33e6e142645619498ccef2c7996a4498731"
+  },
+  {
+    "path": "3/region22_input.json",
+    "bytes": 5830,
+    "sha256": "96d1f18457a9e5dbf3c76763f9fdaa2346dfd3d8d83c07a05ff83acfe187fc2d"
+  },
+  {
+    "path": "3/region7_crop.png",
+    "bytes": 91991,
+    "sha256": "89e64f0aa095350be25c1bdc9a9da33e6e142645619498ccef2c7996a4498731"
+  },
+  {
+    "path": "3/region7_input.json",
+    "bytes": 5830,
+    "sha256": "96d1f18457a9e5dbf3c76763f9fdaa2346dfd3d8d83c07a05ff83acfe187fc2d"
+  },
+  {
+    "path": "3/stable22_crop.png",
+    "bytes": 90833,
+    "sha256": "b83078f206b9efcc4b3db5149793a8e41deb4be6000ab64d3064c6ab0a234e7a"
+  },
+  {
+    "path": "3/stable22_input.json",
+    "bytes": 5830,
+    "sha256": "96d1f18457a9e5dbf3c76763f9fdaa2346dfd3d8d83c07a05ff83acfe187fc2d"
+  },
+  {
+    "path": "30/attention.npy",
+    "bytes": 2564,
+    "sha256": "2a3b0016bee9a98ac693ae00282a3444b8e6a156b91597a1440efac619d2fa4e"
+  },
+  {
+    "path": "30/budget_direct_input.json",
+    "bytes": 5747,
+    "sha256": "6e98f141826ca9abaf6e2db69f114b0951fa22b4cd4abf1825c4a744c64a6c5a"
+  },
+  {
+    "path": "30/cache_fixed_crop.png",
+    "bytes": 64868,
+    "sha256": "1980b15c8f775c504f9aebc92f9cbe7c37265a27ca044ab1dd25253d5241a5f8"
+  },
+  {
+    "path": "30/cache_fixed_input.json",
+    "bytes": 5704,
+    "sha256": "55a5085deb085e279c2dbd66c24d72a6bb6e1cdd3897eae590b7250caa153587"
+  },
+  {
+    "path": "30/general_maps.npz",
+    "bytes": 10345,
+    "sha256": "362374c4ef342e84e5e1ef5f8256310ca36bb85921197a038d1cb17357c6c8e4"
+  },
+  {
+    "path": "30/multiconstraint_crop.png",
+    "bytes": 73125,
+    "sha256": "1ec53ff0296e85f0d05904dff83f816f10c5adeca8aaff122a4faeb52df797ba"
+  },
+  {
+    "path": "30/multiconstraint_input.json",
+    "bytes": 5704,
+    "sha256": "55a5085deb085e279c2dbd66c24d72a6bb6e1cdd3897eae590b7250caa153587"
+  },
+  {
+    "path": "30/question_maps.npz",
+    "bytes": 10339,
+    "sha256": "17d51a4e7621e89d1ddec92d3f4b16b70fd11882a2998aacb80ec43b0324b876"
+  },
+  {
+    "path": "30/region22_crop.png",
+    "bytes": 69214,
+    "sha256": "c1b338a0320a41b066a59805bd412d199e720892e4cd9eb96cdfb8e4653bf668"
+  },
+  {
+    "path": "30/region22_input.json",
+    "bytes": 5704,
+    "sha256": "55a5085deb085e279c2dbd66c24d72a6bb6e1cdd3897eae590b7250caa153587"
+  },
+  {
+    "path": "30/region7_crop.png",
+    "bytes": 73125,
+    "sha256": "1ec53ff0296e85f0d05904dff83f816f10c5adeca8aaff122a4faeb52df797ba"
+  },
+  {
+    "path": "30/region7_input.json",
+    "bytes": 5704,
+    "sha256": "55a5085deb085e279c2dbd66c24d72a6bb6e1cdd3897eae590b7250caa153587"
+  },
+  {
+    "path": "30/stable22_crop.png",
+    "bytes": 69214,
+    "sha256": "c1b338a0320a41b066a59805bd412d199e720892e4cd9eb96cdfb8e4653bf668"
+  },
+  {
+    "path": "30/stable22_input.json",
+    "bytes": 5704,
+    "sha256": "55a5085deb085e279c2dbd66c24d72a6bb6e1cdd3897eae590b7250caa153587"
+  },
+  {
+    "path": "31/attention.npy",
+    "bytes": 2732,
+    "sha256": "148f4ab455f5321e1e67016c21864995cf9498ed1dee51a1bb5787c63bb3fe45"
+  },
+  {
+    "path": "31/budget_direct_input.json",
+    "bytes": 5943,
+    "sha256": "73b9e5cfac5b6c88c345c27cfacd05a1897a4c80fce9d7f3c0880addfc419845"
+  },
+  {
+    "path": "31/cache_fixed_crop.png",
+    "bytes": 1004,
+    "sha256": "95e035acb89529a1b583d9a915db392f93ca75b33e8015f4ec4e6da731237e05"
+  },
+  {
+    "path": "31/cache_fixed_input.json",
+    "bytes": 6060,
+    "sha256": "3ac58ab205132149a7cd5f03cd9d51a3c396f3f4daf180a065c4a6a7de34c34d"
+  },
+  {
+    "path": "31/general_maps.npz",
+    "bytes": 10971,
+    "sha256": "457c6e14a1cc4304280346e3f523bf83ac5d082d1ebf4743d52b07fbc2b9a3a1"
+  },
+  {
+    "path": "31/multiconstraint_crop.png",
+    "bytes": 94497,
+    "sha256": "365a2c9774add5d9ea6ac819e2f7af770dc09797f4fcd5997f8a64febcf29169"
+  },
+  {
+    "path": "31/multiconstraint_input.json",
+    "bytes": 6060,
+    "sha256": "3ac58ab205132149a7cd5f03cd9d51a3c396f3f4daf180a065c4a6a7de34c34d"
+  },
+  {
+    "path": "31/question_maps.npz",
+    "bytes": 10756,
+    "sha256": "8ffab8ec931df31cb3dd4c80d84e6e0b8de704475800beb9813fd44292f9d945"
+  },
+  {
+    "path": "31/region22_crop.png",
+    "bytes": 88344,
+    "sha256": "3c58c8d2154bad83c64c7146866470ea4ff45012703569318218657bc027d638"
+  },
+  {
+    "path": "31/region22_input.json",
+    "bytes": 6060,
+    "sha256": "3ac58ab205132149a7cd5f03cd9d51a3c396f3f4daf180a065c4a6a7de34c34d"
+  },
+  {
+    "path": "31/region7_crop.png",
+    "bytes": 94497,
+    "sha256": "365a2c9774add5d9ea6ac819e2f7af770dc09797f4fcd5997f8a64febcf29169"
+  },
+  {
+    "path": "31/region7_input.json",
+    "bytes": 6060,
+    "sha256": "3ac58ab205132149a7cd5f03cd9d51a3c396f3f4daf180a065c4a6a7de34c34d"
+  },
+  {
+    "path": "31/stable22_crop.png",
+    "bytes": 88344,
+    "sha256": "3c58c8d2154bad83c64c7146866470ea4ff45012703569318218657bc027d638"
+  },
+  {
+    "path": "31/stable22_input.json",
+    "bytes": 6060,
+    "sha256": "3ac58ab205132149a7cd5f03cd9d51a3c396f3f4daf180a065c4a6a7de34c34d"
+  },
+  {
+    "path": "32/attention.npy",
+    "bytes": 2732,
+    "sha256": "f364f31b20c878988ea1fba04d9d1413dfa1f38b40626237b405bed0cffbeac5"
+  },
+  {
+    "path": "32/budget_direct_input.json",
+    "bytes": 5911,
+    "sha256": "332219616e7bddec6dece8219ededb744c60081b6bd03605317747a3fe998456"
+  },
+  {
+    "path": "32/cache_fixed_crop.png",
+    "bytes": 777,
+    "sha256": "c968b0c480300115c8eb5334a1fa866cd047b306b80aefb7bba1766a6c11b7fe"
+  },
+  {
+    "path": "32/cache_fixed_input.json",
+    "bytes": 6028,
+    "sha256": "df2468b137dff19abbbc172c788b446d3122dfec8e83cc80ebcbc68afa25da48"
+  },
+  {
+    "path": "32/general_maps.npz",
+    "bytes": 11026,
+    "sha256": "bbf94966d3d9f9a58e3fb02c809952a42613be488fb6546a56dfd3e17f86e62a"
+  },
+  {
+    "path": "32/multiconstraint_crop.png",
+    "bytes": 675,
+    "sha256": "0f573a5f9735ef250a5be959f1f918591900ee98bbb7cc31d4ab3e9e76a7cda4"
+  },
+  {
+    "path": "32/multiconstraint_input.json",
+    "bytes": 6028,
+    "sha256": "df2468b137dff19abbbc172c788b446d3122dfec8e83cc80ebcbc68afa25da48"
+  },
+  {
+    "path": "32/question_maps.npz",
+    "bytes": 10655,
+    "sha256": "9b3ada49e5a1a1d87c1411cae6306e6eaa57da19604922615286b20f6aef4713"
+  },
+  {
+    "path": "32/region22_crop.png",
+    "bytes": 91021,
+    "sha256": "8c112d9925ab81e9e90b6b7b2cbaea6bd2fb65b1d798118925cf7b1232e90187"
+  },
+  {
+    "path": "32/region22_input.json",
+    "bytes": 6028,
+    "sha256": "df2468b137dff19abbbc172c788b446d3122dfec8e83cc80ebcbc68afa25da48"
+  },
+  {
+    "path": "32/region7_crop.png",
+    "bytes": 675,
+    "sha256": "0f573a5f9735ef250a5be959f1f918591900ee98bbb7cc31d4ab3e9e76a7cda4"
+  },
+  {
+    "path": "32/region7_input.json",
+    "bytes": 6028,
+    "sha256": "df2468b137dff19abbbc172c788b446d3122dfec8e83cc80ebcbc68afa25da48"
+  },
+  {
+    "path": "32/stable22_crop.png",
+    "bytes": 91021,
+    "sha256": "8c112d9925ab81e9e90b6b7b2cbaea6bd2fb65b1d798118925cf7b1232e90187"
+  },
+  {
+    "path": "32/stable22_input.json",
+    "bytes": 6028,
+    "sha256": "df2468b137dff19abbbc172c788b446d3122dfec8e83cc80ebcbc68afa25da48"
+  },
+  {
+    "path": "33/attention.npy",
+    "bytes": 2528,
+    "sha256": "a8b1de7caaffd117c5f5b254b0b39068e21ae53820625ae9e6c0033b4dc928bf"
+  },
+  {
+    "path": "33/budget_direct_input.json",
+    "bytes": 5668,
+    "sha256": "6d0ad3792e93cc6ac55611336023ff45eb39555d5d155bb262fd794450571cd6"
+  },
+  {
+    "path": "33/cache_fixed_crop.png",
+    "bytes": 81061,
+    "sha256": "e995ba41caa29af02b5f06deec863340f223de48ef71022d30efc6ae973f6691"
+  },
+  {
+    "path": "33/cache_fixed_input.json",
+    "bytes": 5633,
+    "sha256": "4458d94b87073501d13a671ecb9b832a9a6d70d34fecbd0597f32c9a16ff6d23"
+  },
+  {
+    "path": "33/general_maps.npz",
+    "bytes": 10329,
+    "sha256": "575d7605ac81c8b5b485c68e5b4537626481afa866380934dcfe5d523e13de79"
+  },
+  {
+    "path": "33/multiconstraint_crop.png",
+    "bytes": 85569,
+    "sha256": "389c91040d8f46902ebf3b8f394b1b4aaaeef60e21a3e1d5685d17ba803d8214"
+  },
+  {
+    "path": "33/multiconstraint_input.json",
+    "bytes": 5633,
+    "sha256": "4458d94b87073501d13a671ecb9b832a9a6d70d34fecbd0597f32c9a16ff6d23"
+  },
+  {
+    "path": "33/question_maps.npz",
+    "bytes": 10063,
+    "sha256": "6444d26e43d079b35a72fc82905e9ff151845f8372c7aa21f29293a06451f07b"
+  },
+  {
+    "path": "33/region22_crop.png",
+    "bytes": 82839,
+    "sha256": "2309a980d6d6318e6fa145600086fb218113ab1dbe54b49cbd5c30bc8c603d99"
+  },
+  {
+    "path": "33/region22_input.json",
+    "bytes": 5633,
+    "sha256": "4458d94b87073501d13a671ecb9b832a9a6d70d34fecbd0597f32c9a16ff6d23"
+  },
+  {
+    "path": "33/region7_crop.png",
+    "bytes": 81391,
+    "sha256": "c6f138db6130bffaa386c83c4a780c057d129dcd87cfde7aa4f9ff3959db88f9"
+  },
+  {
+    "path": "33/region7_input.json",
+    "bytes": 5633,
+    "sha256": "4458d94b87073501d13a671ecb9b832a9a6d70d34fecbd0597f32c9a16ff6d23"
+  },
+  {
+    "path": "33/stable22_crop.png",
+    "bytes": 82839,
+    "sha256": "2309a980d6d6318e6fa145600086fb218113ab1dbe54b49cbd5c30bc8c603d99"
+  },
+  {
+    "path": "33/stable22_input.json",
+    "bytes": 5633,
+    "sha256": "4458d94b87073501d13a671ecb9b832a9a6d70d34fecbd0597f32c9a16ff6d23"
+  },
+  {
+    "path": "34/attention.npy",
+    "bytes": 2528,
+    "sha256": "438fde349a13026f4b050b7554a29cb6f76fddd8708314e7b383dff4d4fea493"
+  },
+  {
+    "path": "34/budget_direct_input.json",
+    "bytes": 5671,
+    "sha256": "2ee95c04ede7f7e09568ee58cee839f61eecf3b919e01a894fd8e7bd6eefd8af"
+  },
+  {
+    "path": "34/cache_fixed_crop.png",
+    "bytes": 81586,
+    "sha256": "0fc8c7c96759f914314f7c1b042644c40c1091e3b2a0b7c887d8d4f3ed2d822e"
+  },
+  {
+    "path": "34/cache_fixed_input.json",
+    "bytes": 5636,
+    "sha256": "ab44e9ee7a13c065985881a18c7efc8e40f18dc94d342540e77d6b655f9e37ad"
+  },
+  {
+    "path": "34/general_maps.npz",
+    "bytes": 10344,
+    "sha256": "feb6d36bb0d50c8f984ecd4adaf18e3c2d7f2a01780b42ff65330749cb5b168c"
+  },
+  {
+    "path": "34/multiconstraint_crop.png",
+    "bytes": 82839,
+    "sha256": "2309a980d6d6318e6fa145600086fb218113ab1dbe54b49cbd5c30bc8c603d99"
+  },
+  {
+    "path": "34/multiconstraint_input.json",
+    "bytes": 5636,
+    "sha256": "ab44e9ee7a13c065985881a18c7efc8e40f18dc94d342540e77d6b655f9e37ad"
+  },
+  {
+    "path": "34/question_maps.npz",
+    "bytes": 10125,
+    "sha256": "4aae8d811c57faabf4ffa39d99a420d18d98ccab11ac53bc874ea42423270566"
+  },
+  {
+    "path": "34/region22_crop.png",
+    "bytes": 82839,
+    "sha256": "2309a980d6d6318e6fa145600086fb218113ab1dbe54b49cbd5c30bc8c603d99"
+  },
+  {
+    "path": "34/region22_input.json",
+    "bytes": 5636,
+    "sha256": "ab44e9ee7a13c065985881a18c7efc8e40f18dc94d342540e77d6b655f9e37ad"
+  },
+  {
+    "path": "34/region7_crop.png",
+    "bytes": 82839,
+    "sha256": "2309a980d6d6318e6fa145600086fb218113ab1dbe54b49cbd5c30bc8c603d99"
+  },
+  {
+    "path": "34/region7_input.json",
+    "bytes": 5636,
+    "sha256": "ab44e9ee7a13c065985881a18c7efc8e40f18dc94d342540e77d6b655f9e37ad"
+  },
+  {
+    "path": "34/stable22_crop.png",
+    "bytes": 82839,
+    "sha256": "2309a980d6d6318e6fa145600086fb218113ab1dbe54b49cbd5c30bc8c603d99"
+  },
+  {
+    "path": "34/stable22_input.json",
+    "bytes": 5636,
+    "sha256": "ab44e9ee7a13c065985881a18c7efc8e40f18dc94d342540e77d6b655f9e37ad"
+  },
+  {
+    "path": "35/attention.npy",
+    "bytes": 2688,
+    "sha256": "fec12e312ab3a6214ad337bd44d3fa0c7881534bb77bf8b1ed20238c7872484b"
+  },
+  {
+    "path": "35/budget_direct_input.json",
+    "bytes": 6009,
+    "sha256": "aff37bf03738abc285f01e923d2dd39c5142bbbade1c730f8eb1466f1babb4d9"
+  },
+  {
+    "path": "35/cache_fixed_crop.png",
+    "bytes": 88337,
+    "sha256": "98175898e01c29e236717301a583a5febbb426650db05871d5d5e625f1e8a142"
+  },
+  {
+    "path": "35/cache_fixed_input.json",
+    "bytes": 5958,
+    "sha256": "8a3123d23258a1172646c1e1dd8cdd08376e90b8aeb78c50caecd8e029c280fd"
+  },
+  {
+    "path": "35/general_maps.npz",
+    "bytes": 10829,
+    "sha256": "a11d697d9fe680abd00bc35a5b468fdefa37bb92c6fd2e076f6bf0e2f5806733"
+  },
+  {
+    "path": "35/multiconstraint_crop.png",
+    "bytes": 87941,
+    "sha256": "d36c0f6417d6833e036cb03e7931d56706f744ed1caa873321a43b0bf3e2c3d3"
+  },
+  {
+    "path": "35/multiconstraint_input.json",
+    "bytes": 5958,
+    "sha256": "8a3123d23258a1172646c1e1dd8cdd08376e90b8aeb78c50caecd8e029c280fd"
+  },
+  {
+    "path": "35/question_maps.npz",
+    "bytes": 10657,
+    "sha256": "b4088b395f85703e93e73b2c778a4043060074ae60e7f4a401fe56fafe849146"
+  },
+  {
+    "path": "35/region22_crop.png",
+    "bytes": 87941,
+    "sha256": "d36c0f6417d6833e036cb03e7931d56706f744ed1caa873321a43b0bf3e2c3d3"
+  },
+  {
+    "path": "35/region22_input.json",
+    "bytes": 5958,
+    "sha256": "8a3123d23258a1172646c1e1dd8cdd08376e90b8aeb78c50caecd8e029c280fd"
+  },
+  {
+    "path": "35/region7_crop.png",
+    "bytes": 87941,
+    "sha256": "d36c0f6417d6833e036cb03e7931d56706f744ed1caa873321a43b0bf3e2c3d3"
+  },
+  {
+    "path": "35/region7_input.json",
+    "bytes": 5958,
+    "sha256": "8a3123d23258a1172646c1e1dd8cdd08376e90b8aeb78c50caecd8e029c280fd"
+  },
+  {
+    "path": "35/stable22_crop.png",
+    "bytes": 88337,
+    "sha256": "98175898e01c29e236717301a583a5febbb426650db05871d5d5e625f1e8a142"
+  },
+  {
+    "path": "35/stable22_input.json",
+    "bytes": 5958,
+    "sha256": "8a3123d23258a1172646c1e1dd8cdd08376e90b8aeb78c50caecd8e029c280fd"
+  },
+  {
+    "path": "36/attention.npy",
+    "bytes": 2688,
+    "sha256": "1c5c94c7372723569b52c47a590a07dac80b4cb8327d7ce7946ec421ea1ae42d"
+  },
+  {
+    "path": "36/budget_direct_input.json",
+    "bytes": 5979,
+    "sha256": "5c5dbed5bd4f89f406615dbd5fa813281b3c46dc6738b1bcc423cac0662b78bc"
+  },
+  {
+    "path": "36/cache_fixed_crop.png",
+    "bytes": 89014,
+    "sha256": "e309ac5a59efcbc01ef32541e158db7bbefe4dff274563c5632c73200c13d7a7"
+  },
+  {
+    "path": "36/cache_fixed_input.json",
+    "bytes": 5928,
+    "sha256": "4ba06eede82bb7fc0f08b3d8bf0647c9d33f358f70e55af1debd235a754cb061"
+  },
+  {
+    "path": "36/general_maps.npz",
+    "bytes": 10794,
+    "sha256": "ab7826a92a8d7cb95f3258684ed09a0b027c6502e2fce5881ee61a90c7f98944"
+  },
+  {
+    "path": "36/multiconstraint_crop.png",
+    "bytes": 92343,
+    "sha256": "bb8471775d846adcf45d4fcfbf34e4c37de7284e94a47c9fb32c754e547726d0"
+  },
+  {
+    "path": "36/multiconstraint_input.json",
+    "bytes": 5928,
+    "sha256": "4ba06eede82bb7fc0f08b3d8bf0647c9d33f358f70e55af1debd235a754cb061"
+  },
+  {
+    "path": "36/question_maps.npz",
+    "bytes": 10719,
+    "sha256": "6eb045f721b8ef12b2958a0b44126a5d13632953282465367c96977536fc1032"
+  },
+  {
+    "path": "36/region22_crop.png",
+    "bytes": 89377,
+    "sha256": "4e663b98647ca6b20d86bce8514bba9c25e3fb726614a6c11a5f577c49503e0f"
+  },
+  {
+    "path": "36/region22_input.json",
+    "bytes": 5928,
+    "sha256": "4ba06eede82bb7fc0f08b3d8bf0647c9d33f358f70e55af1debd235a754cb061"
+  },
+  {
+    "path": "36/region7_crop.png",
+    "bytes": 91945,
+    "sha256": "d921036fbeb83c5c969d6c4051097eb29cf000109b909c3cb300ccdb34e71ba1"
+  },
+  {
+    "path": "36/region7_input.json",
+    "bytes": 5928,
+    "sha256": "4ba06eede82bb7fc0f08b3d8bf0647c9d33f358f70e55af1debd235a754cb061"
+  },
+  {
+    "path": "36/stable22_crop.png",
+    "bytes": 89377,
+    "sha256": "4e663b98647ca6b20d86bce8514bba9c25e3fb726614a6c11a5f577c49503e0f"
+  },
+  {
+    "path": "36/stable22_input.json",
+    "bytes": 5928,
+    "sha256": "4ba06eede82bb7fc0f08b3d8bf0647c9d33f358f70e55af1debd235a754cb061"
+  },
+  {
+    "path": "37/attention.npy",
+    "bytes": 2528,
+    "sha256": "42d2beda7ed91da52518b6c02a3a0390a66e8bd7840a4f171de95fbe4c777d69"
+  },
+  {
+    "path": "37/budget_direct_input.json",
+    "bytes": 5659,
+    "sha256": "b8537b8199f5924fa73a9edbd46ebca907ab4de5e5f3f6652c18333ed6177b23"
+  },
+  {
+    "path": "37/cache_fixed_crop.png",
+    "bytes": 36761,
+    "sha256": "7a6761a7ac83b769d1d4c1c90f5f28ba19d715bee39c0e26a7b5cac9fd0728e2"
+  },
+  {
+    "path": "37/cache_fixed_input.json",
+    "bytes": 5624,
+    "sha256": "888f57d43a2ade8219f29e663b81483be59b712e1bd54da30c42e93d60ed93d6"
+  },
+  {
+    "path": "37/general_maps.npz",
+    "bytes": 10333,
+    "sha256": "c70c84ffb72203d62798176c73cec845b9bdfd6d5bf6cf0db83ac94d24001973"
+  },
+  {
+    "path": "37/multiconstraint_crop.png",
+    "bytes": 36705,
+    "sha256": "102bd00709f66d14af38686d98314260712ff8a9df3e7b62aa2d4316b20bf70e"
+  },
+  {
+    "path": "37/multiconstraint_input.json",
+    "bytes": 5624,
+    "sha256": "888f57d43a2ade8219f29e663b81483be59b712e1bd54da30c42e93d60ed93d6"
+  },
+  {
+    "path": "37/question_maps.npz",
+    "bytes": 10170,
+    "sha256": "42ae59b373ef7e4230983cfefbd96e5e3fcd5bcaf3d89394c4accca9f8b32e14"
+  },
+  {
+    "path": "37/region22_crop.png",
+    "bytes": 36705,
+    "sha256": "102bd00709f66d14af38686d98314260712ff8a9df3e7b62aa2d4316b20bf70e"
+  },
+  {
+    "path": "37/region22_input.json",
+    "bytes": 5624,
+    "sha256": "888f57d43a2ade8219f29e663b81483be59b712e1bd54da30c42e93d60ed93d6"
+  },
+  {
+    "path": "37/region7_crop.png",
+    "bytes": 36705,
+    "sha256": "102bd00709f66d14af38686d98314260712ff8a9df3e7b62aa2d4316b20bf70e"
+  },
+  {
+    "path": "37/region7_input.json",
+    "bytes": 5624,
+    "sha256": "888f57d43a2ade8219f29e663b81483be59b712e1bd54da30c42e93d60ed93d6"
+  },
+  {
+    "path": "37/stable22_crop.png",
+    "bytes": 36705,
+    "sha256": "102bd00709f66d14af38686d98314260712ff8a9df3e7b62aa2d4316b20bf70e"
+  },
+  {
+    "path": "37/stable22_input.json",
+    "bytes": 5624,
+    "sha256": "888f57d43a2ade8219f29e663b81483be59b712e1bd54da30c42e93d60ed93d6"
+  },
+  {
+    "path": "38/attention.npy",
+    "bytes": 2528,
+    "sha256": "293aeaf3608b3f4438e3d89a88b58bc5676f5e8c937314015b53d232fe7913cc"
+  },
+  {
+    "path": "38/budget_direct_input.json",
+    "bytes": 5657,
+    "sha256": "e2cc5eccb5859ff12463b61631025498cc2c5ca0f262981e3b963f3883b922bc"
+  },
+  {
+    "path": "38/cache_fixed_crop.png",
+    "bytes": 73626,
+    "sha256": "4f5136f3d3f9c24a95fdc131ee0a127b097db71e2bad8eefd0943c512bd89976"
+  },
+  {
+    "path": "38/cache_fixed_input.json",
+    "bytes": 5622,
+    "sha256": "a69c06c64c54d1b94ed32108ccf735d0a8e92a9c8f89c96975d133cfb95fcf8f"
+  },
+  {
+    "path": "38/general_maps.npz",
+    "bytes": 10329,
+    "sha256": "bd704dbaf0b51a3c0b1e35b9b4d073bfd8d17f2ed307e0571b4c28bbc937f7ab"
+  },
+  {
+    "path": "38/multiconstraint_crop.png",
+    "bytes": 73225,
+    "sha256": "b5074661738a07976d1e2da4611bc348be0ffc0520d21a429723209bb039283c"
+  },
+  {
+    "path": "38/multiconstraint_input.json",
+    "bytes": 5622,
+    "sha256": "a69c06c64c54d1b94ed32108ccf735d0a8e92a9c8f89c96975d133cfb95fcf8f"
+  },
+  {
+    "path": "38/question_maps.npz",
+    "bytes": 10173,
+    "sha256": "ab325582ecf5c2d9880831a055b551cd39b80b539aa03f0fcfc46ebabc361cae"
+  },
+  {
+    "path": "38/region22_crop.png",
+    "bytes": 73225,
+    "sha256": "b5074661738a07976d1e2da4611bc348be0ffc0520d21a429723209bb039283c"
+  },
+  {
+    "path": "38/region22_input.json",
+    "bytes": 5622,
+    "sha256": "a69c06c64c54d1b94ed32108ccf735d0a8e92a9c8f89c96975d133cfb95fcf8f"
+  },
+  {
+    "path": "38/region7_crop.png",
+    "bytes": 73225,
+    "sha256": "b5074661738a07976d1e2da4611bc348be0ffc0520d21a429723209bb039283c"
+  },
+  {
+    "path": "38/region7_input.json",
+    "bytes": 5622,
+    "sha256": "a69c06c64c54d1b94ed32108ccf735d0a8e92a9c8f89c96975d133cfb95fcf8f"
+  },
+  {
+    "path": "38/stable22_crop.png",
+    "bytes": 73225,
+    "sha256": "b5074661738a07976d1e2da4611bc348be0ffc0520d21a429723209bb039283c"
+  },
+  {
+    "path": "38/stable22_input.json",
+    "bytes": 5622,
+    "sha256": "a69c06c64c54d1b94ed32108ccf735d0a8e92a9c8f89c96975d133cfb95fcf8f"
+  },
+  {
+    "path": "39/attention.npy",
+    "bytes": 2564,
+    "sha256": "9d222fc52d7433fa1bd73ee8a2f3ec1385c9373ea7794eeaf45091b97b1d8a92"
+  },
+  {
+    "path": "39/budget_direct_input.json",
+    "bytes": 5737,
+    "sha256": "6af7115cb1de5bd1fc38414c722d0c5c47f1f400ef2152e5c74a368ac2ac533d"
+  },
+  {
+    "path": "39/cache_fixed_crop.png",
+    "bytes": 65888,
+    "sha256": "915d670319fc779a747af6953f17dcf1bf8a9ad7b7510fbc7db7cf8613f781a4"
+  },
+  {
+    "path": "39/cache_fixed_input.json",
+    "bytes": 5694,
+    "sha256": "abe2934835e57dffdbe54cf56d00c26d4600533d7a793cf6728ce069253307fd"
+  },
+  {
+    "path": "39/general_maps.npz",
+    "bytes": 10307,
+    "sha256": "a794b3ba50392217c907e337607b30245b4f8b830f43461d79f3361e5e6d44c8"
+  },
+  {
+    "path": "39/multiconstraint_crop.png",
+    "bytes": 68692,
+    "sha256": "2825dadb6e967ec66571eb349f89954d37ea29e32e68de5dfb43325d97d5e289"
+  },
+  {
+    "path": "39/multiconstraint_input.json",
+    "bytes": 5694,
+    "sha256": "abe2934835e57dffdbe54cf56d00c26d4600533d7a793cf6728ce069253307fd"
+  },
+  {
+    "path": "39/question_maps.npz",
+    "bytes": 10460,
+    "sha256": "8ed4df98453e84935b0bb29db67d1bbabab930a32671c4f0754a32c5a04320d6"
+  },
+  {
+    "path": "39/region22_crop.png",
+    "bytes": 67261,
+    "sha256": "5d83cd31bc2cc16f7d6a210da110437cff67f3b54e7cb9bee2eb77cd58b3ce8a"
+  },
+  {
+    "path": "39/region22_input.json",
+    "bytes": 5694,
+    "sha256": "abe2934835e57dffdbe54cf56d00c26d4600533d7a793cf6728ce069253307fd"
+  },
+  {
+    "path": "39/region7_crop.png",
+    "bytes": 67354,
+    "sha256": "fb71ce4519d5ad7d2bdcb6bf2ab85fc362636aa469107efe5d20e16d544a312f"
+  },
+  {
+    "path": "39/region7_input.json",
+    "bytes": 5694,
+    "sha256": "abe2934835e57dffdbe54cf56d00c26d4600533d7a793cf6728ce069253307fd"
+  },
+  {
+    "path": "39/stable22_crop.png",
+    "bytes": 67261,
+    "sha256": "5d83cd31bc2cc16f7d6a210da110437cff67f3b54e7cb9bee2eb77cd58b3ce8a"
+  },
+  {
+    "path": "39/stable22_input.json",
+    "bytes": 5694,
+    "sha256": "abe2934835e57dffdbe54cf56d00c26d4600533d7a793cf6728ce069253307fd"
+  },
+  {
+    "path": "4/attention.npy",
+    "bytes": 2688,
+    "sha256": "c18b8ac924a2275b58501ae6072519f5ba196840721123aac8d37bf80a0b2ec5"
+  },
+  {
+    "path": "4/budget_direct_input.json",
+    "bytes": 5984,
+    "sha256": "44ecf100be3f1757fe02385e0786031610de3482ebf09a063fc59b8b8b0a0e85"
+  },
+  {
+    "path": "4/cache_fixed_crop.png",
+    "bytes": 94848,
+    "sha256": "2b0426a64cdbc59f2b2026be8165f7f443da2f2025a572b6d6e9b5e08b8fb7ee"
+  },
+  {
+    "path": "4/cache_fixed_input.json",
+    "bytes": 5933,
+    "sha256": "582bd0ff35242c55879fbc701aa41e91b3214dddb3dd1215669a383333a2c7bc"
+  },
+  {
+    "path": "4/general_maps.npz",
+    "bytes": 10820,
+    "sha256": "865d71036e3aeed853ff34bd2d134796242bd3353f89278869a93bc774671aeb"
+  },
+  {
+    "path": "4/multiconstraint_crop.png",
+    "bytes": 94694,
+    "sha256": "1fda946a9575668c76bb04debe929a38030e677d91276441b67bdd83f909260b"
+  },
+  {
+    "path": "4/multiconstraint_input.json",
+    "bytes": 5933,
+    "sha256": "582bd0ff35242c55879fbc701aa41e91b3214dddb3dd1215669a383333a2c7bc"
+  },
+  {
+    "path": "4/question_maps.npz",
+    "bytes": 10690,
+    "sha256": "b1035fd921911f9814ea9070467e505de094dd516c0ddb331ef361a88a615eef"
+  },
+  {
+    "path": "4/region22_crop.png",
+    "bytes": 94694,
+    "sha256": "1fda946a9575668c76bb04debe929a38030e677d91276441b67bdd83f909260b"
+  },
+  {
+    "path": "4/region22_input.json",
+    "bytes": 5933,
+    "sha256": "582bd0ff35242c55879fbc701aa41e91b3214dddb3dd1215669a383333a2c7bc"
+  },
+  {
+    "path": "4/region7_crop.png",
+    "bytes": 94694,
+    "sha256": "1fda946a9575668c76bb04debe929a38030e677d91276441b67bdd83f909260b"
+  },
+  {
+    "path": "4/region7_input.json",
+    "bytes": 5933,
+    "sha256": "582bd0ff35242c55879fbc701aa41e91b3214dddb3dd1215669a383333a2c7bc"
+  },
+  {
+    "path": "4/stable22_crop.png",
+    "bytes": 94694,
+    "sha256": "1fda946a9575668c76bb04debe929a38030e677d91276441b67bdd83f909260b"
+  },
+  {
+    "path": "4/stable22_input.json",
+    "bytes": 5933,
+    "sha256": "582bd0ff35242c55879fbc701aa41e91b3214dddb3dd1215669a383333a2c7bc"
+  },
+  {
+    "path": "40/attention.npy",
+    "bytes": 2688,
+    "sha256": "e9386001e2bdb310a3aa71251f797b7f9564c61813701c596d615d9da228096f"
+  },
+  {
+    "path": "40/budget_direct_input.json",
+    "bytes": 5980,
+    "sha256": "c5c36f488e1ccbea8980c35a2c51be80defe2b2355c8352f5b7fbca1912d18d7"
+  },
+  {
+    "path": "40/cache_fixed_crop.png",
+    "bytes": 78437,
+    "sha256": "1be92d3acb2ff6f8439c6f776e624361f17248a155decdfb20149929b539c9b4"
+  },
+  {
+    "path": "40/cache_fixed_input.json",
+    "bytes": 5929,
+    "sha256": "bced2a54f6eaac996305227ec00c493cd3dd678a44363be1524dcbb1bbc60f7f"
+  },
+  {
+    "path": "40/general_maps.npz",
+    "bytes": 10788,
+    "sha256": "5d35ea29b099a23af5881a9383e580ab387ae2f30d2007e4f69df26124124b9a"
+  },
+  {
+    "path": "40/multiconstraint_crop.png",
+    "bytes": 78437,
+    "sha256": "1be92d3acb2ff6f8439c6f776e624361f17248a155decdfb20149929b539c9b4"
+  },
+  {
+    "path": "40/multiconstraint_input.json",
+    "bytes": 5929,
+    "sha256": "bced2a54f6eaac996305227ec00c493cd3dd678a44363be1524dcbb1bbc60f7f"
+  },
+  {
+    "path": "40/question_maps.npz",
+    "bytes": 10819,
+    "sha256": "2201b2f8197a3064f136142f2ebd315ddc97a364fa8e4cc5e3e20c3df051b92c"
+  },
+  {
+    "path": "40/region22_crop.png",
+    "bytes": 71494,
+    "sha256": "7f329b9675a58a977fc4b09b2964418e981cd69b7794007ff1b842bf5fe5a937"
+  },
+  {
+    "path": "40/region22_input.json",
+    "bytes": 5929,
+    "sha256": "bced2a54f6eaac996305227ec00c493cd3dd678a44363be1524dcbb1bbc60f7f"
+  },
+  {
+    "path": "40/region7_crop.png",
+    "bytes": 78437,
+    "sha256": "1be92d3acb2ff6f8439c6f776e624361f17248a155decdfb20149929b539c9b4"
+  },
+  {
+    "path": "40/region7_input.json",
+    "bytes": 5929,
+    "sha256": "bced2a54f6eaac996305227ec00c493cd3dd678a44363be1524dcbb1bbc60f7f"
+  },
+  {
+    "path": "40/stable22_crop.png",
+    "bytes": 66513,
+    "sha256": "1f5c33acf6a51a8c3493ed47b5265156739bddc944ea97a5bd131f76100a72e3"
+  },
+  {
+    "path": "40/stable22_input.json",
+    "bytes": 5929,
+    "sha256": "bced2a54f6eaac996305227ec00c493cd3dd678a44363be1524dcbb1bbc60f7f"
+  },
+  {
+    "path": "41/attention.npy",
+    "bytes": 2712,
+    "sha256": "cf4fa91b636118ed1bc906b9215f126fbab53683dadd098808fc70f9c73b4ab5"
+  },
+  {
+    "path": "41/budget_direct_input.json",
+    "bytes": 6056,
+    "sha256": "4723b8b6e11724e77cd88f47c64f46e1c547ec9b44e01df9ae02508dfc89a769"
+  },
+  {
+    "path": "41/cache_fixed_crop.png",
+    "bytes": 99337,
+    "sha256": "bbd4a98a52f5eebc18c4122502c962c913cc194e59a5ed077f0e7388a1ecb5f4"
+  },
+  {
+    "path": "41/cache_fixed_input.json",
+    "bytes": 6005,
+    "sha256": "f9963e59fdebd91228f3cb631a53bd3dca50dbf8806de92014740e96cb74f7e0"
+  },
+  {
+    "path": "41/general_maps.npz",
+    "bytes": 10840,
+    "sha256": "4aefd7e502f61f29f12865cb54ca68167e0c550317fe09b9f4d9859ea8976f73"
+  },
+  {
+    "path": "41/multiconstraint_crop.png",
+    "bytes": 98949,
+    "sha256": "d0223a77943e752601562ef35de363f35577598173710bbf132b0a0e8bb8fea8"
+  },
+  {
+    "path": "41/multiconstraint_input.json",
+    "bytes": 6005,
+    "sha256": "f9963e59fdebd91228f3cb631a53bd3dca50dbf8806de92014740e96cb74f7e0"
+  },
+  {
+    "path": "41/question_maps.npz",
+    "bytes": 10735,
+    "sha256": "7c5f8964692c6b7ecba8fa88728ea35f6b67102b76de4c06588d5a55b0d845e8"
+  },
+  {
+    "path": "41/region22_crop.png",
+    "bytes": 98931,
+    "sha256": "10a68b8078eeb68dc53d624e45f373cceb3d3bc33983f9cb098246d749e571b5"
+  },
+  {
+    "path": "41/region22_input.json",
+    "bytes": 6005,
+    "sha256": "f9963e59fdebd91228f3cb631a53bd3dca50dbf8806de92014740e96cb74f7e0"
+  },
+  {
+    "path": "41/region7_crop.png",
+    "bytes": 98730,
+    "sha256": "a5e022d72b159d12e238a4e6d4fee75e48b090618d22546bd9223e4587762695"
+  },
+  {
+    "path": "41/region7_input.json",
+    "bytes": 6005,
+    "sha256": "f9963e59fdebd91228f3cb631a53bd3dca50dbf8806de92014740e96cb74f7e0"
+  },
+  {
+    "path": "41/stable22_crop.png",
+    "bytes": 98949,
+    "sha256": "d0223a77943e752601562ef35de363f35577598173710bbf132b0a0e8bb8fea8"
+  },
+  {
+    "path": "41/stable22_input.json",
+    "bytes": 6005,
+    "sha256": "f9963e59fdebd91228f3cb631a53bd3dca50dbf8806de92014740e96cb74f7e0"
+  },
+  {
+    "path": "42/attention.npy",
+    "bytes": 2564,
+    "sha256": "1848d8b681e776814e8b2aa1c05487c4f787cd217463f2b067d788fa52be2ad5"
+  },
+  {
+    "path": "42/budget_direct_input.json",
+    "bytes": 5734,
+    "sha256": "1963c6396bc4d495ad3e3b0f15efad00541c362eb43495f12953b401c105adfa"
+  },
+  {
+    "path": "42/cache_fixed_crop.png",
+    "bytes": 57538,
+    "sha256": "8c47c47661064ec52c70d6b777d7e1c813e6249285979bad39015df5e6279902"
+  },
+  {
+    "path": "42/cache_fixed_input.json",
+    "bytes": 5691,
+    "sha256": "ef4448c6f6a818c9d3a0c843aa71fc425e343ddbf0f9306bd02d0ecfe35c5805"
+  },
+  {
+    "path": "42/general_maps.npz",
+    "bytes": 10330,
+    "sha256": "73f8491c1bc8e40cc00d2c39f2560caa8a88b1bc27c0135e47cd4c5e4b8463b4"
+  },
+  {
+    "path": "42/multiconstraint_crop.png",
+    "bytes": 58644,
+    "sha256": "d0cdb60350d94f800891875ff334e94410b73cdc434ead36aff05c4a9d101918"
+  },
+  {
+    "path": "42/multiconstraint_input.json",
+    "bytes": 5691,
+    "sha256": "ef4448c6f6a818c9d3a0c843aa71fc425e343ddbf0f9306bd02d0ecfe35c5805"
+  },
+  {
+    "path": "42/question_maps.npz",
+    "bytes": 10177,
+    "sha256": "7ebcc66cc5d73df6137b5ff4cb34bfc57b189c4386cc0a07f1b732d0abbefcb0"
+  },
+  {
+    "path": "42/region22_crop.png",
+    "bytes": 57538,
+    "sha256": "8c47c47661064ec52c70d6b777d7e1c813e6249285979bad39015df5e6279902"
+  },
+  {
+    "path": "42/region22_input.json",
+    "bytes": 5691,
+    "sha256": "ef4448c6f6a818c9d3a0c843aa71fc425e343ddbf0f9306bd02d0ecfe35c5805"
+  },
+  {
+    "path": "42/region7_crop.png",
+    "bytes": 57538,
+    "sha256": "8c47c47661064ec52c70d6b777d7e1c813e6249285979bad39015df5e6279902"
+  },
+  {
+    "path": "42/region7_input.json",
+    "bytes": 5691,
+    "sha256": "ef4448c6f6a818c9d3a0c843aa71fc425e343ddbf0f9306bd02d0ecfe35c5805"
+  },
+  {
+    "path": "42/stable22_crop.png",
+    "bytes": 57538,
+    "sha256": "8c47c47661064ec52c70d6b777d7e1c813e6249285979bad39015df5e6279902"
+  },
+  {
+    "path": "42/stable22_input.json",
+    "bytes": 5691,
+    "sha256": "ef4448c6f6a818c9d3a0c843aa71fc425e343ddbf0f9306bd02d0ecfe35c5805"
+  },
+  {
+    "path": "43/attention.npy",
+    "bytes": 2564,
+    "sha256": "ff6909bdf0fe361afb0499fd10268478b4c146198c817b903c23757f491e2e5d"
+  },
+  {
+    "path": "43/budget_direct_input.json",
+    "bytes": 5762,
+    "sha256": "b8a6a1ea0a76e079d9814e654ed58914faf9e07a45916fbbe2f94d887ae92c76"
+  },
+  {
+    "path": "43/cache_fixed_crop.png",
+    "bytes": 67836,
+    "sha256": "2d7e7d1a64f847d1798ea6a8d4f86bbe0cf064045f8ccb6cd5d29bf46223764a"
+  },
+  {
+    "path": "43/cache_fixed_input.json",
+    "bytes": 5719,
+    "sha256": "261418786f9347e69cd075e39f713fe8c834e2c1db594aaf765ca51b5e991e42"
+  },
+  {
+    "path": "43/general_maps.npz",
+    "bytes": 10309,
+    "sha256": "b6bf1bcdb7964c6884905be53318e918c4e59e36c71893445834a6e2c0d63781"
+  },
+  {
+    "path": "43/multiconstraint_crop.png",
+    "bytes": 67836,
+    "sha256": "2d7e7d1a64f847d1798ea6a8d4f86bbe0cf064045f8ccb6cd5d29bf46223764a"
+  },
+  {
+    "path": "43/multiconstraint_input.json",
+    "bytes": 5719,
+    "sha256": "261418786f9347e69cd075e39f713fe8c834e2c1db594aaf765ca51b5e991e42"
+  },
+  {
+    "path": "43/question_maps.npz",
+    "bytes": 10216,
+    "sha256": "43f6e2e1937ee3e057ec3c4e63bded96a8de4bb7944ede0e0e69f187e53b667a"
+  },
+  {
+    "path": "43/region22_crop.png",
+    "bytes": 67836,
+    "sha256": "2d7e7d1a64f847d1798ea6a8d4f86bbe0cf064045f8ccb6cd5d29bf46223764a"
+  },
+  {
+    "path": "43/region22_input.json",
+    "bytes": 5719,
+    "sha256": "261418786f9347e69cd075e39f713fe8c834e2c1db594aaf765ca51b5e991e42"
+  },
+  {
+    "path": "43/region7_crop.png",
+    "bytes": 67836,
+    "sha256": "2d7e7d1a64f847d1798ea6a8d4f86bbe0cf064045f8ccb6cd5d29bf46223764a"
+  },
+  {
+    "path": "43/region7_input.json",
+    "bytes": 5719,
+    "sha256": "261418786f9347e69cd075e39f713fe8c834e2c1db594aaf765ca51b5e991e42"
+  },
+  {
+    "path": "43/stable22_crop.png",
+    "bytes": 67723,
+    "sha256": "84e9cda838859474d0d4b11480138dcc7335a2a61082611d33bdfb1f1ddf4815"
+  },
+  {
+    "path": "43/stable22_input.json",
+    "bytes": 5719,
+    "sha256": "261418786f9347e69cd075e39f713fe8c834e2c1db594aaf765ca51b5e991e42"
+  },
+  {
+    "path": "44/attention.npy",
+    "bytes": 2564,
+    "sha256": "e2dc33bf2a0caaed1f262001f35449cfe31bf85983a9fdcc2432a34b167a0e0b"
+  },
+  {
+    "path": "44/budget_direct_input.json",
+    "bytes": 5739,
+    "sha256": "8f49138952865c65ae6dcc4ccb08c4285c9537b2977f9d3e6f2d4fcf0074b219"
+  },
+  {
+    "path": "44/cache_fixed_crop.png",
+    "bytes": 83740,
+    "sha256": "bb9f65901db4befdfeee916b91628b81e6e2a2d114e707259deaba421f3d21d5"
+  },
+  {
+    "path": "44/cache_fixed_input.json",
+    "bytes": 5696,
+    "sha256": "633e5394f5d6c6dc0ca2dbb650507714aed4920bb8385c75bdc8a3e9b1e3bb08"
+  },
+  {
+    "path": "44/general_maps.npz",
+    "bytes": 10360,
+    "sha256": "f02edb7ac5cc67b14af19d0fc10830a59720aa048338b08f11fb00e43fe04c5d"
+  },
+  {
+    "path": "44/multiconstraint_crop.png",
+    "bytes": 88612,
+    "sha256": "ae85d6148c2f5f0421e2a621374f12e2af90ba08f9c4f3645fa581e672c373a0"
+  },
+  {
+    "path": "44/multiconstraint_input.json",
+    "bytes": 5696,
+    "sha256": "633e5394f5d6c6dc0ca2dbb650507714aed4920bb8385c75bdc8a3e9b1e3bb08"
+  },
+  {
+    "path": "44/question_maps.npz",
+    "bytes": 10429,
+    "sha256": "6ea93b96d5cf3957b1794ff5c4da1ef52ee7f08db78b9aeea3edb3de9680c2c4"
+  },
+  {
+    "path": "44/region22_crop.png",
+    "bytes": 89564,
+    "sha256": "0f973baf1118cbdcf7170675c785d087d254b17abd3ceefe05e63025505545d4"
+  },
+  {
+    "path": "44/region22_input.json",
+    "bytes": 5696,
+    "sha256": "633e5394f5d6c6dc0ca2dbb650507714aed4920bb8385c75bdc8a3e9b1e3bb08"
+  },
+  {
+    "path": "44/region7_crop.png",
+    "bytes": 85668,
+    "sha256": "20dcdf3d1b646f2d818a01976abc9a1982f0a6c50b83d178135e8b30b4e35585"
+  },
+  {
+    "path": "44/region7_input.json",
+    "bytes": 5696,
+    "sha256": "633e5394f5d6c6dc0ca2dbb650507714aed4920bb8385c75bdc8a3e9b1e3bb08"
+  },
+  {
+    "path": "44/stable22_crop.png",
+    "bytes": 89564,
+    "sha256": "0f973baf1118cbdcf7170675c785d087d254b17abd3ceefe05e63025505545d4"
+  },
+  {
+    "path": "44/stable22_input.json",
+    "bytes": 5696,
+    "sha256": "633e5394f5d6c6dc0ca2dbb650507714aed4920bb8385c75bdc8a3e9b1e3bb08"
+  },
+  {
+    "path": "45/attention.npy",
+    "bytes": 2528,
+    "sha256": "d382d81f130e36d6cb211e0cb97fa14459c2889edcf2799dd18385544c354006"
+  },
+  {
+    "path": "45/budget_direct_input.json",
+    "bytes": 5648,
+    "sha256": "1c0af747bb03ecace494e4d05382796f1d81296105f6ea14fd7e59f06ce00faa"
+  },
+  {
+    "path": "45/cache_fixed_crop.png",
+    "bytes": 115534,
+    "sha256": "8cf33d68fad3b926844e334aea4431c4e66df8d9ae4b60839d19269a164b0c65"
+  },
+  {
+    "path": "45/cache_fixed_input.json",
+    "bytes": 5613,
+    "sha256": "726a5526b2e400360ae5162ebcb307a8ac65fc9e6542706db240ea2ba217438f"
+  },
+  {
+    "path": "45/general_maps.npz",
+    "bytes": 10304,
+    "sha256": "d84bfe842be91a0ad3a1fe79dcbb2e1ef2a845eba27f12d607d78718b5074258"
+  },
+  {
+    "path": "45/multiconstraint_crop.png",
+    "bytes": 113797,
+    "sha256": "3ab639dd7375013ca1453af5110c39219c7b4ef304e52c885a6549ac42dd7a1b"
+  },
+  {
+    "path": "45/multiconstraint_input.json",
+    "bytes": 5613,
+    "sha256": "726a5526b2e400360ae5162ebcb307a8ac65fc9e6542706db240ea2ba217438f"
+  },
+  {
+    "path": "45/question_maps.npz",
+    "bytes": 10338,
+    "sha256": "55d8c46cc0002a42fe416414e571b1a139356a85d6522e2367db12d4e0996767"
+  },
+  {
+    "path": "45/region22_crop.png",
+    "bytes": 113797,
+    "sha256": "3ab639dd7375013ca1453af5110c39219c7b4ef304e52c885a6549ac42dd7a1b"
+  },
+  {
+    "path": "45/region22_input.json",
+    "bytes": 5613,
+    "sha256": "726a5526b2e400360ae5162ebcb307a8ac65fc9e6542706db240ea2ba217438f"
+  },
+  {
+    "path": "45/region7_crop.png",
+    "bytes": 113797,
+    "sha256": "3ab639dd7375013ca1453af5110c39219c7b4ef304e52c885a6549ac42dd7a1b"
+  },
+  {
+    "path": "45/region7_input.json",
+    "bytes": 5613,
+    "sha256": "726a5526b2e400360ae5162ebcb307a8ac65fc9e6542706db240ea2ba217438f"
+  },
+  {
+    "path": "45/stable22_crop.png",
+    "bytes": 113797,
+    "sha256": "3ab639dd7375013ca1453af5110c39219c7b4ef304e52c885a6549ac42dd7a1b"
+  },
+  {
+    "path": "45/stable22_input.json",
+    "bytes": 5613,
+    "sha256": "726a5526b2e400360ae5162ebcb307a8ac65fc9e6542706db240ea2ba217438f"
+  },
+  {
+    "path": "46/attention.npy",
+    "bytes": 2528,
+    "sha256": "1bd2245c2e912873d7578de27183b56be47ae4797b08f4915524e2b16939b741"
+  },
+  {
+    "path": "46/budget_direct_input.json",
+    "bytes": 5655,
+    "sha256": "a5a589e09bcf613d923bd17533d80fc41f7853504a7e03ecc4e6a35d03537248"
+  },
+  {
+    "path": "46/cache_fixed_crop.png",
+    "bytes": 113977,
+    "sha256": "c642b58a09bca8f3df3a3a8e40e5da3cff02d3b0e856f8cbab60fddb77e83cc4"
+  },
+  {
+    "path": "46/cache_fixed_input.json",
+    "bytes": 5620,
+    "sha256": "7015ac59d840ae9b3829ef895450d88b0cf70bf20ee598daac7a555aff66dfd5"
+  },
+  {
+    "path": "46/general_maps.npz",
+    "bytes": 10332,
+    "sha256": "6607d8df2cf5cb19bb6233be037c5fb94499678590a86fcc6c2341f295284ee9"
+  },
+  {
+    "path": "46/multiconstraint_crop.png",
+    "bytes": 115170,
+    "sha256": "dc5632129dd10ae67bd29f8ae2d4f0f60d7dceaac642ef4fb374359c526a0e2b"
+  },
+  {
+    "path": "46/multiconstraint_input.json",
+    "bytes": 5620,
+    "sha256": "7015ac59d840ae9b3829ef895450d88b0cf70bf20ee598daac7a555aff66dfd5"
+  },
+  {
+    "path": "46/question_maps.npz",
+    "bytes": 10244,
+    "sha256": "a314fd942b8cce0329a75fa280b0012f7833f386257e2c5e3a6d1ab8153611ca"
+  },
+  {
+    "path": "46/region22_crop.png",
+    "bytes": 113797,
+    "sha256": "3ab639dd7375013ca1453af5110c39219c7b4ef304e52c885a6549ac42dd7a1b"
+  },
+  {
+    "path": "46/region22_input.json",
+    "bytes": 5620,
+    "sha256": "7015ac59d840ae9b3829ef895450d88b0cf70bf20ee598daac7a555aff66dfd5"
+  },
+  {
+    "path": "46/region7_crop.png",
+    "bytes": 112059,
+    "sha256": "d056e245a7a44af22d6ebbb8a5610b6161f5d00dc3553cdee83faa60c19deac1"
+  },
+  {
+    "path": "46/region7_input.json",
+    "bytes": 5620,
+    "sha256": "7015ac59d840ae9b3829ef895450d88b0cf70bf20ee598daac7a555aff66dfd5"
+  },
+  {
+    "path": "46/stable22_crop.png",
+    "bytes": 115170,
+    "sha256": "dc5632129dd10ae67bd29f8ae2d4f0f60d7dceaac642ef4fb374359c526a0e2b"
+  },
+  {
+    "path": "46/stable22_input.json",
+    "bytes": 5620,
+    "sha256": "7015ac59d840ae9b3829ef895450d88b0cf70bf20ee598daac7a555aff66dfd5"
+  },
+  {
+    "path": "47/attention.npy",
+    "bytes": 2528,
+    "sha256": "2ce2a6a57817198f5573de8610fbf6063bc532a7815fa5113521086ee2c40360"
+  },
+  {
+    "path": "47/budget_direct_input.json",
+    "bytes": 5660,
+    "sha256": "78c78c4533ee1eb1d4add3177faf9e657b2d6015dd1a6aebe68c6739abcfc973"
+  },
+  {
+    "path": "47/cache_fixed_crop.png",
+    "bytes": 69881,
+    "sha256": "5274670ba98891178ebd10d41456efba1889c7bcd11da562238cf89dafa6b587"
+  },
+  {
+    "path": "47/cache_fixed_input.json",
+    "bytes": 5625,
+    "sha256": "6eee3c200b1b4258d9546697d075547b551c2cbfe2545bf7786e2db5a7b9bec2"
+  },
+  {
+    "path": "47/general_maps.npz",
+    "bytes": 10230,
+    "sha256": "b81a94870f31ae049146689f819628596d18aa051733263950e7609cb6188edd"
+  },
+  {
+    "path": "47/multiconstraint_crop.png",
+    "bytes": 74885,
+    "sha256": "065444e174e21e05d067b825272f1cfd45d25befdf0a4d8d1bceb6c38a803eb1"
+  },
+  {
+    "path": "47/multiconstraint_input.json",
+    "bytes": 5625,
+    "sha256": "6eee3c200b1b4258d9546697d075547b551c2cbfe2545bf7786e2db5a7b9bec2"
+  },
+  {
+    "path": "47/question_maps.npz",
+    "bytes": 10297,
+    "sha256": "699c8d5c30cf3945709c361087f525642da7802dd56f30af6feeeb05fb006896"
+  },
+  {
+    "path": "47/region22_crop.png",
+    "bytes": 74885,
+    "sha256": "065444e174e21e05d067b825272f1cfd45d25befdf0a4d8d1bceb6c38a803eb1"
+  },
+  {
+    "path": "47/region22_input.json",
+    "bytes": 5625,
+    "sha256": "6eee3c200b1b4258d9546697d075547b551c2cbfe2545bf7786e2db5a7b9bec2"
+  },
+  {
+    "path": "47/region7_crop.png",
+    "bytes": 74885,
+    "sha256": "065444e174e21e05d067b825272f1cfd45d25befdf0a4d8d1bceb6c38a803eb1"
+  },
+  {
+    "path": "47/region7_input.json",
+    "bytes": 5625,
+    "sha256": "6eee3c200b1b4258d9546697d075547b551c2cbfe2545bf7786e2db5a7b9bec2"
+  },
+  {
+    "path": "47/stable22_crop.png",
+    "bytes": 76524,
+    "sha256": "fcfaf7c8a0dbe16739a4d6f591e526903ad684c8e2aaa8777c7ee9890938f1e5"
+  },
+  {
+    "path": "47/stable22_input.json",
+    "bytes": 5625,
+    "sha256": "6eee3c200b1b4258d9546697d075547b551c2cbfe2545bf7786e2db5a7b9bec2"
+  },
+  {
+    "path": "48/attention.npy",
+    "bytes": 2528,
+    "sha256": "fb6885fb881b72e688e7d1cc5ba2a0f7d24202b1c543348a028ae1f84838a877"
+  },
+  {
+    "path": "48/budget_direct_input.json",
+    "bytes": 5671,
+    "sha256": "c6017db3a3050bf34ac025ac6ac163985b19fb485c521447c1e2724f4968a2e5"
+  },
+  {
+    "path": "48/cache_fixed_crop.png",
+    "bytes": 68009,
+    "sha256": "719ccd5233192124691505f0ab061aaba6147df6f2e104ddf5699723f54cdcb5"
+  },
+  {
+    "path": "48/cache_fixed_input.json",
+    "bytes": 5636,
+    "sha256": "30a55159238d1dd379bc61cca2f9bafdfe00cfc4568e6617a90a2c382c92f075"
+  },
+  {
+    "path": "48/general_maps.npz",
+    "bytes": 10226,
+    "sha256": "65a92f2c5cdf0fa321994a4a4193cac196793c5ad88bc751e9246e4d0e0a5b94"
+  },
+  {
+    "path": "48/multiconstraint_crop.png",
+    "bytes": 74885,
+    "sha256": "065444e174e21e05d067b825272f1cfd45d25befdf0a4d8d1bceb6c38a803eb1"
+  },
+  {
+    "path": "48/multiconstraint_input.json",
+    "bytes": 5636,
+    "sha256": "30a55159238d1dd379bc61cca2f9bafdfe00cfc4568e6617a90a2c382c92f075"
+  },
+  {
+    "path": "48/question_maps.npz",
+    "bytes": 10273,
+    "sha256": "671c6c744106812baecd5cf36f0637af6d5f754ed1e2908f3b018e4249380931"
+  },
+  {
+    "path": "48/region22_crop.png",
+    "bytes": 74885,
+    "sha256": "065444e174e21e05d067b825272f1cfd45d25befdf0a4d8d1bceb6c38a803eb1"
+  },
+  {
+    "path": "48/region22_input.json",
+    "bytes": 5636,
+    "sha256": "30a55159238d1dd379bc61cca2f9bafdfe00cfc4568e6617a90a2c382c92f075"
+  },
+  {
+    "path": "48/region7_crop.png",
+    "bytes": 74885,
+    "sha256": "065444e174e21e05d067b825272f1cfd45d25befdf0a4d8d1bceb6c38a803eb1"
+  },
+  {
+    "path": "48/region7_input.json",
+    "bytes": 5636,
+    "sha256": "30a55159238d1dd379bc61cca2f9bafdfe00cfc4568e6617a90a2c382c92f075"
+  },
+  {
+    "path": "48/stable22_crop.png",
+    "bytes": 74885,
+    "sha256": "065444e174e21e05d067b825272f1cfd45d25befdf0a4d8d1bceb6c38a803eb1"
+  },
+  {
+    "path": "48/stable22_input.json",
+    "bytes": 5636,
+    "sha256": "30a55159238d1dd379bc61cca2f9bafdfe00cfc4568e6617a90a2c382c92f075"
+  },
+  {
+    "path": "49/attention.npy",
+    "bytes": 2688,
+    "sha256": "354fd114dc3b76d61086b826adb6924f8d798af0cb04ea51e63e97c15bc0bc04"
+  },
+  {
+    "path": "49/budget_direct_input.json",
+    "bytes": 5998,
+    "sha256": "f2901e194874500431ebd23afcf8f083472b81ceb495168d03d4c5ec73e0ed60"
+  },
+  {
+    "path": "49/cache_fixed_crop.png",
+    "bytes": 59374,
+    "sha256": "1f9434a075d767f6d9d08a0f371d4fd3da10f05d891f768db195e6a573cef8c2"
+  },
+  {
+    "path": "49/cache_fixed_input.json",
+    "bytes": 5947,
+    "sha256": "da62a139ff076b78a0b7c37fc40b698618a83dfe4750414415935e8bfd0f55f3"
+  },
+  {
+    "path": "49/general_maps.npz",
+    "bytes": 10780,
+    "sha256": "f3fe5c8cd14870c89c319d271612ed59a425b183d6d7438887c71043e7c71f2e"
+  },
+  {
+    "path": "49/multiconstraint_crop.png",
+    "bytes": 76675,
+    "sha256": "3a997e6d238c456e9936cb98dc96be03abacf9c9faf59aea69305215a021dddd"
+  },
+  {
+    "path": "49/multiconstraint_input.json",
+    "bytes": 5947,
+    "sha256": "da62a139ff076b78a0b7c37fc40b698618a83dfe4750414415935e8bfd0f55f3"
+  },
+  {
+    "path": "49/question_maps.npz",
+    "bytes": 10766,
+    "sha256": "35b2685c001190fdcf1bc08c29126db8987d6e59811e067a5435c808d469a84b"
+  },
+  {
+    "path": "49/region22_crop.png",
+    "bytes": 76675,
+    "sha256": "3a997e6d238c456e9936cb98dc96be03abacf9c9faf59aea69305215a021dddd"
+  },
+  {
+    "path": "49/region22_input.json",
+    "bytes": 5947,
+    "sha256": "da62a139ff076b78a0b7c37fc40b698618a83dfe4750414415935e8bfd0f55f3"
+  },
+  {
+    "path": "49/region7_crop.png",
+    "bytes": 76675,
+    "sha256": "3a997e6d238c456e9936cb98dc96be03abacf9c9faf59aea69305215a021dddd"
+  },
+  {
+    "path": "49/region7_input.json",
+    "bytes": 5947,
+    "sha256": "da62a139ff076b78a0b7c37fc40b698618a83dfe4750414415935e8bfd0f55f3"
+  },
+  {
+    "path": "49/stable22_crop.png",
+    "bytes": 76675,
+    "sha256": "3a997e6d238c456e9936cb98dc96be03abacf9c9faf59aea69305215a021dddd"
+  },
+  {
+    "path": "49/stable22_input.json",
+    "bytes": 5947,
+    "sha256": "da62a139ff076b78a0b7c37fc40b698618a83dfe4750414415935e8bfd0f55f3"
+  },
+  {
+    "path": "5/attention.npy",
+    "bytes": 2688,
+    "sha256": "ff4f1ff0eceb6d744cc96f232836208f966e7a66c6e884fa53ddd885b834183d"
+  },
+  {
+    "path": "5/budget_direct_input.json",
+    "bytes": 6018,
+    "sha256": "43e66d814057ed991deddda56c5e2104ba43609199b9c8992ccac19a4f2d838e"
+  },
+  {
+    "path": "5/cache_fixed_crop.png",
+    "bytes": 100732,
+    "sha256": "5ae508078d1ad6c1369dd6307c1e979058510f618765cdca733cce17c7296146"
+  },
+  {
+    "path": "5/cache_fixed_input.json",
+    "bytes": 5967,
+    "sha256": "06eb7ca95de7b757f007f121744a007bad6b0c5942fb9b4124fcd545462f62c5"
+  },
+  {
+    "path": "5/general_maps.npz",
+    "bytes": 10806,
+    "sha256": "964a211e5b8cdc581a9a2723d86dc59292c91d07f7cfdeecb1330c93a471e4ad"
+  },
+  {
+    "path": "5/multiconstraint_crop.png",
+    "bytes": 100732,
+    "sha256": "5ae508078d1ad6c1369dd6307c1e979058510f618765cdca733cce17c7296146"
+  },
+  {
+    "path": "5/multiconstraint_input.json",
+    "bytes": 5967,
+    "sha256": "06eb7ca95de7b757f007f121744a007bad6b0c5942fb9b4124fcd545462f62c5"
+  },
+  {
+    "path": "5/question_maps.npz",
+    "bytes": 10696,
+    "sha256": "d5ad68f86cf9cda2ca9a79a29ea757912026fbd704568d354d85068ca26ae5dd"
+  },
+  {
+    "path": "5/region22_crop.png",
+    "bytes": 100732,
+    "sha256": "5ae508078d1ad6c1369dd6307c1e979058510f618765cdca733cce17c7296146"
+  },
+  {
+    "path": "5/region22_input.json",
+    "bytes": 5967,
+    "sha256": "06eb7ca95de7b757f007f121744a007bad6b0c5942fb9b4124fcd545462f62c5"
+  },
+  {
+    "path": "5/region7_crop.png",
+    "bytes": 100732,
+    "sha256": "5ae508078d1ad6c1369dd6307c1e979058510f618765cdca733cce17c7296146"
+  },
+  {
+    "path": "5/region7_input.json",
+    "bytes": 5967,
+    "sha256": "06eb7ca95de7b757f007f121744a007bad6b0c5942fb9b4124fcd545462f62c5"
+  },
+  {
+    "path": "5/stable22_crop.png",
+    "bytes": 100732,
+    "sha256": "5ae508078d1ad6c1369dd6307c1e979058510f618765cdca733cce17c7296146"
+  },
+  {
+    "path": "5/stable22_input.json",
+    "bytes": 5967,
+    "sha256": "06eb7ca95de7b757f007f121744a007bad6b0c5942fb9b4124fcd545462f62c5"
+  },
+  {
+    "path": "50/attention.npy",
+    "bytes": 2564,
+    "sha256": "cb8d08e76bf7fe90c61813067b79b52abae8001e821c3db047b072bb2e0792ad"
+  },
+  {
+    "path": "50/budget_direct_input.json",
+    "bytes": 5760,
+    "sha256": "6ef975540f87ec60b49f693f1d2aff39b6bf122409c9cb2b0acfd7c80da66db6"
+  },
+  {
+    "path": "50/cache_fixed_crop.png",
+    "bytes": 74026,
+    "sha256": "acf5e38ad984c0e8a6029bec210ee949f8189e93994eae3a362216a1c0648f40"
+  },
+  {
+    "path": "50/cache_fixed_input.json",
+    "bytes": 5717,
+    "sha256": "ee91a61e83078021870566fa25b152efe56d31241390f47927a152e4a924ac03"
+  },
+  {
+    "path": "50/general_maps.npz",
+    "bytes": 10267,
+    "sha256": "c630c1e292ca37205caa48ddace4eb8766256ea1a282d8128b1c1d547dc18854"
+  },
+  {
+    "path": "50/multiconstraint_crop.png",
+    "bytes": 99017,
+    "sha256": "a774e0d18af1e41b248e41a72f1c3de420da269892b79712a48955d4f4438f85"
+  },
+  {
+    "path": "50/multiconstraint_input.json",
+    "bytes": 5717,
+    "sha256": "ee91a61e83078021870566fa25b152efe56d31241390f47927a152e4a924ac03"
+  },
+  {
+    "path": "50/question_maps.npz",
+    "bytes": 10218,
+    "sha256": "80fa14aa71b98ccff06c78b2c812fb74f618316bf6cc3f4d082ea5790891ee2e"
+  },
+  {
+    "path": "50/region22_crop.png",
+    "bytes": 101723,
+    "sha256": "d6da3c793ac9dab3a76486e37f7be0f93a669573ce799cfaf0880cba4ba8ed32"
+  },
+  {
+    "path": "50/region22_input.json",
+    "bytes": 5717,
+    "sha256": "ee91a61e83078021870566fa25b152efe56d31241390f47927a152e4a924ac03"
+  },
+  {
+    "path": "50/region7_crop.png",
+    "bytes": 99017,
+    "sha256": "a774e0d18af1e41b248e41a72f1c3de420da269892b79712a48955d4f4438f85"
+  },
+  {
+    "path": "50/region7_input.json",
+    "bytes": 5717,
+    "sha256": "ee91a61e83078021870566fa25b152efe56d31241390f47927a152e4a924ac03"
+  },
+  {
+    "path": "50/stable22_crop.png",
+    "bytes": 101723,
+    "sha256": "d6da3c793ac9dab3a76486e37f7be0f93a669573ce799cfaf0880cba4ba8ed32"
+  },
+  {
+    "path": "50/stable22_input.json",
+    "bytes": 5717,
+    "sha256": "ee91a61e83078021870566fa25b152efe56d31241390f47927a152e4a924ac03"
+  },
+  {
+    "path": "51/attention.npy",
+    "bytes": 2564,
+    "sha256": "701b9a9d3aef9c9b1e41347d2cef920409177ded86bfb854ff5b027591ab0a6e"
+  },
+  {
+    "path": "51/budget_direct_input.json",
+    "bytes": 5757,
+    "sha256": "dd1b068b05c1a6c30e47aabed9340d25def7216931482e4de7f799e41ecdd25d"
+  },
+  {
+    "path": "51/cache_fixed_crop.png",
+    "bytes": 74026,
+    "sha256": "acf5e38ad984c0e8a6029bec210ee949f8189e93994eae3a362216a1c0648f40"
+  },
+  {
+    "path": "51/cache_fixed_input.json",
+    "bytes": 5714,
+    "sha256": "43d4a3df146f4f9087fa0a54a352e0b9b49a8ef3a85d1da4638a76799940743f"
+  },
+  {
+    "path": "51/general_maps.npz",
+    "bytes": 10294,
+    "sha256": "4827304a748b74fd8b73ff158c89184eb38cd7e3829d038124239a3fa28d7788"
+  },
+  {
+    "path": "51/multiconstraint_crop.png",
+    "bytes": 69994,
+    "sha256": "95536b157bbeb0ee6a49b9be090064487ac94835aed600922457f8be84a6dea2"
+  },
+  {
+    "path": "51/multiconstraint_input.json",
+    "bytes": 5714,
+    "sha256": "43d4a3df146f4f9087fa0a54a352e0b9b49a8ef3a85d1da4638a76799940743f"
+  },
+  {
+    "path": "51/question_maps.npz",
+    "bytes": 10236,
+    "sha256": "cf893c2bc36b46c29fde0f5bbff51fd99f6d8cbe559333d8b115559acfd61bd6"
+  },
+  {
+    "path": "51/region22_crop.png",
+    "bytes": 70136,
+    "sha256": "b676d98407dba2e83510f7c26916a0684090380ae82ebd043a006e5ab5de575b"
+  },
+  {
+    "path": "51/region22_input.json",
+    "bytes": 5714,
+    "sha256": "43d4a3df146f4f9087fa0a54a352e0b9b49a8ef3a85d1da4638a76799940743f"
+  },
+  {
+    "path": "51/region7_crop.png",
+    "bytes": 69994,
+    "sha256": "95536b157bbeb0ee6a49b9be090064487ac94835aed600922457f8be84a6dea2"
+  },
+  {
+    "path": "51/region7_input.json",
+    "bytes": 5714,
+    "sha256": "43d4a3df146f4f9087fa0a54a352e0b9b49a8ef3a85d1da4638a76799940743f"
+  },
+  {
+    "path": "51/stable22_crop.png",
+    "bytes": 70136,
+    "sha256": "b676d98407dba2e83510f7c26916a0684090380ae82ebd043a006e5ab5de575b"
+  },
+  {
+    "path": "51/stable22_input.json",
+    "bytes": 5714,
+    "sha256": "43d4a3df146f4f9087fa0a54a352e0b9b49a8ef3a85d1da4638a76799940743f"
+  },
+  {
+    "path": "52/attention.npy",
+    "bytes": 2832,
+    "sha256": "328302298cf85c5057af1c1c646d0e6057509846f09dd93643466ae477b7cfd6"
+  },
+  {
+    "path": "52/budget_direct_input.json",
+    "bytes": 6104,
+    "sha256": "5bfa7fd141b9e51dcd22753e6baea57fa928c9becc3d2e60f23f94b0cf22b1ec"
+  },
+  {
+    "path": "52/cache_fixed_crop.png",
+    "bytes": 47362,
+    "sha256": "60956d289d4099d975e9dc93e8ba59261d8d23adb59fa966ef39138857cf800f"
+  },
+  {
+    "path": "52/cache_fixed_input.json",
+    "bytes": 6221,
+    "sha256": "1da12ddb377f161e46a5c8420bbbf09a6b238e75486827a3d7eff588aa153641"
+  },
+  {
+    "path": "52/general_maps.npz",
+    "bytes": 11264,
+    "sha256": "7f828ce5a00499b90777554ec95a2bccc5508d752435aaf0bee980f4980d71fc"
+  },
+  {
+    "path": "52/multiconstraint_crop.png",
+    "bytes": 46658,
+    "sha256": "200b706aa3871889439def46f9ac023753fd0eb7e044ffede59a6bf5414d714a"
+  },
+  {
+    "path": "52/multiconstraint_input.json",
+    "bytes": 6221,
+    "sha256": "1da12ddb377f161e46a5c8420bbbf09a6b238e75486827a3d7eff588aa153641"
+  },
+  {
+    "path": "52/question_maps.npz",
+    "bytes": 11179,
+    "sha256": "03c5197e83b22dd458f9934d2196da4054aaf4f1072d1e828f8872cc13b8a1e3"
+  },
+  {
+    "path": "52/region22_crop.png",
+    "bytes": 47498,
+    "sha256": "105ba57cf6f6f20f4de62e615b8b75acba3893b4bd6d23c7815a391260c15fd8"
+  },
+  {
+    "path": "52/region22_input.json",
+    "bytes": 6221,
+    "sha256": "1da12ddb377f161e46a5c8420bbbf09a6b238e75486827a3d7eff588aa153641"
+  },
+  {
+    "path": "52/region7_crop.png",
+    "bytes": 46658,
+    "sha256": "200b706aa3871889439def46f9ac023753fd0eb7e044ffede59a6bf5414d714a"
+  },
+  {
+    "path": "52/region7_input.json",
+    "bytes": 6221,
+    "sha256": "1da12ddb377f161e46a5c8420bbbf09a6b238e75486827a3d7eff588aa153641"
+  },
+  {
+    "path": "52/stable22_crop.png",
+    "bytes": 47498,
+    "sha256": "105ba57cf6f6f20f4de62e615b8b75acba3893b4bd6d23c7815a391260c15fd8"
+  },
+  {
+    "path": "52/stable22_input.json",
+    "bytes": 6221,
+    "sha256": "1da12ddb377f161e46a5c8420bbbf09a6b238e75486827a3d7eff588aa153641"
+  },
+  {
+    "path": "53/attention.npy",
+    "bytes": 2832,
+    "sha256": "22946730a0368b862b26e42c0973938b48168151a6d50eb2cb5a4182f3352ab8"
+  },
+  {
+    "path": "53/budget_direct_input.json",
+    "bytes": 6111,
+    "sha256": "85cda238ebe2bc2323ae822ee8e806958c9a3f98f8144b6417fc4640c971388d"
+  },
+  {
+    "path": "53/cache_fixed_crop.png",
+    "bytes": 56981,
+    "sha256": "60f883896a96b4c890ad79cfc2ad4a90bb07d6e85ed6751fede26b21553f54e5"
+  },
+  {
+    "path": "53/cache_fixed_input.json",
+    "bytes": 6228,
+    "sha256": "be0e050ee324f9296c9c3a797a7156aeabd51143486530ce778d7420f22044d0"
+  },
+  {
+    "path": "53/general_maps.npz",
+    "bytes": 11275,
+    "sha256": "bcdd1ab6eed2b025826882308c4eaa109690f579bd28743ad974fe881adc1bdb"
+  },
+  {
+    "path": "53/multiconstraint_crop.png",
+    "bytes": 63392,
+    "sha256": "b1d3ebe0b829e4e1c5100335ded874ef43ce773b90034575ecb21cc8c2a36b5b"
+  },
+  {
+    "path": "53/multiconstraint_input.json",
+    "bytes": 6228,
+    "sha256": "be0e050ee324f9296c9c3a797a7156aeabd51143486530ce778d7420f22044d0"
+  },
+  {
+    "path": "53/question_maps.npz",
+    "bytes": 11249,
+    "sha256": "a11aa35c749067eb0de457633a7e6d4ac190f1b833c2c8d7632881942dfe9620"
+  },
+  {
+    "path": "53/region22_crop.png",
+    "bytes": 63392,
+    "sha256": "b1d3ebe0b829e4e1c5100335ded874ef43ce773b90034575ecb21cc8c2a36b5b"
+  },
+  {
+    "path": "53/region22_input.json",
+    "bytes": 6228,
+    "sha256": "be0e050ee324f9296c9c3a797a7156aeabd51143486530ce778d7420f22044d0"
+  },
+  {
+    "path": "53/region7_crop.png",
+    "bytes": 63392,
+    "sha256": "b1d3ebe0b829e4e1c5100335ded874ef43ce773b90034575ecb21cc8c2a36b5b"
+  },
+  {
+    "path": "53/region7_input.json",
+    "bytes": 6228,
+    "sha256": "be0e050ee324f9296c9c3a797a7156aeabd51143486530ce778d7420f22044d0"
+  },
+  {
+    "path": "53/stable22_crop.png",
+    "bytes": 63392,
+    "sha256": "b1d3ebe0b829e4e1c5100335ded874ef43ce773b90034575ecb21cc8c2a36b5b"
+  },
+  {
+    "path": "53/stable22_input.json",
+    "bytes": 6228,
+    "sha256": "be0e050ee324f9296c9c3a797a7156aeabd51143486530ce778d7420f22044d0"
+  },
+  {
+    "path": "54/attention.npy",
+    "bytes": 2528,
+    "sha256": "e68752c2840cfc72ed4ead35d0d9a237fc0b32c5b9153c829d0058df0160dfd7"
+  },
+  {
+    "path": "54/budget_direct_input.json",
+    "bytes": 5645,
+    "sha256": "e44d6f72ac0cfcb43e98c26b3f8935fd96dd48859858b84d463652441d49237a"
+  },
+  {
+    "path": "54/cache_fixed_crop.png",
+    "bytes": 84715,
+    "sha256": "2ae83de62915e72c825866a39bde150eb7ccc6b6c607ce448ff88dcfd7c371a7"
+  },
+  {
+    "path": "54/cache_fixed_input.json",
+    "bytes": 5610,
+    "sha256": "bc2f98c2fe7f0e81a03262bbb659dcdf1ff81f77e2faf3d7bfa259c2a1ffbe58"
+  },
+  {
+    "path": "54/general_maps.npz",
+    "bytes": 10053,
+    "sha256": "5b137a4e598d45ab581b969f6b788a335adbd3e37c482cd88934e0710ed38fe6"
+  },
+  {
+    "path": "54/multiconstraint_crop.png",
+    "bytes": 98490,
+    "sha256": "86bb278935bf30068d6950e6eef9728e7495c61850b7cb5dfdd1e4d67164ce16"
+  },
+  {
+    "path": "54/multiconstraint_input.json",
+    "bytes": 5610,
+    "sha256": "bc2f98c2fe7f0e81a03262bbb659dcdf1ff81f77e2faf3d7bfa259c2a1ffbe58"
+  },
+  {
+    "path": "54/question_maps.npz",
+    "bytes": 10029,
+    "sha256": "30b3db8ab71796592b08d7ec167fcfd4b5831fa8b8875d287295af85a22e7d3a"
+  },
+  {
+    "path": "54/region22_crop.png",
+    "bytes": 90990,
+    "sha256": "e1d2f03549371ffc943bdfe6bfde222ccdd38ebe4a2d34c66b76c1c383928f7b"
+  },
+  {
+    "path": "54/region22_input.json",
+    "bytes": 5610,
+    "sha256": "bc2f98c2fe7f0e81a03262bbb659dcdf1ff81f77e2faf3d7bfa259c2a1ffbe58"
+  },
+  {
+    "path": "54/region7_crop.png",
+    "bytes": 98490,
+    "sha256": "86bb278935bf30068d6950e6eef9728e7495c61850b7cb5dfdd1e4d67164ce16"
+  },
+  {
+    "path": "54/region7_input.json",
+    "bytes": 5610,
+    "sha256": "bc2f98c2fe7f0e81a03262bbb659dcdf1ff81f77e2faf3d7bfa259c2a1ffbe58"
+  },
+  {
+    "path": "54/stable22_crop.png",
+    "bytes": 89896,
+    "sha256": "8523a4716f7604e641b57cc72ab4df20af63433c38ad642e23bf7235e1bf89da"
+  },
+  {
+    "path": "54/stable22_input.json",
+    "bytes": 5610,
+    "sha256": "bc2f98c2fe7f0e81a03262bbb659dcdf1ff81f77e2faf3d7bfa259c2a1ffbe58"
+  },
+  {
+    "path": "55/attention.npy",
+    "bytes": 2528,
+    "sha256": "6ea5043c7175c837674c84180f11d2823328ee6b980f99f61a5e12f5fd79089a"
+  },
+  {
+    "path": "55/budget_direct_input.json",
+    "bytes": 5657,
+    "sha256": "7565952ef7aed577bcc765cb3fe2a34b353ccecbd9906bb4006fa3c184bb27ec"
+  },
+  {
+    "path": "55/cache_fixed_crop.png",
+    "bytes": 89664,
+    "sha256": "c8477fc699ff7daf6b0c246a157b27664946a5946f34105bc0345a90af1674b6"
+  },
+  {
+    "path": "55/cache_fixed_input.json",
+    "bytes": 5622,
+    "sha256": "f5a18d208e31b245b0133471c2f769febb5caa0a8caa34d6943ef71ccad232c8"
+  },
+  {
+    "path": "55/general_maps.npz",
+    "bytes": 10057,
+    "sha256": "3c3ce0ce6205dbc307e396fec34ed8d1b1fa1c88975d86d35e322760916b781a"
+  },
+  {
+    "path": "55/multiconstraint_crop.png",
+    "bytes": 93498,
+    "sha256": "442fa8fa5e43ee17baeac6139e557fd434b59c255060559c96be283d20b45f97"
+  },
+  {
+    "path": "55/multiconstraint_input.json",
+    "bytes": 5622,
+    "sha256": "f5a18d208e31b245b0133471c2f769febb5caa0a8caa34d6943ef71ccad232c8"
+  },
+  {
+    "path": "55/question_maps.npz",
+    "bytes": 9984,
+    "sha256": "0c38d60a33219ce4da545e22af94df5335047f06cdd673a85c1622f5782a4eda"
+  },
+  {
+    "path": "55/region22_crop.png",
+    "bytes": 93498,
+    "sha256": "442fa8fa5e43ee17baeac6139e557fd434b59c255060559c96be283d20b45f97"
+  },
+  {
+    "path": "55/region22_input.json",
+    "bytes": 5622,
+    "sha256": "f5a18d208e31b245b0133471c2f769febb5caa0a8caa34d6943ef71ccad232c8"
+  },
+  {
+    "path": "55/region7_crop.png",
+    "bytes": 93498,
+    "sha256": "442fa8fa5e43ee17baeac6139e557fd434b59c255060559c96be283d20b45f97"
+  },
+  {
+    "path": "55/region7_input.json",
+    "bytes": 5622,
+    "sha256": "f5a18d208e31b245b0133471c2f769febb5caa0a8caa34d6943ef71ccad232c8"
+  },
+  {
+    "path": "55/stable22_crop.png",
+    "bytes": 93498,
+    "sha256": "442fa8fa5e43ee17baeac6139e557fd434b59c255060559c96be283d20b45f97"
+  },
+  {
+    "path": "55/stable22_input.json",
+    "bytes": 5622,
+    "sha256": "f5a18d208e31b245b0133471c2f769febb5caa0a8caa34d6943ef71ccad232c8"
+  },
+  {
+    "path": "56/attention.npy",
+    "bytes": 2564,
+    "sha256": "87731c28c5a5544488e817fa9b3988671fc03e0e6c0ff5246b59588c76daebf8"
+  },
+  {
+    "path": "56/budget_direct_input.json",
+    "bytes": 5724,
+    "sha256": "9f81925683421ea69b9f3c79188de91101aa7b97dc7c35c9d5111b983376a4b2"
+  },
+  {
+    "path": "56/cache_fixed_crop.png",
+    "bytes": 52540,
+    "sha256": "bd96650412759823b0e82013ae944232dc7c3de58e897fa97b33623299549eb9"
+  },
+  {
+    "path": "56/cache_fixed_input.json",
+    "bytes": 5681,
+    "sha256": "7f335a17f54aaaaadd3ed1f261a143e94c0988542d5ec9a1560e5dc555fc0b69"
+  },
+  {
+    "path": "56/general_maps.npz",
+    "bytes": 10346,
+    "sha256": "5820571b80c30e2d0256017a5cbec6050bd78ccfce6a87713026c754357d1873"
+  },
+  {
+    "path": "56/multiconstraint_crop.png",
+    "bytes": 54423,
+    "sha256": "4ff0efa3324aceb424fbe706279176304c6adb1478d3facb987649cc454e5c35"
+  },
+  {
+    "path": "56/multiconstraint_input.json",
+    "bytes": 5681,
+    "sha256": "7f335a17f54aaaaadd3ed1f261a143e94c0988542d5ec9a1560e5dc555fc0b69"
+  },
+  {
+    "path": "56/question_maps.npz",
+    "bytes": 10143,
+    "sha256": "1a28f13db9ba493c69d081adccd2745b359720b4445b6f2ef60fb6cae1d5ed26"
+  },
+  {
+    "path": "56/region22_crop.png",
+    "bytes": 54423,
+    "sha256": "4ff0efa3324aceb424fbe706279176304c6adb1478d3facb987649cc454e5c35"
+  },
+  {
+    "path": "56/region22_input.json",
+    "bytes": 5681,
+    "sha256": "7f335a17f54aaaaadd3ed1f261a143e94c0988542d5ec9a1560e5dc555fc0b69"
+  },
+  {
+    "path": "56/region7_crop.png",
+    "bytes": 54423,
+    "sha256": "4ff0efa3324aceb424fbe706279176304c6adb1478d3facb987649cc454e5c35"
+  },
+  {
+    "path": "56/region7_input.json",
+    "bytes": 5681,
+    "sha256": "7f335a17f54aaaaadd3ed1f261a143e94c0988542d5ec9a1560e5dc555fc0b69"
+  },
+  {
+    "path": "56/stable22_crop.png",
+    "bytes": 54423,
+    "sha256": "4ff0efa3324aceb424fbe706279176304c6adb1478d3facb987649cc454e5c35"
+  },
+  {
+    "path": "56/stable22_input.json",
+    "bytes": 5681,
+    "sha256": "7f335a17f54aaaaadd3ed1f261a143e94c0988542d5ec9a1560e5dc555fc0b69"
+  },
+  {
+    "path": "57/attention.npy",
+    "bytes": 2564,
+    "sha256": "50c4a64dff2e4caf45fb95319d7c5598c4de9775fa4a4976dc7e030a3378860c"
+  },
+  {
+    "path": "57/budget_direct_input.json",
+    "bytes": 5733,
+    "sha256": "2f3541525e85a77c8e444f0ad3c3581a42b154145ca648cbddfc8193a31ddedf"
+  },
+  {
+    "path": "57/cache_fixed_crop.png",
+    "bytes": 65657,
+    "sha256": "64f97bb910bedca018866f2594426205518f01c70fe7754daea94c2d89983f51"
+  },
+  {
+    "path": "57/cache_fixed_input.json",
+    "bytes": 5690,
+    "sha256": "9675503e6c72516662a299d8a1f07a3a3c7964483ac1a20b606c94d20358c956"
+  },
+  {
+    "path": "57/general_maps.npz",
+    "bytes": 10325,
+    "sha256": "ddd910877f641d468235262ea5f40eacbc94c43de846c92b40d9f643bcf96446"
+  },
+  {
+    "path": "57/multiconstraint_crop.png",
+    "bytes": 65657,
+    "sha256": "64f97bb910bedca018866f2594426205518f01c70fe7754daea94c2d89983f51"
+  },
+  {
+    "path": "57/multiconstraint_input.json",
+    "bytes": 5690,
+    "sha256": "9675503e6c72516662a299d8a1f07a3a3c7964483ac1a20b606c94d20358c956"
+  },
+  {
+    "path": "57/question_maps.npz",
+    "bytes": 10285,
+    "sha256": "886b19e71d1fac09ab8ad459acbd29ac0cf3e33b2b0a716736164921042e7f0f"
+  },
+  {
+    "path": "57/region22_crop.png",
+    "bytes": 65122,
+    "sha256": "8af9c6c470bbe6bdb910e60a9877d2b9a6236a32e9213d737dd896f6d6a90215"
+  },
+  {
+    "path": "57/region22_input.json",
+    "bytes": 5690,
+    "sha256": "9675503e6c72516662a299d8a1f07a3a3c7964483ac1a20b606c94d20358c956"
+  },
+  {
+    "path": "57/region7_crop.png",
+    "bytes": 65657,
+    "sha256": "64f97bb910bedca018866f2594426205518f01c70fe7754daea94c2d89983f51"
+  },
+  {
+    "path": "57/region7_input.json",
+    "bytes": 5690,
+    "sha256": "9675503e6c72516662a299d8a1f07a3a3c7964483ac1a20b606c94d20358c956"
+  },
+  {
+    "path": "57/stable22_crop.png",
+    "bytes": 63611,
+    "sha256": "d75afbbe1e863feffd5a3a693bf95c2ce25a04faa6a76bd7704412ee7ab783ea"
+  },
+  {
+    "path": "57/stable22_input.json",
+    "bytes": 5690,
+    "sha256": "9675503e6c72516662a299d8a1f07a3a3c7964483ac1a20b606c94d20358c956"
+  },
+  {
+    "path": "58/attention.npy",
+    "bytes": 2832,
+    "sha256": "3d52ed6b45702c73484f31ff1716d9903ad5a444ebd86d6dd71fbd7e37b54aa3"
+  },
+  {
+    "path": "58/budget_direct_input.json",
+    "bytes": 6127,
+    "sha256": "659a615b1403856117e5a47f62d9fe0f1b905e9f608175262797754f7548fe76"
+  },
+  {
+    "path": "58/cache_fixed_crop.png",
+    "bytes": 35369,
+    "sha256": "e62c23ba5a49c4916a15df98690576917ced8e10e866ab0a3d7387312087a31c"
+  },
+  {
+    "path": "58/cache_fixed_input.json",
+    "bytes": 6244,
+    "sha256": "a00c53d7fc1761e7acbb18d614e9a5eb711a318b40e09a5dfec9e9176d926b6e"
+  },
+  {
+    "path": "58/general_maps.npz",
+    "bytes": 11360,
+    "sha256": "bb124d418f8125b0357f3d7615cbe57ce1927c9d9eb400a9783e03813a2c8250"
+  },
+  {
+    "path": "58/multiconstraint_crop.png",
+    "bytes": 46665,
+    "sha256": "2683c52b5feaf2051537008265268cf45c80df6ced55620a141d3e2a9cacb390"
+  },
+  {
+    "path": "58/multiconstraint_input.json",
+    "bytes": 6244,
+    "sha256": "a00c53d7fc1761e7acbb18d614e9a5eb711a318b40e09a5dfec9e9176d926b6e"
+  },
+  {
+    "path": "58/question_maps.npz",
+    "bytes": 11130,
+    "sha256": "9896d35e6b2afd5d831c70cb600620b4d4535136962e03b584808b9dd4808606"
+  },
+  {
+    "path": "58/region22_crop.png",
+    "bytes": 50567,
+    "sha256": "4804396b80cf0f0be2091bb5745cf3efc3348c509244c4d0b0417869b5c9dd1f"
+  },
+  {
+    "path": "58/region22_input.json",
+    "bytes": 6244,
+    "sha256": "a00c53d7fc1761e7acbb18d614e9a5eb711a318b40e09a5dfec9e9176d926b6e"
+  },
+  {
+    "path": "58/region7_crop.png",
+    "bytes": 46665,
+    "sha256": "2683c52b5feaf2051537008265268cf45c80df6ced55620a141d3e2a9cacb390"
+  },
+  {
+    "path": "58/region7_input.json",
+    "bytes": 6244,
+    "sha256": "a00c53d7fc1761e7acbb18d614e9a5eb711a318b40e09a5dfec9e9176d926b6e"
+  },
+  {
+    "path": "58/stable22_crop.png",
+    "bytes": 50567,
+    "sha256": "4804396b80cf0f0be2091bb5745cf3efc3348c509244c4d0b0417869b5c9dd1f"
+  },
+  {
+    "path": "58/stable22_input.json",
+    "bytes": 6244,
+    "sha256": "a00c53d7fc1761e7acbb18d614e9a5eb711a318b40e09a5dfec9e9176d926b6e"
+  },
+  {
+    "path": "59/attention.npy",
+    "bytes": 2832,
+    "sha256": "4e04a46d044acc8d34d9b3b3ba5d14a1094222a9f15abfcfbb9c8db416cbd070"
+  },
+  {
+    "path": "59/budget_direct_input.json",
+    "bytes": 6115,
+    "sha256": "b72f7a86d11cbb0ba6bffeb37246610ba2ea5c55495fcef88ebd14652b7e7ffb"
+  },
+  {
+    "path": "59/cache_fixed_crop.png",
+    "bytes": 43178,
+    "sha256": "0e914f84cf23b8ae48bd47ac79bd919cea859d3fdecef39cb7eff9b6d594dce4"
+  },
+  {
+    "path": "59/cache_fixed_input.json",
+    "bytes": 6232,
+    "sha256": "67beefca139e31f5c39cada2d11b1a1c416aabe7479847b5bdd471d9e5181e26"
+  },
+  {
+    "path": "59/general_maps.npz",
+    "bytes": 11356,
+    "sha256": "1011d7b140862716192d3b3fed7120135ba28bc0ac5ee056f5729b062315b54d"
+  },
+  {
+    "path": "59/multiconstraint_crop.png",
+    "bytes": 45590,
+    "sha256": "d10dc94c4fef9106e687a1e8928c035dad6fe7f38c1f7d57059c4225ddd66d7e"
+  },
+  {
+    "path": "59/multiconstraint_input.json",
+    "bytes": 6232,
+    "sha256": "67beefca139e31f5c39cada2d11b1a1c416aabe7479847b5bdd471d9e5181e26"
+  },
+  {
+    "path": "59/question_maps.npz",
+    "bytes": 11162,
+    "sha256": "e5c4e1c90fbfb42f756e7a3498a592c071ad6a0a0a1d1dd1fa806a1fc0dc8f6c"
+  },
+  {
+    "path": "59/region22_crop.png",
+    "bytes": 50316,
+    "sha256": "1100be6ad2fac8871c4981688dace20aa0db38d3d46c2d2612201801c92bc640"
+  },
+  {
+    "path": "59/region22_input.json",
+    "bytes": 6232,
+    "sha256": "67beefca139e31f5c39cada2d11b1a1c416aabe7479847b5bdd471d9e5181e26"
+  },
+  {
+    "path": "59/region7_crop.png",
+    "bytes": 50316,
+    "sha256": "1100be6ad2fac8871c4981688dace20aa0db38d3d46c2d2612201801c92bc640"
+  },
+  {
+    "path": "59/region7_input.json",
+    "bytes": 6232,
+    "sha256": "67beefca139e31f5c39cada2d11b1a1c416aabe7479847b5bdd471d9e5181e26"
+  },
+  {
+    "path": "59/stable22_crop.png",
+    "bytes": 50316,
+    "sha256": "1100be6ad2fac8871c4981688dace20aa0db38d3d46c2d2612201801c92bc640"
+  },
+  {
+    "path": "59/stable22_input.json",
+    "bytes": 6232,
+    "sha256": "67beefca139e31f5c39cada2d11b1a1c416aabe7479847b5bdd471d9e5181e26"
+  },
+  {
+    "path": "6/attention.npy",
+    "bytes": 2564,
+    "sha256": "fa0292f8c9ef53c72b108aab181d374e3f17055c11244388b82a2633a7d4f3b1"
+  },
+  {
+    "path": "6/budget_direct_input.json",
+    "bytes": 5737,
+    "sha256": "5287e4f77426030eb9710f13d68cfb78454857a2a494ed46df650c5645a66fd2"
+  },
+  {
+    "path": "6/cache_fixed_crop.png",
+    "bytes": 110396,
+    "sha256": "2148e94e1495efafa8cdb62a4390aa3d995c7dd75804a74c837e741c161ecdd5"
+  },
+  {
+    "path": "6/cache_fixed_input.json",
+    "bytes": 5694,
+    "sha256": "0477d554d929fb614584958e8e14af66e174e68d1103f607a7cd9157e4dd8646"
+  },
+  {
+    "path": "6/general_maps.npz",
+    "bytes": 10319,
+    "sha256": "7c4676ad21fcac90e7fbe57b9ec50d4bf9bf46022779b4c90766da4ccd596628"
+  },
+  {
+    "path": "6/multiconstraint_crop.png",
+    "bytes": 104280,
+    "sha256": "5347c796a2a7fc555af6916a2289fec8c63fbae327d26e50ee2e16b6e2df059e"
+  },
+  {
+    "path": "6/multiconstraint_input.json",
+    "bytes": 5694,
+    "sha256": "0477d554d929fb614584958e8e14af66e174e68d1103f607a7cd9157e4dd8646"
+  },
+  {
+    "path": "6/question_maps.npz",
+    "bytes": 10338,
+    "sha256": "2b760d01a85135f386ea639385a15cff4b319f1394cec2262419dc61e71082b3"
+  },
+  {
+    "path": "6/region22_crop.png",
+    "bytes": 110381,
+    "sha256": "c2b06f5e0d581ffec400008424b3362716df4be86358e01e734af9c9e03effce"
+  },
+  {
+    "path": "6/region22_input.json",
+    "bytes": 5694,
+    "sha256": "0477d554d929fb614584958e8e14af66e174e68d1103f607a7cd9157e4dd8646"
+  },
+  {
+    "path": "6/region7_crop.png",
+    "bytes": 104280,
+    "sha256": "5347c796a2a7fc555af6916a2289fec8c63fbae327d26e50ee2e16b6e2df059e"
+  },
+  {
+    "path": "6/region7_input.json",
+    "bytes": 5694,
+    "sha256": "0477d554d929fb614584958e8e14af66e174e68d1103f607a7cd9157e4dd8646"
+  },
+  {
+    "path": "6/stable22_crop.png",
+    "bytes": 110381,
+    "sha256": "c2b06f5e0d581ffec400008424b3362716df4be86358e01e734af9c9e03effce"
+  },
+  {
+    "path": "6/stable22_input.json",
+    "bytes": 5694,
+    "sha256": "0477d554d929fb614584958e8e14af66e174e68d1103f607a7cd9157e4dd8646"
+  },
+  {
+    "path": "60/attention.npy",
+    "bytes": 2832,
+    "sha256": "ee9def9b16336fd576bbf6c1b40c177628ebfc152ad00472e2cfe93f77bc47e4"
+  },
+  {
+    "path": "60/budget_direct_input.json",
+    "bytes": 6111,
+    "sha256": "db8e03ce204984a1ae16a9b7abf22ff60e322e4f837f7c795b6ac1f86c3608a0"
+  },
+  {
+    "path": "60/cache_fixed_crop.png",
+    "bytes": 68134,
+    "sha256": "7d6d52ebe570470b1038a31572a322ddad7c4842e6dabf0e5a42169e5e05fe03"
+  },
+  {
+    "path": "60/cache_fixed_input.json",
+    "bytes": 6228,
+    "sha256": "615970eb167e8c46290f5f4ca9667aaca2b8765ce02b4a3b0c84450db6bc6484"
+  },
+  {
+    "path": "60/general_maps.npz",
+    "bytes": 11248,
+    "sha256": "37026cfb29d66bf97597f2e6e5393487997be9a602c63ebab79524003626e951"
+  },
+  {
+    "path": "60/multiconstraint_crop.png",
+    "bytes": 54808,
+    "sha256": "7ddd8890c21ae5dd80a18351bb9d61ffda313c995887ed3d30a7abbbf5f33af1"
+  },
+  {
+    "path": "60/multiconstraint_input.json",
+    "bytes": 6228,
+    "sha256": "615970eb167e8c46290f5f4ca9667aaca2b8765ce02b4a3b0c84450db6bc6484"
+  },
+  {
+    "path": "60/question_maps.npz",
+    "bytes": 11004,
+    "sha256": "3935b792655ceeca676c326ede8a3ba14cedfc880f18b683b8f97937f30fc505"
+  },
+  {
+    "path": "60/region22_crop.png",
+    "bytes": 68134,
+    "sha256": "7d6d52ebe570470b1038a31572a322ddad7c4842e6dabf0e5a42169e5e05fe03"
+  },
+  {
+    "path": "60/region22_input.json",
+    "bytes": 6228,
+    "sha256": "615970eb167e8c46290f5f4ca9667aaca2b8765ce02b4a3b0c84450db6bc6484"
+  },
+  {
+    "path": "60/region7_crop.png",
+    "bytes": 54808,
+    "sha256": "7ddd8890c21ae5dd80a18351bb9d61ffda313c995887ed3d30a7abbbf5f33af1"
+  },
+  {
+    "path": "60/region7_input.json",
+    "bytes": 6228,
+    "sha256": "615970eb167e8c46290f5f4ca9667aaca2b8765ce02b4a3b0c84450db6bc6484"
+  },
+  {
+    "path": "60/stable22_crop.png",
+    "bytes": 68134,
+    "sha256": "7d6d52ebe570470b1038a31572a322ddad7c4842e6dabf0e5a42169e5e05fe03"
+  },
+  {
+    "path": "60/stable22_input.json",
+    "bytes": 6228,
+    "sha256": "615970eb167e8c46290f5f4ca9667aaca2b8765ce02b4a3b0c84450db6bc6484"
+  },
+  {
+    "path": "61/attention.npy",
+    "bytes": 2832,
+    "sha256": "d2ee56b9ea5508836b60eee16bfd9d8f75cff11de9d4f72746f7132f83013fe7"
+  },
+  {
+    "path": "61/budget_direct_input.json",
+    "bytes": 6111,
+    "sha256": "d0dd46b5151f1445bbc8a14ce9276f857192eedcd473b4c91748cbfb7509009a"
+  },
+  {
+    "path": "61/cache_fixed_crop.png",
+    "bytes": 52452,
+    "sha256": "749063ad87440e6cd69d69dcb97c7e04581e29a693c64fd8824f090221d736f4"
+  },
+  {
+    "path": "61/cache_fixed_input.json",
+    "bytes": 6228,
+    "sha256": "520c2026ce1784e1314a3fbf0b8705b2f199d90b7476768ac6c93cf6f11aa852"
+  },
+  {
+    "path": "61/general_maps.npz",
+    "bytes": 11248,
+    "sha256": "37026cfb29d66bf97597f2e6e5393487997be9a602c63ebab79524003626e951"
+  },
+  {
+    "path": "61/multiconstraint_crop.png",
+    "bytes": 54808,
+    "sha256": "7ddd8890c21ae5dd80a18351bb9d61ffda313c995887ed3d30a7abbbf5f33af1"
+  },
+  {
+    "path": "61/multiconstraint_input.json",
+    "bytes": 6228,
+    "sha256": "520c2026ce1784e1314a3fbf0b8705b2f199d90b7476768ac6c93cf6f11aa852"
+  },
+  {
+    "path": "61/question_maps.npz",
+    "bytes": 11049,
+    "sha256": "36561f940733d38f67f04fa94555365ac1ee66ae6938f35aa60c59dc530201d2"
+  },
+  {
+    "path": "61/region22_crop.png",
+    "bytes": 67546,
+    "sha256": "e373e7edbdbaa961fb27f2a7736225da8f8aa65d6183c8527f7e553a2c9e2c4f"
+  },
+  {
+    "path": "61/region22_input.json",
+    "bytes": 6228,
+    "sha256": "520c2026ce1784e1314a3fbf0b8705b2f199d90b7476768ac6c93cf6f11aa852"
+  },
+  {
+    "path": "61/region7_crop.png",
+    "bytes": 64663,
+    "sha256": "194aab683a8475cf1ece75dd11701af6adf55cde7f5fa6c18afed356e374583d"
+  },
+  {
+    "path": "61/region7_input.json",
+    "bytes": 6228,
+    "sha256": "520c2026ce1784e1314a3fbf0b8705b2f199d90b7476768ac6c93cf6f11aa852"
+  },
+  {
+    "path": "61/stable22_crop.png",
+    "bytes": 67546,
+    "sha256": "e373e7edbdbaa961fb27f2a7736225da8f8aa65d6183c8527f7e553a2c9e2c4f"
+  },
+  {
+    "path": "61/stable22_input.json",
+    "bytes": 6228,
+    "sha256": "520c2026ce1784e1314a3fbf0b8705b2f199d90b7476768ac6c93cf6f11aa852"
+  },
+  {
+    "path": "62/attention.npy",
+    "bytes": 2348,
+    "sha256": "edc637e66f0b77abd7b1469e7d5ff31d2ae508b5b8c4164020ceb08533b7f170"
+  },
+  {
+    "path": "62/budget_direct_input.json",
+    "bytes": 4719,
+    "sha256": "70bad32ce12040615fd35c22fee628232056e9a87ffa3e56c0556b9b29d9a0f8"
+  },
+  {
+    "path": "62/cache_fixed_crop.png",
+    "bytes": 67633,
+    "sha256": "12ed0730c3ed406e4b1cc83ebea483f2c7f80e4658c3f5e7ae5f3a0c9546b5e5"
+  },
+  {
+    "path": "62/cache_fixed_input.json",
+    "bytes": 5260,
+    "sha256": "4eed9e891b1815e41f818db73d17dd772e7266859845b770a0e925f534777944"
+  },
+  {
+    "path": "62/general_maps.npz",
+    "bytes": 9664,
+    "sha256": "d515fc39024fc7e7e3d4bb439db2205213b6c3587ad58f08983d4f4e3993ad40"
+  },
+  {
+    "path": "62/multiconstraint_crop.png",
+    "bytes": 70867,
+    "sha256": "c62cc976747e35570f70fb357c81e9903ccd6450f354d63bcf6be302d87eacbb"
+  },
+  {
+    "path": "62/multiconstraint_input.json",
+    "bytes": 5260,
+    "sha256": "4eed9e891b1815e41f818db73d17dd772e7266859845b770a0e925f534777944"
+  },
+  {
+    "path": "62/question_maps.npz",
+    "bytes": 9761,
+    "sha256": "7c72ea1b66bc105d68049d7592e5c3182f0fd0201998872cf8eb216bc5b0420c"
+  },
+  {
+    "path": "62/region22_crop.png",
+    "bytes": 71263,
+    "sha256": "42ab84457d4b28e98771103dd3b2a1f3b73439d5726949d63606a2e48dd2711d"
+  },
+  {
+    "path": "62/region22_input.json",
+    "bytes": 5260,
+    "sha256": "4eed9e891b1815e41f818db73d17dd772e7266859845b770a0e925f534777944"
+  },
+  {
+    "path": "62/region7_crop.png",
+    "bytes": 67649,
+    "sha256": "7d55042be14457f56670d409adc1c8716991039416b84547226cd01301820344"
+  },
+  {
+    "path": "62/region7_input.json",
+    "bytes": 5260,
+    "sha256": "4eed9e891b1815e41f818db73d17dd772e7266859845b770a0e925f534777944"
+  },
+  {
+    "path": "62/stable22_crop.png",
+    "bytes": 71263,
+    "sha256": "42ab84457d4b28e98771103dd3b2a1f3b73439d5726949d63606a2e48dd2711d"
+  },
+  {
+    "path": "62/stable22_input.json",
+    "bytes": 5260,
+    "sha256": "4eed9e891b1815e41f818db73d17dd772e7266859845b770a0e925f534777944"
+  },
+  {
+    "path": "63/attention.npy",
+    "bytes": 2348,
+    "sha256": "e48968ed239c8f21ac738a757cd79000829ffade552c9a5028ae2120b8900f70"
+  },
+  {
+    "path": "63/budget_direct_input.json",
+    "bytes": 4719,
+    "sha256": "c59438b42fe26548593de008cc71e0be6c4d634716f815443aafd1ccc569026a"
+  },
+  {
+    "path": "63/cache_fixed_crop.png",
+    "bytes": 61082,
+    "sha256": "42ed81afed9e3b9a9594f21f92e8eee57ac77d1b62f1177754cf5683455694fa"
+  },
+  {
+    "path": "63/cache_fixed_input.json",
+    "bytes": 5260,
+    "sha256": "9b34e8b002be7d13e27e4db6a2855e9ccd26e00f08c335559389c35b823cf97f"
+  },
+  {
+    "path": "63/general_maps.npz",
+    "bytes": 9664,
+    "sha256": "d515fc39024fc7e7e3d4bb439db2205213b6c3587ad58f08983d4f4e3993ad40"
+  },
+  {
+    "path": "63/multiconstraint_crop.png",
+    "bytes": 68553,
+    "sha256": "4bf41cbda1591a93fac459cc87795d63ddeb90c78af85d8b85258bfcc550f850"
+  },
+  {
+    "path": "63/multiconstraint_input.json",
+    "bytes": 5260,
+    "sha256": "9b34e8b002be7d13e27e4db6a2855e9ccd26e00f08c335559389c35b823cf97f"
+  },
+  {
+    "path": "63/question_maps.npz",
+    "bytes": 9726,
+    "sha256": "6c34943a50482bfe810969e5b50d06fd8d3326143ddd27456dfa56460cebe667"
+  },
+  {
+    "path": "63/region22_crop.png",
+    "bytes": 61082,
+    "sha256": "42ed81afed9e3b9a9594f21f92e8eee57ac77d1b62f1177754cf5683455694fa"
+  },
+  {
+    "path": "63/region22_input.json",
+    "bytes": 5260,
+    "sha256": "9b34e8b002be7d13e27e4db6a2855e9ccd26e00f08c335559389c35b823cf97f"
+  },
+  {
+    "path": "63/region7_crop.png",
+    "bytes": 68258,
+    "sha256": "540d7d80f0e9e0fa393199ad0deccb20f2d401b93f9238140e29a1592e841dae"
+  },
+  {
+    "path": "63/region7_input.json",
+    "bytes": 5260,
+    "sha256": "9b34e8b002be7d13e27e4db6a2855e9ccd26e00f08c335559389c35b823cf97f"
+  },
+  {
+    "path": "63/stable22_crop.png",
+    "bytes": 61082,
+    "sha256": "42ed81afed9e3b9a9594f21f92e8eee57ac77d1b62f1177754cf5683455694fa"
+  },
+  {
+    "path": "63/stable22_input.json",
+    "bytes": 5260,
+    "sha256": "9b34e8b002be7d13e27e4db6a2855e9ccd26e00f08c335559389c35b823cf97f"
+  },
+  {
+    "path": "64/attention.npy",
+    "bytes": 2564,
+    "sha256": "d6d67ef7ab6c8956d714dafd8d721d309a79371a66e54c219f35dfe92d7d4a24"
+  },
+  {
+    "path": "64/budget_direct_input.json",
+    "bytes": 5739,
+    "sha256": "efe17b67e616cf92021ba214f1cde02a57c587958bc1cdfa9e64e3d1ac0b8daf"
+  },
+  {
+    "path": "64/cache_fixed_crop.png",
+    "bytes": 10180,
+    "sha256": "d0314854cb3ce24035b185226bec3d70044df4d8c7b1ac67efa06abfd08ae90b"
+  },
+  {
+    "path": "64/cache_fixed_input.json",
+    "bytes": 5696,
+    "sha256": "222c693ff2a799a34798021fdcc6383df6b4967a7e7dc43df3cb12bd31df4520"
+  },
+  {
+    "path": "64/general_maps.npz",
+    "bytes": 10373,
+    "sha256": "16a18343fd8bc7d291503b36d948e47a2ffb91c879346a07c6a822591cd5e97b"
+  },
+  {
+    "path": "64/multiconstraint_crop.png",
+    "bytes": 19573,
+    "sha256": "216cb479ade32740c95671ea6da8f7c53ed79b924ee05061fbeaa546a1b7c747"
+  },
+  {
+    "path": "64/multiconstraint_input.json",
+    "bytes": 5696,
+    "sha256": "222c693ff2a799a34798021fdcc6383df6b4967a7e7dc43df3cb12bd31df4520"
+  },
+  {
+    "path": "64/question_maps.npz",
+    "bytes": 10160,
+    "sha256": "7f0735ff8d7fbc41220fd80f9c5329825ad20e48ff00359a3c9d4564eac1140d"
+  },
+  {
+    "path": "64/region22_crop.png",
+    "bytes": 26197,
+    "sha256": "e5f31c0c2663d707f6a1ebf4e8b608dfcc8e8887d9d0f9fe54f29a773b1e1259"
+  },
+  {
+    "path": "64/region22_input.json",
+    "bytes": 5696,
+    "sha256": "222c693ff2a799a34798021fdcc6383df6b4967a7e7dc43df3cb12bd31df4520"
+  },
+  {
+    "path": "64/region7_crop.png",
+    "bytes": 19573,
+    "sha256": "216cb479ade32740c95671ea6da8f7c53ed79b924ee05061fbeaa546a1b7c747"
+  },
+  {
+    "path": "64/region7_input.json",
+    "bytes": 5696,
+    "sha256": "222c693ff2a799a34798021fdcc6383df6b4967a7e7dc43df3cb12bd31df4520"
+  },
+  {
+    "path": "64/stable22_crop.png",
+    "bytes": 26197,
+    "sha256": "e5f31c0c2663d707f6a1ebf4e8b608dfcc8e8887d9d0f9fe54f29a773b1e1259"
+  },
+  {
+    "path": "64/stable22_input.json",
+    "bytes": 5696,
+    "sha256": "222c693ff2a799a34798021fdcc6383df6b4967a7e7dc43df3cb12bd31df4520"
+  },
+  {
+    "path": "65/attention.npy",
+    "bytes": 2564,
+    "sha256": "b299a8a09bd96a283639ccca32cc2f728e5e0581565decd8f0bdfbc2eb9698c7"
+  },
+  {
+    "path": "65/budget_direct_input.json",
+    "bytes": 5741,
+    "sha256": "31528609e5118c55ede145da66a1f604bdd0b529a0c99ef125ec60cfc37e7122"
+  },
+  {
+    "path": "65/cache_fixed_crop.png",
+    "bytes": 675,
+    "sha256": "0f573a5f9735ef250a5be959f1f918591900ee98bbb7cc31d4ab3e9e76a7cda4"
+  },
+  {
+    "path": "65/cache_fixed_input.json",
+    "bytes": 5698,
+    "sha256": "d0df7369946fa865dd21a0ee9d033e83e95f95392fee828aeda17b1b556aa4e0"
+  },
+  {
+    "path": "65/general_maps.npz",
+    "bytes": 10373,
+    "sha256": "16a18343fd8bc7d291503b36d948e47a2ffb91c879346a07c6a822591cd5e97b"
+  },
+  {
+    "path": "65/multiconstraint_crop.png",
+    "bytes": 15742,
+    "sha256": "9ffb2785d5cba2317f1e83d0225d5cb3ddeba7eeba53575a5b666f07ba74b42c"
+  },
+  {
+    "path": "65/multiconstraint_input.json",
+    "bytes": 5698,
+    "sha256": "d0df7369946fa865dd21a0ee9d033e83e95f95392fee828aeda17b1b556aa4e0"
+  },
+  {
+    "path": "65/question_maps.npz",
+    "bytes": 10282,
+    "sha256": "0352579b90619ddbed7989e32db64edc132f8b6adc65bba42f8d103f5c02f01a"
+  },
+  {
+    "path": "65/region22_crop.png",
+    "bytes": 15742,
+    "sha256": "9ffb2785d5cba2317f1e83d0225d5cb3ddeba7eeba53575a5b666f07ba74b42c"
+  },
+  {
+    "path": "65/region22_input.json",
+    "bytes": 5698,
+    "sha256": "d0df7369946fa865dd21a0ee9d033e83e95f95392fee828aeda17b1b556aa4e0"
+  },
+  {
+    "path": "65/region7_crop.png",
+    "bytes": 15742,
+    "sha256": "9ffb2785d5cba2317f1e83d0225d5cb3ddeba7eeba53575a5b666f07ba74b42c"
+  },
+  {
+    "path": "65/region7_input.json",
+    "bytes": 5698,
+    "sha256": "d0df7369946fa865dd21a0ee9d033e83e95f95392fee828aeda17b1b556aa4e0"
+  },
+  {
+    "path": "65/stable22_crop.png",
+    "bytes": 15742,
+    "sha256": "9ffb2785d5cba2317f1e83d0225d5cb3ddeba7eeba53575a5b666f07ba74b42c"
+  },
+  {
+    "path": "65/stable22_input.json",
+    "bytes": 5698,
+    "sha256": "d0df7369946fa865dd21a0ee9d033e83e95f95392fee828aeda17b1b556aa4e0"
+  },
+  {
+    "path": "66/attention.npy",
+    "bytes": 2732,
+    "sha256": "592b92c971f8a033e5c5a209412c0e526ccef4c4b7c4f596ee7715fb78d64a01"
+  },
+  {
+    "path": "66/budget_direct_input.json",
+    "bytes": 6090,
+    "sha256": "0cea1c35b2012ea4521a3a70f8c2647c453d3fdfc2d572dfcc78ce8709c6c282"
+  },
+  {
+    "path": "66/cache_fixed_crop.png",
+    "bytes": 77969,
+    "sha256": "baa62faa6514360c0c97b1b3cffbe1dfd7289ac26f69b01dc1a8a30ef78df8f6"
+  },
+  {
+    "path": "66/cache_fixed_input.json",
+    "bytes": 6031,
+    "sha256": "2b634f0cd8e6437d762a02d0388bf9e0e3d86f3dabd18acbf4ece37ea5383654"
+  },
+  {
+    "path": "66/general_maps.npz",
+    "bytes": 10964,
+    "sha256": "86e7b1fa383cbd6747ce0c3136c68e1369a87ad3dc875816fdfd9fb0e3bc99a8"
+  },
+  {
+    "path": "66/multiconstraint_crop.png",
+    "bytes": 81737,
+    "sha256": "736ecb0a8f95b51fd26fb75f25fd81ba08a2e8d9280c6200e6795b5da2d4812c"
+  },
+  {
+    "path": "66/multiconstraint_input.json",
+    "bytes": 6031,
+    "sha256": "2b634f0cd8e6437d762a02d0388bf9e0e3d86f3dabd18acbf4ece37ea5383654"
+  },
+  {
+    "path": "66/question_maps.npz",
+    "bytes": 10991,
+    "sha256": "9f1d99f9318af831efdf978d0244daba9d2252b7c6f386f8cdb780cdb19a3405"
+  },
+  {
+    "path": "66/region22_crop.png",
+    "bytes": 81327,
+    "sha256": "449b8ebeb74c23994c346a3ec7c2cce42aabc80b1d1d71032653e27b4ad92248"
+  },
+  {
+    "path": "66/region22_input.json",
+    "bytes": 6031,
+    "sha256": "2b634f0cd8e6437d762a02d0388bf9e0e3d86f3dabd18acbf4ece37ea5383654"
+  },
+  {
+    "path": "66/region7_crop.png",
+    "bytes": 81737,
+    "sha256": "736ecb0a8f95b51fd26fb75f25fd81ba08a2e8d9280c6200e6795b5da2d4812c"
+  },
+  {
+    "path": "66/region7_input.json",
+    "bytes": 6031,
+    "sha256": "2b634f0cd8e6437d762a02d0388bf9e0e3d86f3dabd18acbf4ece37ea5383654"
+  },
+  {
+    "path": "66/stable22_crop.png",
+    "bytes": 81327,
+    "sha256": "449b8ebeb74c23994c346a3ec7c2cce42aabc80b1d1d71032653e27b4ad92248"
+  },
+  {
+    "path": "66/stable22_input.json",
+    "bytes": 6031,
+    "sha256": "2b634f0cd8e6437d762a02d0388bf9e0e3d86f3dabd18acbf4ece37ea5383654"
+  },
+  {
+    "path": "67/attention.npy",
+    "bytes": 2732,
+    "sha256": "9223106178e7e3f741e8939fa8a686b39f73d3c90b2bfd90ceae45cceabdfe77"
+  },
+  {
+    "path": "67/budget_direct_input.json",
+    "bytes": 6069,
+    "sha256": "68adb6cc3bc862f1763bfbc90130e19b27f9f00cef1f6a791a965af25d2a90dc"
+  },
+  {
+    "path": "67/cache_fixed_crop.png",
+    "bytes": 77269,
+    "sha256": "2c30e606ec04bec56500c2516e5fe436696ac05040622f3fa4a13939df6af0f6"
+  },
+  {
+    "path": "67/cache_fixed_input.json",
+    "bytes": 6010,
+    "sha256": "d6c3b6f4401d9c200b11eec81f7a5dda039572510c9259eb5255d7030065d99b"
+  },
+  {
+    "path": "67/general_maps.npz",
+    "bytes": 10963,
+    "sha256": "fdf2f25128acc9b3916e9bf778a4220e1f759aeeb615da48f5865165e49b9374"
+  },
+  {
+    "path": "67/multiconstraint_crop.png",
+    "bytes": 77030,
+    "sha256": "c557ae2b9b5c64b921e20f22683f3bc9e28dbc025afdab66966bf4023aff8d3d"
+  },
+  {
+    "path": "67/multiconstraint_input.json",
+    "bytes": 6010,
+    "sha256": "d6c3b6f4401d9c200b11eec81f7a5dda039572510c9259eb5255d7030065d99b"
+  },
+  {
+    "path": "67/question_maps.npz",
+    "bytes": 11026,
+    "sha256": "609556a03e05e08034486b6c9e4129d65cb85f58ce072f30140512eeb1994ef6"
+  },
+  {
+    "path": "67/region22_crop.png",
+    "bytes": 79170,
+    "sha256": "be3252e86716c864867fa2a08e795ae196df419b274c9bf0f3f20c4bae700647"
+  },
+  {
+    "path": "67/region22_input.json",
+    "bytes": 6010,
+    "sha256": "d6c3b6f4401d9c200b11eec81f7a5dda039572510c9259eb5255d7030065d99b"
+  },
+  {
+    "path": "67/region7_crop.png",
+    "bytes": 81614,
+    "sha256": "606ce60d57284aee0db62db3a0d3b52dbccc2e11aac93bcff20f25d005c49600"
+  },
+  {
+    "path": "67/region7_input.json",
+    "bytes": 6010,
+    "sha256": "d6c3b6f4401d9c200b11eec81f7a5dda039572510c9259eb5255d7030065d99b"
+  },
+  {
+    "path": "67/stable22_crop.png",
+    "bytes": 79170,
+    "sha256": "be3252e86716c864867fa2a08e795ae196df419b274c9bf0f3f20c4bae700647"
+  },
+  {
+    "path": "67/stable22_input.json",
+    "bytes": 6010,
+    "sha256": "d6c3b6f4401d9c200b11eec81f7a5dda039572510c9259eb5255d7030065d99b"
+  },
+  {
+    "path": "68/attention.npy",
+    "bytes": 2528,
+    "sha256": "6fedd4fd40771b21f6af32733ec279c0fa1be713d25a8692f8ad64b387dfeb10"
+  },
+  {
+    "path": "68/budget_direct_input.json",
+    "bytes": 5650,
+    "sha256": "a4111d8712a566f8e91a6b09db28bb27ae604aea0bf7fdcd4594402f6eacc673"
+  },
+  {
+    "path": "68/cache_fixed_crop.png",
+    "bytes": 93892,
+    "sha256": "5c94729816770b02949a58a6e46732e47391eb018b33c2631da19d0dd1a230ce"
+  },
+  {
+    "path": "68/cache_fixed_input.json",
+    "bytes": 5615,
+    "sha256": "bf48d7ac380f3040ed4e55671fe5ac07fb97a3d5a9bc61bcfe09b3cd022b2b04"
+  },
+  {
+    "path": "68/general_maps.npz",
+    "bytes": 10412,
+    "sha256": "736524926a6220662193f741ca34a84bb86cf81b362b9cfd791447cefb2b151b"
+  },
+  {
+    "path": "68/multiconstraint_crop.png",
+    "bytes": 96184,
+    "sha256": "c74dd10d2bccb2f059f9626691e892cdcd30d84210a04638a9f731a0c5d6470b"
+  },
+  {
+    "path": "68/multiconstraint_input.json",
+    "bytes": 5615,
+    "sha256": "bf48d7ac380f3040ed4e55671fe5ac07fb97a3d5a9bc61bcfe09b3cd022b2b04"
+  },
+  {
+    "path": "68/question_maps.npz",
+    "bytes": 10217,
+    "sha256": "482254029e5cb0c478173a06bbf23e62ff2dd14533b932e27a4d974c93b9e0b2"
+  },
+  {
+    "path": "68/region22_crop.png",
+    "bytes": 96619,
+    "sha256": "d2db4e2cd7fa2d2cbb49e356a3120417a245756bda8d8f32af80576071157fa0"
+  },
+  {
+    "path": "68/region22_input.json",
+    "bytes": 5615,
+    "sha256": "bf48d7ac380f3040ed4e55671fe5ac07fb97a3d5a9bc61bcfe09b3cd022b2b04"
+  },
+  {
+    "path": "68/region7_crop.png",
+    "bytes": 96754,
+    "sha256": "ce2e0d6588f1247bac6856c650c2776eefc01314360292ea7faddfb276a1255d"
+  },
+  {
+    "path": "68/region7_input.json",
+    "bytes": 5615,
+    "sha256": "bf48d7ac380f3040ed4e55671fe5ac07fb97a3d5a9bc61bcfe09b3cd022b2b04"
+  },
+  {
+    "path": "68/stable22_crop.png",
+    "bytes": 96619,
+    "sha256": "d2db4e2cd7fa2d2cbb49e356a3120417a245756bda8d8f32af80576071157fa0"
+  },
+  {
+    "path": "68/stable22_input.json",
+    "bytes": 5615,
+    "sha256": "bf48d7ac380f3040ed4e55671fe5ac07fb97a3d5a9bc61bcfe09b3cd022b2b04"
+  },
+  {
+    "path": "69/attention.npy",
+    "bytes": 2528,
+    "sha256": "6e0dfd5e74c3e7f3d74ada3157b6b68b08bae09b5410e6ad0246df0a2dafbe49"
+  },
+  {
+    "path": "69/budget_direct_input.json",
+    "bytes": 5682,
+    "sha256": "9fc2e49c0479ffbeb22ff0e301a661738f4eb7a1d2e88e7b7e45703bc9bcc4a4"
+  },
+  {
+    "path": "69/cache_fixed_crop.png",
+    "bytes": 66570,
+    "sha256": "6296b69bbd33098087fbcef6e52f79425dbed38a2b04076d172fdc93a5105e13"
+  },
+  {
+    "path": "69/cache_fixed_input.json",
+    "bytes": 5647,
+    "sha256": "ac74a7b122dd3a9c519f0bd33e93f3c2e17f0c924476e27c28e3872ed543a405"
+  },
+  {
+    "path": "69/general_maps.npz",
+    "bytes": 10417,
+    "sha256": "80ce3111ad6e498aae6336db33c8cbc938826abfe68973bf504124b1810de348"
+  },
+  {
+    "path": "69/multiconstraint_crop.png",
+    "bytes": 92865,
+    "sha256": "7da421e2744d6645f7093238947e5d5ee24ff698ed416a7740bf2ecbd46c9fff"
+  },
+  {
+    "path": "69/multiconstraint_input.json",
+    "bytes": 5647,
+    "sha256": "ac74a7b122dd3a9c519f0bd33e93f3c2e17f0c924476e27c28e3872ed543a405"
+  },
+  {
+    "path": "69/question_maps.npz",
+    "bytes": 10100,
+    "sha256": "5e02d853b4a0aaad769d8f2ee274515d1b9294fe95f2608ea9101de1a7ed1b8e"
+  },
+  {
+    "path": "69/region22_crop.png",
+    "bytes": 92865,
+    "sha256": "7da421e2744d6645f7093238947e5d5ee24ff698ed416a7740bf2ecbd46c9fff"
+  },
+  {
+    "path": "69/region22_input.json",
+    "bytes": 5647,
+    "sha256": "ac74a7b122dd3a9c519f0bd33e93f3c2e17f0c924476e27c28e3872ed543a405"
+  },
+  {
+    "path": "69/region7_crop.png",
+    "bytes": 95648,
+    "sha256": "27d3a8454c013f4bc3880787fefefc241bb844a06b7c6703b6987bae190a41f4"
+  },
+  {
+    "path": "69/region7_input.json",
+    "bytes": 5647,
+    "sha256": "ac74a7b122dd3a9c519f0bd33e93f3c2e17f0c924476e27c28e3872ed543a405"
+  },
+  {
+    "path": "69/stable22_crop.png",
+    "bytes": 95648,
+    "sha256": "27d3a8454c013f4bc3880787fefefc241bb844a06b7c6703b6987bae190a41f4"
+  },
+  {
+    "path": "69/stable22_input.json",
+    "bytes": 5647,
+    "sha256": "ac74a7b122dd3a9c519f0bd33e93f3c2e17f0c924476e27c28e3872ed543a405"
+  },
+  {
+    "path": "7/attention.npy",
+    "bytes": 2564,
+    "sha256": "9d4e63102d23993ce7a553bd5f4167603f07133f2f1bd1a5ca866b280cca2592"
+  },
+  {
+    "path": "7/budget_direct_input.json",
+    "bytes": 5756,
+    "sha256": "69364f0a3fcbe072d643c1fb260a3c65f461f38ed8f076dec13da019859636b1"
+  },
+  {
+    "path": "7/cache_fixed_crop.png",
+    "bytes": 103404,
+    "sha256": "1e2affbe15bf0422431e8e49b4197b97023f51dafb640815d2fc8d09352028b4"
+  },
+  {
+    "path": "7/cache_fixed_input.json",
+    "bytes": 5713,
+    "sha256": "4c87ee2afc76eca7982a483253902559dcae37aa86458696b8f3634240a78667"
+  },
+  {
+    "path": "7/general_maps.npz",
+    "bytes": 10299,
+    "sha256": "05a0af1ba790a6ed051649c27077c20c1c007f58499785edc42b8cb923017935"
+  },
+  {
+    "path": "7/multiconstraint_crop.png",
+    "bytes": 104639,
+    "sha256": "7c8a3ed0920af4f313f3ac96905366e5c9a0a104df2a39803a0481f8245bdac4"
+  },
+  {
+    "path": "7/multiconstraint_input.json",
+    "bytes": 5713,
+    "sha256": "4c87ee2afc76eca7982a483253902559dcae37aa86458696b8f3634240a78667"
+  },
+  {
+    "path": "7/question_maps.npz",
+    "bytes": 10388,
+    "sha256": "43b0713bf6dcd2d7f4dfff46f2c8b98ccffed1fa32f70c7b8e62f4975bd293b7"
+  },
+  {
+    "path": "7/region22_crop.png",
+    "bytes": 113119,
+    "sha256": "e8852ca4606d5597d9b8c79a552e541cacde16239ecc76ebb44aaff0ce5e03ae"
+  },
+  {
+    "path": "7/region22_input.json",
+    "bytes": 5713,
+    "sha256": "4c87ee2afc76eca7982a483253902559dcae37aa86458696b8f3634240a78667"
+  },
+  {
+    "path": "7/region7_crop.png",
+    "bytes": 118073,
+    "sha256": "d4cb015615c266a68d9d15235ce32832af3c08fa64692525ce0363293ce07cf3"
+  },
+  {
+    "path": "7/region7_input.json",
+    "bytes": 5713,
+    "sha256": "4c87ee2afc76eca7982a483253902559dcae37aa86458696b8f3634240a78667"
+  },
+  {
+    "path": "7/stable22_crop.png",
+    "bytes": 113119,
+    "sha256": "e8852ca4606d5597d9b8c79a552e541cacde16239ecc76ebb44aaff0ce5e03ae"
+  },
+  {
+    "path": "7/stable22_input.json",
+    "bytes": 5713,
+    "sha256": "4c87ee2afc76eca7982a483253902559dcae37aa86458696b8f3634240a78667"
+  },
+  {
+    "path": "70/attention.npy",
+    "bytes": 2528,
+    "sha256": "41b72d230a2d86b6bb9e33af5e123ba230d55af69ebbfdd106ef2ac38e0a2baf"
+  },
+  {
+    "path": "70/budget_direct_input.json",
+    "bytes": 5662,
+    "sha256": "f4b5bae417e84a7383cae62a250fec5f5e639e3a61ff996d274b895149327478"
+  },
+  {
+    "path": "70/cache_fixed_crop.png",
+    "bytes": 70325,
+    "sha256": "708df9fcf32f043bcde05bc9af29149c3da1c9cb74d8b8326969948e107d53ac"
+  },
+  {
+    "path": "70/cache_fixed_input.json",
+    "bytes": 5627,
+    "sha256": "fd61ab794ea324259ecefec9f040cdc467050de579664f5922ad8149925b4616"
+  },
+  {
+    "path": "70/general_maps.npz",
+    "bytes": 10255,
+    "sha256": "dab604fd1107897c7ba6991577f2b0aae2a6d7b67849f9f0df0ab05d318764c7"
+  },
+  {
+    "path": "70/multiconstraint_crop.png",
+    "bytes": 70275,
+    "sha256": "759a71f2ecfa8fdbc6c1b7f6dce06d6d55a930fce90aea0d4078a9b61f258419"
+  },
+  {
+    "path": "70/multiconstraint_input.json",
+    "bytes": 5627,
+    "sha256": "fd61ab794ea324259ecefec9f040cdc467050de579664f5922ad8149925b4616"
+  },
+  {
+    "path": "70/question_maps.npz",
+    "bytes": 10029,
+    "sha256": "74b7a72fe97a5929a20992822fac122fe0add0ef3bd0d872fb5372310e82ba54"
+  },
+  {
+    "path": "70/region22_crop.png",
+    "bytes": 70600,
+    "sha256": "eec87171e0c4ddde2dbeb68abe052d71a9b6c214cbb472a7d1adfc8b433704b5"
+  },
+  {
+    "path": "70/region22_input.json",
+    "bytes": 5627,
+    "sha256": "fd61ab794ea324259ecefec9f040cdc467050de579664f5922ad8149925b4616"
+  },
+  {
+    "path": "70/region7_crop.png",
+    "bytes": 70600,
+    "sha256": "eec87171e0c4ddde2dbeb68abe052d71a9b6c214cbb472a7d1adfc8b433704b5"
+  },
+  {
+    "path": "70/region7_input.json",
+    "bytes": 5627,
+    "sha256": "fd61ab794ea324259ecefec9f040cdc467050de579664f5922ad8149925b4616"
+  },
+  {
+    "path": "70/stable22_crop.png",
+    "bytes": 70600,
+    "sha256": "eec87171e0c4ddde2dbeb68abe052d71a9b6c214cbb472a7d1adfc8b433704b5"
+  },
+  {
+    "path": "70/stable22_input.json",
+    "bytes": 5627,
+    "sha256": "fd61ab794ea324259ecefec9f040cdc467050de579664f5922ad8149925b4616"
+  },
+  {
+    "path": "71/attention.npy",
+    "bytes": 2564,
+    "sha256": "08617acc7255de059e93fd1910eea205be678def42fe9574c1104f1958127ead"
+  },
+  {
+    "path": "71/budget_direct_input.json",
+    "bytes": 5742,
+    "sha256": "5d3aec269642ca5a8a4f6769815d99a41dfb264b75943237bebc10c18c6c9862"
+  },
+  {
+    "path": "71/cache_fixed_crop.png",
+    "bytes": 60420,
+    "sha256": "2d847023322f4e8e134607e4ba1c6709d5dee07167d931916bc59e3bf0820afb"
+  },
+  {
+    "path": "71/cache_fixed_input.json",
+    "bytes": 5699,
+    "sha256": "7843d46a3aa2af42e243041d5ed28c37b9128f9dcefe691656aaeac3723f8a0b"
+  },
+  {
+    "path": "71/general_maps.npz",
+    "bytes": 10485,
+    "sha256": "a9514637b777b55fed7529e00f7c3a6930b47c896d551ee55440de05b06cfa2c"
+  },
+  {
+    "path": "71/multiconstraint_crop.png",
+    "bytes": 63556,
+    "sha256": "7df573b7442ac3de514b0195f6cda90c76f692195b8bbc5e4a3571ca4493efd7"
+  },
+  {
+    "path": "71/multiconstraint_input.json",
+    "bytes": 5699,
+    "sha256": "7843d46a3aa2af42e243041d5ed28c37b9128f9dcefe691656aaeac3723f8a0b"
+  },
+  {
+    "path": "71/question_maps.npz",
+    "bytes": 10390,
+    "sha256": "225fad77f717e55926351e7ff68946426fc5cf2048ef31b4f24f51e115bc3ccc"
+  },
+  {
+    "path": "71/region22_crop.png",
+    "bytes": 62556,
+    "sha256": "78e580299d60617c82dcb7fb6256d075871ed859fdc7f7664bfb074dc696db16"
+  },
+  {
+    "path": "71/region22_input.json",
+    "bytes": 5699,
+    "sha256": "7843d46a3aa2af42e243041d5ed28c37b9128f9dcefe691656aaeac3723f8a0b"
+  },
+  {
+    "path": "71/region7_crop.png",
+    "bytes": 63556,
+    "sha256": "7df573b7442ac3de514b0195f6cda90c76f692195b8bbc5e4a3571ca4493efd7"
+  },
+  {
+    "path": "71/region7_input.json",
+    "bytes": 5699,
+    "sha256": "7843d46a3aa2af42e243041d5ed28c37b9128f9dcefe691656aaeac3723f8a0b"
+  },
+  {
+    "path": "71/stable22_crop.png",
+    "bytes": 63890,
+    "sha256": "565bf066e652121ad3d8ea98a19e1150b86c5dcf3410571d89654e1c179cc7d1"
+  },
+  {
+    "path": "71/stable22_input.json",
+    "bytes": 5699,
+    "sha256": "7843d46a3aa2af42e243041d5ed28c37b9128f9dcefe691656aaeac3723f8a0b"
+  },
+  {
+    "path": "72/attention.npy",
+    "bytes": 2832,
+    "sha256": "c23d45e2c2c603f38abe2bb612d93364e987b615cad498bc8261d39ede9d93c0"
+  },
+  {
+    "path": "72/budget_direct_input.json",
+    "bytes": 6117,
+    "sha256": "5c07d5d51971676266be0f979a99ab5bb0ce926c42012165980cdb3c6cad184c"
+  },
+  {
+    "path": "72/cache_fixed_crop.png",
+    "bytes": 84532,
+    "sha256": "79e3ae34bbbcfe9a468065687d747bd39e958039bf26777d2a36c4f7b5e891b4"
+  },
+  {
+    "path": "72/cache_fixed_input.json",
+    "bytes": 6234,
+    "sha256": "8ca740ccf01246513f73fc1402afd6995b6183fdc195d96479cef92c46f6c6cf"
+  },
+  {
+    "path": "72/general_maps.npz",
+    "bytes": 11388,
+    "sha256": "44919449e80e2ec0a782b7902f8ae49d38cead2fa78939f629a6de57e909cf2b"
+  },
+  {
+    "path": "72/multiconstraint_crop.png",
+    "bytes": 84767,
+    "sha256": "8c881b4b539725634b2b74bd77666910f08b046b383e87f6483af1b293729077"
+  },
+  {
+    "path": "72/multiconstraint_input.json",
+    "bytes": 6234,
+    "sha256": "8ca740ccf01246513f73fc1402afd6995b6183fdc195d96479cef92c46f6c6cf"
+  },
+  {
+    "path": "72/question_maps.npz",
+    "bytes": 11057,
+    "sha256": "00396c59cebfcb167e54b916fba684b15735024723a8d59e462f3a7fcf3e8a7e"
+  },
+  {
+    "path": "72/region22_crop.png",
+    "bytes": 84532,
+    "sha256": "79e3ae34bbbcfe9a468065687d747bd39e958039bf26777d2a36c4f7b5e891b4"
+  },
+  {
+    "path": "72/region22_input.json",
+    "bytes": 6234,
+    "sha256": "8ca740ccf01246513f73fc1402afd6995b6183fdc195d96479cef92c46f6c6cf"
+  },
+  {
+    "path": "72/region7_crop.png",
+    "bytes": 84767,
+    "sha256": "8c881b4b539725634b2b74bd77666910f08b046b383e87f6483af1b293729077"
+  },
+  {
+    "path": "72/region7_input.json",
+    "bytes": 6234,
+    "sha256": "8ca740ccf01246513f73fc1402afd6995b6183fdc195d96479cef92c46f6c6cf"
+  },
+  {
+    "path": "72/stable22_crop.png",
+    "bytes": 84532,
+    "sha256": "79e3ae34bbbcfe9a468065687d747bd39e958039bf26777d2a36c4f7b5e891b4"
+  },
+  {
+    "path": "72/stable22_input.json",
+    "bytes": 6234,
+    "sha256": "8ca740ccf01246513f73fc1402afd6995b6183fdc195d96479cef92c46f6c6cf"
+  },
+  {
+    "path": "73/attention.npy",
+    "bytes": 2832,
+    "sha256": "ab66a080e5c6476929ae5f4611d2ac18d80bf4644b9f96c5025d7747ed116e49"
+  },
+  {
+    "path": "73/budget_direct_input.json",
+    "bytes": 6111,
+    "sha256": "86bc0ebf1ea16601dedb7a1c87f763c8c8ca20014cbfcf949423317e09856787"
+  },
+  {
+    "path": "73/cache_fixed_crop.png",
+    "bytes": 43517,
+    "sha256": "712f0fb2f6589716d90eed36d16b2189da13dfd430564d02bddb0e47469459ea"
+  },
+  {
+    "path": "73/cache_fixed_input.json",
+    "bytes": 6228,
+    "sha256": "6957e852b33b3fdcb42bd265c39756e0eca5eca7c84bd0aca1b38cdec6e74463"
+  },
+  {
+    "path": "73/general_maps.npz",
+    "bytes": 11396,
+    "sha256": "fc6594f79675ac9359a77243537639c04a1b6592d9629a2f5800d450d171b9a8"
+  },
+  {
+    "path": "73/multiconstraint_crop.png",
+    "bytes": 84767,
+    "sha256": "8c881b4b539725634b2b74bd77666910f08b046b383e87f6483af1b293729077"
+  },
+  {
+    "path": "73/multiconstraint_input.json",
+    "bytes": 6228,
+    "sha256": "6957e852b33b3fdcb42bd265c39756e0eca5eca7c84bd0aca1b38cdec6e74463"
+  },
+  {
+    "path": "73/question_maps.npz",
+    "bytes": 10968,
+    "sha256": "a22e86cf6c3196adc9b122436cacfb9dba29d5cc8409fe3dc746469b341c631c"
+  },
+  {
+    "path": "73/region22_crop.png",
+    "bytes": 86380,
+    "sha256": "0ec70dfe52b451a673a2c9c06de310588bcc07cad2357bcd226e1f38f61bb83f"
+  },
+  {
+    "path": "73/region22_input.json",
+    "bytes": 6228,
+    "sha256": "6957e852b33b3fdcb42bd265c39756e0eca5eca7c84bd0aca1b38cdec6e74463"
+  },
+  {
+    "path": "73/region7_crop.png",
+    "bytes": 84767,
+    "sha256": "8c881b4b539725634b2b74bd77666910f08b046b383e87f6483af1b293729077"
+  },
+  {
+    "path": "73/region7_input.json",
+    "bytes": 6228,
+    "sha256": "6957e852b33b3fdcb42bd265c39756e0eca5eca7c84bd0aca1b38cdec6e74463"
+  },
+  {
+    "path": "73/stable22_crop.png",
+    "bytes": 88152,
+    "sha256": "ce0a746769ec6e812c844701f2cea16a0d5027c2250747ca60b9bda3c5271690"
+  },
+  {
+    "path": "73/stable22_input.json",
+    "bytes": 6228,
+    "sha256": "6957e852b33b3fdcb42bd265c39756e0eca5eca7c84bd0aca1b38cdec6e74463"
+  },
+  {
+    "path": "74/attention.npy",
+    "bytes": 2564,
+    "sha256": "a3f995ad82737b113f7242d3ffd09d7a59358fa81c78a4584b515f2f46dc827d"
+  },
+  {
+    "path": "74/budget_direct_input.json",
+    "bytes": 5746,
+    "sha256": "0db689d6e84691882dcc84c48985b79abaf06e86813fceeccfa451ee387dc2b0"
+  },
+  {
+    "path": "74/cache_fixed_crop.png",
+    "bytes": 83138,
+    "sha256": "4eef2b307d7d27e666f3477a31a78f76841f7ee0c3c01044746ce34d53543e9b"
+  },
+  {
+    "path": "74/cache_fixed_input.json",
+    "bytes": 5703,
+    "sha256": "894169d8640346f28d4c5f86bfe76437a7209ebecfaea5db6254737668d5a6ab"
+  },
+  {
+    "path": "74/general_maps.npz",
+    "bytes": 10331,
+    "sha256": "14ec89b4906fe65f8797964d4c064cb93eca1fd12dbbb96b7f42dc1177af0414"
+  },
+  {
+    "path": "74/multiconstraint_crop.png",
+    "bytes": 79963,
+    "sha256": "b88a20ea74734477e377630d92ea570caec39e773c0fcd4d8c2aec4cd65a8cb3"
+  },
+  {
+    "path": "74/multiconstraint_input.json",
+    "bytes": 5703,
+    "sha256": "894169d8640346f28d4c5f86bfe76437a7209ebecfaea5db6254737668d5a6ab"
+  },
+  {
+    "path": "74/question_maps.npz",
+    "bytes": 10307,
+    "sha256": "9ba1eaf7258e48849a4454696074fdc1334ba92a030aa1bcf8fc5c8b7e3e1039"
+  },
+  {
+    "path": "74/region22_crop.png",
+    "bytes": 79963,
+    "sha256": "b88a20ea74734477e377630d92ea570caec39e773c0fcd4d8c2aec4cd65a8cb3"
+  },
+  {
+    "path": "74/region22_input.json",
+    "bytes": 5703,
+    "sha256": "894169d8640346f28d4c5f86bfe76437a7209ebecfaea5db6254737668d5a6ab"
+  },
+  {
+    "path": "74/region7_crop.png",
+    "bytes": 79963,
+    "sha256": "b88a20ea74734477e377630d92ea570caec39e773c0fcd4d8c2aec4cd65a8cb3"
+  },
+  {
+    "path": "74/region7_input.json",
+    "bytes": 5703,
+    "sha256": "894169d8640346f28d4c5f86bfe76437a7209ebecfaea5db6254737668d5a6ab"
+  },
+  {
+    "path": "74/stable22_crop.png",
+    "bytes": 79963,
+    "sha256": "b88a20ea74734477e377630d92ea570caec39e773c0fcd4d8c2aec4cd65a8cb3"
+  },
+  {
+    "path": "74/stable22_input.json",
+    "bytes": 5703,
+    "sha256": "894169d8640346f28d4c5f86bfe76437a7209ebecfaea5db6254737668d5a6ab"
+  },
+  {
+    "path": "75/attention.npy",
+    "bytes": 2564,
+    "sha256": "ab8906e38849e39fd1e5b9486d8fbbc44c0f035a9953b918ae56458e6c7d4f41"
+  },
+  {
+    "path": "75/budget_direct_input.json",
+    "bytes": 5743,
+    "sha256": "368238914f32ca6c1f48d1407dc9adb842b2fe8ead281c9abeeb2c2b6936fadc"
+  },
+  {
+    "path": "75/cache_fixed_crop.png",
+    "bytes": 83007,
+    "sha256": "094829e6d53c575c327f9f0e48cc713837c41329223d2ab0c37b1e92dae1f6f4"
+  },
+  {
+    "path": "75/cache_fixed_input.json",
+    "bytes": 5700,
+    "sha256": "b01eb3fc5a12e7fa56770115a87e5e9d0253701cfebac53a16897928a5015208"
+  },
+  {
+    "path": "75/general_maps.npz",
+    "bytes": 10354,
+    "sha256": "359540504080bdd89cc4f1bb2db2673227a017903bc227bd0c42514658c81af2"
+  },
+  {
+    "path": "75/multiconstraint_crop.png",
+    "bytes": 84560,
+    "sha256": "0a3194cd0c183009475041a7da69aa291c624a33066abc02f7e29c09b247169d"
+  },
+  {
+    "path": "75/multiconstraint_input.json",
+    "bytes": 5700,
+    "sha256": "b01eb3fc5a12e7fa56770115a87e5e9d0253701cfebac53a16897928a5015208"
+  },
+  {
+    "path": "75/question_maps.npz",
+    "bytes": 10293,
+    "sha256": "eeb866f6643780d3ab18509971a2c99b174a6fe1655a7aecb12e09562130c55a"
+  },
+  {
+    "path": "75/region22_crop.png",
+    "bytes": 84560,
+    "sha256": "0a3194cd0c183009475041a7da69aa291c624a33066abc02f7e29c09b247169d"
+  },
+  {
+    "path": "75/region22_input.json",
+    "bytes": 5700,
+    "sha256": "b01eb3fc5a12e7fa56770115a87e5e9d0253701cfebac53a16897928a5015208"
+  },
+  {
+    "path": "75/region7_crop.png",
+    "bytes": 84560,
+    "sha256": "0a3194cd0c183009475041a7da69aa291c624a33066abc02f7e29c09b247169d"
+  },
+  {
+    "path": "75/region7_input.json",
+    "bytes": 5700,
+    "sha256": "b01eb3fc5a12e7fa56770115a87e5e9d0253701cfebac53a16897928a5015208"
+  },
+  {
+    "path": "75/stable22_crop.png",
+    "bytes": 84560,
+    "sha256": "0a3194cd0c183009475041a7da69aa291c624a33066abc02f7e29c09b247169d"
+  },
+  {
+    "path": "75/stable22_input.json",
+    "bytes": 5700,
+    "sha256": "b01eb3fc5a12e7fa56770115a87e5e9d0253701cfebac53a16897928a5015208"
+  },
+  {
+    "path": "76/attention.npy",
+    "bytes": 2832,
+    "sha256": "f518192d41632712ff807204f3d6f8f29e29e907dba4850a8a870d91f855fda0"
+  },
+  {
+    "path": "76/budget_direct_input.json",
+    "bytes": 6123,
+    "sha256": "8ed95ae17f2dea8cec37b0666c22cdc5752ec836a76ed82f83d65e66f2d67e6e"
+  },
+  {
+    "path": "76/cache_fixed_crop.png",
+    "bytes": 62667,
+    "sha256": "5c754226ff731faf27772483bf7015673f553944a2d2432522a0a7f9e8a8e85e"
+  },
+  {
+    "path": "76/cache_fixed_input.json",
+    "bytes": 6240,
+    "sha256": "a4dbcf1866422acfb8403ef776410ff938d463d712c41314fb86f32f36ed3192"
+  },
+  {
+    "path": "76/general_maps.npz",
+    "bytes": 11400,
+    "sha256": "9d3706e88a1e9c7f306c5419f3448a447bd58ac04c884705113a9bfa079040de"
+  },
+  {
+    "path": "76/multiconstraint_crop.png",
+    "bytes": 67853,
+    "sha256": "611772f61db9ae7f28af3161108538c73688f671aeff9056a0ca1a48ed533c04"
+  },
+  {
+    "path": "76/multiconstraint_input.json",
+    "bytes": 6240,
+    "sha256": "a4dbcf1866422acfb8403ef776410ff938d463d712c41314fb86f32f36ed3192"
+  },
+  {
+    "path": "76/question_maps.npz",
+    "bytes": 11142,
+    "sha256": "913fb83fccc1e29200a78dd9bd1d59b70cc1435bdf5a4555fa83eb9e457a791f"
+  },
+  {
+    "path": "76/region22_crop.png",
+    "bytes": 65669,
+    "sha256": "327461968a7160b65d8164410412b745891720d628dca6d85728230effcd7e02"
+  },
+  {
+    "path": "76/region22_input.json",
+    "bytes": 6240,
+    "sha256": "a4dbcf1866422acfb8403ef776410ff938d463d712c41314fb86f32f36ed3192"
+  },
+  {
+    "path": "76/region7_crop.png",
+    "bytes": 67853,
+    "sha256": "611772f61db9ae7f28af3161108538c73688f671aeff9056a0ca1a48ed533c04"
+  },
+  {
+    "path": "76/region7_input.json",
+    "bytes": 6240,
+    "sha256": "a4dbcf1866422acfb8403ef776410ff938d463d712c41314fb86f32f36ed3192"
+  },
+  {
+    "path": "76/stable22_crop.png",
+    "bytes": 65669,
+    "sha256": "327461968a7160b65d8164410412b745891720d628dca6d85728230effcd7e02"
+  },
+  {
+    "path": "76/stable22_input.json",
+    "bytes": 6240,
+    "sha256": "a4dbcf1866422acfb8403ef776410ff938d463d712c41314fb86f32f36ed3192"
+  },
+  {
+    "path": "77/attention.npy",
+    "bytes": 2832,
+    "sha256": "11ef04cda812673383df1750689728c274da13037513c22e04cc566bb6862aba"
+  },
+  {
+    "path": "77/budget_direct_input.json",
+    "bytes": 6114,
+    "sha256": "7c0423bee3c17113179e8292f13c71be738f0a9e9baf2f1225e05f9b95b1f37b"
+  },
+  {
+    "path": "77/cache_fixed_crop.png",
+    "bytes": 43151,
+    "sha256": "d3d39a8ca239a84048aca20ee9e4b3e82fcb60dc3f0ea058361fa2b25ee54e4d"
+  },
+  {
+    "path": "77/cache_fixed_input.json",
+    "bytes": 6231,
+    "sha256": "f8dd909981c0c817e4bc3c987941afa47bbb2894c8a555dae9f91783f187c4f4"
+  },
+  {
+    "path": "77/general_maps.npz",
+    "bytes": 11414,
+    "sha256": "fa2441edb457cb24eb6a6f6c5882b4df597bdcf312cd94f82b09fad549509fcc"
+  },
+  {
+    "path": "77/multiconstraint_crop.png",
+    "bytes": 73127,
+    "sha256": "ec0b96a76140d55d85634561517e19e34f4aee222c61f67d10c0702fb052dc7f"
+  },
+  {
+    "path": "77/multiconstraint_input.json",
+    "bytes": 6231,
+    "sha256": "f8dd909981c0c817e4bc3c987941afa47bbb2894c8a555dae9f91783f187c4f4"
+  },
+  {
+    "path": "77/question_maps.npz",
+    "bytes": 11288,
+    "sha256": "2e459f71e9bec6dea3ba78bed121da6bdfb64ae11c177e33ece621818b3b2000"
+  },
+  {
+    "path": "77/region22_crop.png",
+    "bytes": 68174,
+    "sha256": "d57ea76e645d0b61c6e1ea926641344593f1f90771c75aca569c9c1ac5e5cf26"
+  },
+  {
+    "path": "77/region22_input.json",
+    "bytes": 6231,
+    "sha256": "f8dd909981c0c817e4bc3c987941afa47bbb2894c8a555dae9f91783f187c4f4"
+  },
+  {
+    "path": "77/region7_crop.png",
+    "bytes": 73127,
+    "sha256": "ec0b96a76140d55d85634561517e19e34f4aee222c61f67d10c0702fb052dc7f"
+  },
+  {
+    "path": "77/region7_input.json",
+    "bytes": 6231,
+    "sha256": "f8dd909981c0c817e4bc3c987941afa47bbb2894c8a555dae9f91783f187c4f4"
+  },
+  {
+    "path": "77/stable22_crop.png",
+    "bytes": 68174,
+    "sha256": "d57ea76e645d0b61c6e1ea926641344593f1f90771c75aca569c9c1ac5e5cf26"
+  },
+  {
+    "path": "77/stable22_input.json",
+    "bytes": 6231,
+    "sha256": "f8dd909981c0c817e4bc3c987941afa47bbb2894c8a555dae9f91783f187c4f4"
+  },
+  {
+    "path": "78/attention.npy",
+    "bytes": 2564,
+    "sha256": "41d41a0be2df38f24d8be32026306daf1a436279c7711f67098921acfb27c4f1"
+  },
+  {
+    "path": "78/budget_direct_input.json",
+    "bytes": 5747,
+    "sha256": "3d10f7fe7c2c9466191d6f675ec1e88e49f1669735328d93f0e297baaca9b273"
+  },
+  {
+    "path": "78/cache_fixed_crop.png",
+    "bytes": 71696,
+    "sha256": "2e8314fd43b7d680fd85a658091971a72c0697112c04488571bf95d08ca64e20"
+  },
+  {
+    "path": "78/cache_fixed_input.json",
+    "bytes": 5704,
+    "sha256": "3a336b51bda360a856a87067687777aeaddf0d2cc269c3e0840ca7fb8e67681d"
+  },
+  {
+    "path": "78/general_maps.npz",
+    "bytes": 10443,
+    "sha256": "336aeb2276caf9c031cca9fcf54b154f45c9a7fdd9f8acd1d8c6dcab779782ef"
+  },
+  {
+    "path": "78/multiconstraint_crop.png",
+    "bytes": 73792,
+    "sha256": "53b97d154873573bb473bfe9ae5aa1d5184ac55f3b29b8dd89f6a36da99b122f"
+  },
+  {
+    "path": "78/multiconstraint_input.json",
+    "bytes": 5704,
+    "sha256": "3a336b51bda360a856a87067687777aeaddf0d2cc269c3e0840ca7fb8e67681d"
+  },
+  {
+    "path": "78/question_maps.npz",
+    "bytes": 10339,
+    "sha256": "7187167a6dd8739b9d457695b227a0ffebee5dc9b5dff09bf9ce17bdda26f75d"
+  },
+  {
+    "path": "78/region22_crop.png",
+    "bytes": 73792,
+    "sha256": "53b97d154873573bb473bfe9ae5aa1d5184ac55f3b29b8dd89f6a36da99b122f"
+  },
+  {
+    "path": "78/region22_input.json",
+    "bytes": 5704,
+    "sha256": "3a336b51bda360a856a87067687777aeaddf0d2cc269c3e0840ca7fb8e67681d"
+  },
+  {
+    "path": "78/region7_crop.png",
+    "bytes": 73792,
+    "sha256": "53b97d154873573bb473bfe9ae5aa1d5184ac55f3b29b8dd89f6a36da99b122f"
+  },
+  {
+    "path": "78/region7_input.json",
+    "bytes": 5704,
+    "sha256": "3a336b51bda360a856a87067687777aeaddf0d2cc269c3e0840ca7fb8e67681d"
+  },
+  {
+    "path": "78/stable22_crop.png",
+    "bytes": 73792,
+    "sha256": "53b97d154873573bb473bfe9ae5aa1d5184ac55f3b29b8dd89f6a36da99b122f"
+  },
+  {
+    "path": "78/stable22_input.json",
+    "bytes": 5704,
+    "sha256": "3a336b51bda360a856a87067687777aeaddf0d2cc269c3e0840ca7fb8e67681d"
+  },
+  {
+    "path": "79/attention.npy",
+    "bytes": 2528,
+    "sha256": "29034b487e4a0a4ad5068623becab6c34c7514dadec4f62a7fefa1af0ee9b55a"
+  },
+  {
+    "path": "79/budget_direct_input.json",
+    "bytes": 5654,
+    "sha256": "78efc27372707ec580c1b5f13edcf0f0f24956665714af30dfa79e21711013a9"
+  },
+  {
+    "path": "79/cache_fixed_crop.png",
+    "bytes": 64202,
+    "sha256": "799b06b1e2288384115caf3143420bd214283a907788d56a363a532fa09434d6"
+  },
+  {
+    "path": "79/cache_fixed_input.json",
+    "bytes": 5619,
+    "sha256": "54d3b23ef245546d05e5a8fb5cb5b1ed87998c58ade8807b2caa353b33741db3"
+  },
+  {
+    "path": "79/general_maps.npz",
+    "bytes": 10198,
+    "sha256": "36dccaf8195e35c37079e91a7cd10a9bdf91e2ae2a51633df10adb290d4fdc8d"
+  },
+  {
+    "path": "79/multiconstraint_crop.png",
+    "bytes": 72050,
+    "sha256": "5161a39175d31d7513e036bde2e939cd3202bb363c7c80f3e080fc5bf5fc5887"
+  },
+  {
+    "path": "79/multiconstraint_input.json",
+    "bytes": 5619,
+    "sha256": "54d3b23ef245546d05e5a8fb5cb5b1ed87998c58ade8807b2caa353b33741db3"
+  },
+  {
+    "path": "79/question_maps.npz",
+    "bytes": 10114,
+    "sha256": "92ec4e17f9d3fb9a9ef4875386711e9f91f6ab87ed575fb7cf31a7ac3fca86af"
+  },
+  {
+    "path": "79/region22_crop.png",
+    "bytes": 71338,
+    "sha256": "082cdbe4944ff9437a487e8f57f8b100952345abf7e3e0f0af415f209b59b7a9"
+  },
+  {
+    "path": "79/region22_input.json",
+    "bytes": 5619,
+    "sha256": "54d3b23ef245546d05e5a8fb5cb5b1ed87998c58ade8807b2caa353b33741db3"
+  },
+  {
+    "path": "79/region7_crop.png",
+    "bytes": 72050,
+    "sha256": "5161a39175d31d7513e036bde2e939cd3202bb363c7c80f3e080fc5bf5fc5887"
+  },
+  {
+    "path": "79/region7_input.json",
+    "bytes": 5619,
+    "sha256": "54d3b23ef245546d05e5a8fb5cb5b1ed87998c58ade8807b2caa353b33741db3"
+  },
+  {
+    "path": "79/stable22_crop.png",
+    "bytes": 73055,
+    "sha256": "861534c5d7c94c76ecef8bceeba45abed74d01a9b3fbeb4c878cec03b8ecd037"
+  },
+  {
+    "path": "79/stable22_input.json",
+    "bytes": 5619,
+    "sha256": "54d3b23ef245546d05e5a8fb5cb5b1ed87998c58ade8807b2caa353b33741db3"
+  },
+  {
+    "path": "8/attention.npy",
+    "bytes": 2796,
+    "sha256": "a1705f58e50ea220da10602cb73c7ab9ef19e43e7c3925a6851420ae5ad928b5"
+  },
+  {
+    "path": "8/budget_direct_input.json",
+    "bytes": 6221,
+    "sha256": "6ed3f6bde8c58954c43b00ed48fbd99d0216586adbe7e216d4a0defe0a2e8f60"
+  },
+  {
+    "path": "8/cache_fixed_crop.png",
+    "bytes": 53219,
+    "sha256": "7bef854966dd40f3031f0432684d038990b60008d06329d355aabc917c4258d0"
+  },
+  {
+    "path": "8/cache_fixed_input.json",
+    "bytes": 6146,
+    "sha256": "4147020bf2db8c147dc0b1e5b12eedb147a6273b8f26df957141cefc0068e207"
+  },
+  {
+    "path": "8/general_maps.npz",
+    "bytes": 11200,
+    "sha256": "d15cc92269963e97199011474834873e6a28b15397dfc87be45bddf0439c9f2c"
+  },
+  {
+    "path": "8/multiconstraint_crop.png",
+    "bytes": 53428,
+    "sha256": "c22c8aec51802af4fc81078f90bcc8e7c22dfae05cab750570ea706cece6dfac"
+  },
+  {
+    "path": "8/multiconstraint_input.json",
+    "bytes": 6146,
+    "sha256": "4147020bf2db8c147dc0b1e5b12eedb147a6273b8f26df957141cefc0068e207"
+  },
+  {
+    "path": "8/question_maps.npz",
+    "bytes": 11033,
+    "sha256": "6952c315816e6343f5e9c10e4c5a987ee742ad5fbe395380fe4c10135fe5c192"
+  },
+  {
+    "path": "8/region22_crop.png",
+    "bytes": 53428,
+    "sha256": "c22c8aec51802af4fc81078f90bcc8e7c22dfae05cab750570ea706cece6dfac"
+  },
+  {
+    "path": "8/region22_input.json",
+    "bytes": 6146,
+    "sha256": "4147020bf2db8c147dc0b1e5b12eedb147a6273b8f26df957141cefc0068e207"
+  },
+  {
+    "path": "8/region7_crop.png",
+    "bytes": 53428,
+    "sha256": "c22c8aec51802af4fc81078f90bcc8e7c22dfae05cab750570ea706cece6dfac"
+  },
+  {
+    "path": "8/region7_input.json",
+    "bytes": 6146,
+    "sha256": "4147020bf2db8c147dc0b1e5b12eedb147a6273b8f26df957141cefc0068e207"
+  },
+  {
+    "path": "8/stable22_crop.png",
+    "bytes": 53428,
+    "sha256": "c22c8aec51802af4fc81078f90bcc8e7c22dfae05cab750570ea706cece6dfac"
+  },
+  {
+    "path": "8/stable22_input.json",
+    "bytes": 6146,
+    "sha256": "4147020bf2db8c147dc0b1e5b12eedb147a6273b8f26df957141cefc0068e207"
+  },
+  {
+    "path": "80/attention.npy",
+    "bytes": 2528,
+    "sha256": "d45fbcd268a664f939bea5df371822032a85b3a8d85c7fbc7876d5e448ee4fa2"
+  },
+  {
+    "path": "80/budget_direct_input.json",
+    "bytes": 5654,
+    "sha256": "df38a9c7715021a30522187b31cc0fbd8476efd711bbd2572d1591dbe0b8091d"
+  },
+  {
+    "path": "80/cache_fixed_crop.png",
+    "bytes": 72596,
+    "sha256": "78f67bd550cde0367b0872bcb5cbf2db09a062a90af1d9a8c835a887ca774cc7"
+  },
+  {
+    "path": "80/cache_fixed_input.json",
+    "bytes": 5619,
+    "sha256": "cf6bc4b51aead50b5948b7ea6e1ba807e1571408d3dd3cb663a0a85853c1048c"
+  },
+  {
+    "path": "80/general_maps.npz",
+    "bytes": 10198,
+    "sha256": "36dccaf8195e35c37079e91a7cd10a9bdf91e2ae2a51633df10adb290d4fdc8d"
+  },
+  {
+    "path": "80/multiconstraint_crop.png",
+    "bytes": 73284,
+    "sha256": "24daac25d3cad0b8837771e399043a0f2751487cea9f488992a06261a9a5cf63"
+  },
+  {
+    "path": "80/multiconstraint_input.json",
+    "bytes": 5619,
+    "sha256": "cf6bc4b51aead50b5948b7ea6e1ba807e1571408d3dd3cb663a0a85853c1048c"
+  },
+  {
+    "path": "80/question_maps.npz",
+    "bytes": 10086,
+    "sha256": "6870750ab76788f1599c6b35a64a98e68ad69a93449678a15629604054c68b5f"
+  },
+  {
+    "path": "80/region22_crop.png",
+    "bytes": 73284,
+    "sha256": "24daac25d3cad0b8837771e399043a0f2751487cea9f488992a06261a9a5cf63"
+  },
+  {
+    "path": "80/region22_input.json",
+    "bytes": 5619,
+    "sha256": "cf6bc4b51aead50b5948b7ea6e1ba807e1571408d3dd3cb663a0a85853c1048c"
+  },
+  {
+    "path": "80/region7_crop.png",
+    "bytes": 73284,
+    "sha256": "24daac25d3cad0b8837771e399043a0f2751487cea9f488992a06261a9a5cf63"
+  },
+  {
+    "path": "80/region7_input.json",
+    "bytes": 5619,
+    "sha256": "cf6bc4b51aead50b5948b7ea6e1ba807e1571408d3dd3cb663a0a85853c1048c"
+  },
+  {
+    "path": "80/stable22_crop.png",
+    "bytes": 73284,
+    "sha256": "24daac25d3cad0b8837771e399043a0f2751487cea9f488992a06261a9a5cf63"
+  },
+  {
+    "path": "80/stable22_input.json",
+    "bytes": 5619,
+    "sha256": "cf6bc4b51aead50b5948b7ea6e1ba807e1571408d3dd3cb663a0a85853c1048c"
+  },
+  {
+    "path": "9/attention.npy",
+    "bytes": 2796,
+    "sha256": "85fa0a0d94fc498bfb46de7366d9b54a16945259377071da41a8f489b7379a94"
+  },
+  {
+    "path": "9/budget_direct_input.json",
+    "bytes": 6221,
+    "sha256": "4d07cbb245c7e2a1ccc899090dba5be3dd4059485b1e190fee518856fe9e8ef9"
+  },
+  {
+    "path": "9/cache_fixed_crop.png",
+    "bytes": 66681,
+    "sha256": "3c889bf37aa389fae649b388fe0424f0d78572d4510e2bfec675833cc0b6326b"
+  },
+  {
+    "path": "9/cache_fixed_input.json",
+    "bytes": 6146,
+    "sha256": "decc63d2b550a1e900dfcb05d0a067c492733c180eef1cfc3f3ac4ef169af421"
+  },
+  {
+    "path": "9/general_maps.npz",
+    "bytes": 11200,
+    "sha256": "d15cc92269963e97199011474834873e6a28b15397dfc87be45bddf0439c9f2c"
+  },
+  {
+    "path": "9/multiconstraint_crop.png",
+    "bytes": 60633,
+    "sha256": "62c37645dda89ac7937652b9f02e70fd3836485fb45f38af74f127d8f0158b9a"
+  },
+  {
+    "path": "9/multiconstraint_input.json",
+    "bytes": 6146,
+    "sha256": "decc63d2b550a1e900dfcb05d0a067c492733c180eef1cfc3f3ac4ef169af421"
+  },
+  {
+    "path": "9/question_maps.npz",
+    "bytes": 11192,
+    "sha256": "debb0fa2b6925a6c5d937e40c7d586a0620b66e4567e2d686b13b3fdc1d210fe"
+  },
+  {
+    "path": "9/region22_crop.png",
+    "bytes": 62481,
+    "sha256": "177d1081cb1b6409b3a0b15dae1ec10ac898a1b4d052536f941751bf341c624b"
+  },
+  {
+    "path": "9/region22_input.json",
+    "bytes": 6146,
+    "sha256": "decc63d2b550a1e900dfcb05d0a067c492733c180eef1cfc3f3ac4ef169af421"
+  },
+  {
+    "path": "9/region7_crop.png",
+    "bytes": 60633,
+    "sha256": "62c37645dda89ac7937652b9f02e70fd3836485fb45f38af74f127d8f0158b9a"
+  },
+  {
+    "path": "9/region7_input.json",
+    "bytes": 6146,
+    "sha256": "decc63d2b550a1e900dfcb05d0a067c492733c180eef1cfc3f3ac4ef169af421"
+  },
+  {
+    "path": "9/stable22_crop.png",
+    "bytes": 62481,
+    "sha256": "177d1081cb1b6409b3a0b15dae1ec10ac898a1b4d052536f941751bf341c624b"
+  },
+  {
+    "path": "9/stable22_input.json",
+    "bytes": 6146,
+    "sha256": "decc63d2b550a1e900dfcb05d0a067c492733c180eef1cfc3f3ac4ef169af421"
+  },
+  {
+    "path": "isolation.json",
+    "bytes": 142,
+    "sha256": "76bfdebb3a2089bc8b75f4107d9890e7de28683b21c5d5ef31cca5197d7bbc03"
+  },
+  {
+    "path": "manifest.json",
+    "bytes": 5131,
+    "sha256": "592eee4a10c4d1d2ee8bec98c5b638dba42f9527f53db50ab982c8910b4d0651"
+  },
+  {
+    "path": "predictions.jsonl",
+    "bytes": 344143,
+    "sha256": "e2c13c51cb24ab6272a5cfefab9274d2a7215750e57ae9886c29fed3a701efc6"
+  },
+  {
+    "path": "scores.json",
+    "bytes": 18825,
+    "sha256": "980167dc31fede3fe904a3eb1a1a8b90982f812919fabd76cc627f74d5bae930"
+  }
+]

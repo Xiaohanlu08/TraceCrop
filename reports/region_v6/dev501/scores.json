@@ -1,0 +1,4159 @@
+{
+  "scope": "previously unblinded development only; exploratory intervals are not confirmation or SOTA evidence",
+  "samples": 501,
+  "unique_images": 326,
+  "accuracy_percent": {
+    "cache_fixed": 78.86227544910179,
+    "region22": 77.24550898203593,
+    "region7": 77.7445109780439,
+    "stable22": 77.22554890219561,
+    "multiconstraint": 78.38323353293413,
+    "budget_direct": 74.91017964071857
+  },
+  "failed_methods": {
+    "cache_fixed": 0,
+    "region22": 0,
+    "region7": 0,
+    "stable22": 0,
+    "multiconstraint": 0,
+    "budget_direct": 0
+  },
+  "contrasts": {
+    "region22 minus cache_fixed": {
+      "delta_pp": -1.6167664670658684,
+      "exploratory_image_cluster_95_percent_pp": [
+        -3.2993890020366594,
+        0.15904572564612332
+      ],
+      "improved_samples": 12,
+      "degraded_samples": 24
+    },
+    "region7 minus cache_fixed": {
+      "delta_pp": -1.117764471057884,
+      "exploratory_image_cluster_95_percent_pp": [
+        -3.1,
+        0.9702970297029699
+      ],
+      "improved_samples": 21,
+      "degraded_samples": 27
+    },
+    "stable22 minus cache_fixed": {
+      "delta_pp": -1.6367265469061876,
+      "exploratory_image_cluster_95_percent_pp": [
+        -3.2399999999999998,
+        -0.03861003861003862
+      ],
+      "improved_samples": 11,
+      "degraded_samples": 21
+    },
+    "multiconstraint minus cache_fixed": {
+      "delta_pp": -0.47904191616766467,
+      "exploratory_image_cluster_95_percent_pp": [
+        -2.323232323232323,
+        1.4512922465208746
+      ],
+      "improved_samples": 21,
+      "degraded_samples": 25
+    },
+    "budget_direct minus cache_fixed": {
+      "delta_pp": -3.952095808383233,
+      "exploratory_image_cluster_95_percent_pp": [
+        -6.948818897637795,
+        -0.8488612836438922
+      ],
+      "improved_samples": 26,
+      "degraded_samples": 50
+    },
+    "multiconstraint minus region22": {
+      "delta_pp": 1.1377245508982037,
+      "exploratory_image_cluster_95_percent_pp": [
+        -0.30303030303030304,
+        2.620967741935484
+      ],
+      "improved_samples": 19,
+      "degraded_samples": 12
+    },
+    "multiconstraint minus region7": {
+      "delta_pp": 0.6387225548902196,
+      "exploratory_image_cluster_95_percent_pp": [
+        -0.48289738430583506,
+        1.8036072144288577
+      ],
+      "improved_samples": 8,
+      "degraded_samples": 4
+    },
+    "multiconstraint minus stable22": {
+      "delta_pp": 1.157684630738523,
+      "exploratory_image_cluster_95_percent_pp": [
+        -0.1972386587771204,
+        2.6104417670682727
+      ],
+      "improved_samples": 17,
+      "degraded_samples": 12
+    },
+    "multiconstraint minus budget_direct": {
+      "delta_pp": 3.4730538922155683,
+      "exploratory_image_cluster_95_percent_pp": [
+        0.5811623246492985,
+        6.437007874015747
+      ],
+      "improved_samples": 49,
+      "degraded_samples": 28
+    }
+  },
+  "predictions_sha256": "6ba625aab3867f9d2a970ed2ef4dbed6416a8186a5ee9d6560b7a65f42cfd7c2",
+  "metric": "MMF reference TextVQA soft VQA,20-token decoding",
+  "per_sample_scores": {
+    "34612": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34626": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34627": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "34660": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.0
+    },
+    "34661": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 1.0
+    },
+    "34667": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34668": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.8999999999999998
+    },
+    "34676": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "34695": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 0.0,
+      "stable22": 1.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "34696": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 1.0,
+      "stable22": 0.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "34702": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34703": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34709": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34712": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34714": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34715": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "34730": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34731": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "34741": {
+      "cache_fixed": 0.6000000000000001,
+      "region22": 0.6000000000000001,
+      "region7": 0.6000000000000001,
+      "stable22": 0.6000000000000001,
+      "multiconstraint": 0.6000000000000001,
+      "budget_direct": 0.6000000000000001
+    },
+    "34752": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34755": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34768": {
+      "cache_fixed": 0.3,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.3
+    },
+    "34785": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "34792": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 0.0,
+      "stable22": 0.9,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.9
+    },
+    "34793": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34802": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34803": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 1.0,
+      "stable22": 0.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34805": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34806": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "34816": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "34834": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34847": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34861": {
+      "cache_fixed": 0.5999999999999999,
+      "region22": 0.5999999999999999,
+      "region7": 0.5999999999999999,
+      "stable22": 0.5999999999999999,
+      "multiconstraint": 0.5999999999999999,
+      "budget_direct": 0.5999999999999999
+    },
+    "34878": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "34883": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34884": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34885": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 0.9,
+      "stable22": 0.9,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.9
+    },
+    "34951": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "34952": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34956": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34957": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34969": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34990": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "34998": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "34999": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35011": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35015": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35018": {
+      "cache_fixed": 1.0,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.0
+    },
+    "35023": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 0.9,
+      "stable22": 0.9,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.9
+    },
+    "35032": {
+      "cache_fixed": 0.5999999999999999,
+      "region22": 0.3,
+      "region7": 0.5999999999999999,
+      "stable22": 0.5999999999999999,
+      "multiconstraint": 0.5999999999999999,
+      "budget_direct": 0.5999999999999999
+    },
+    "35072": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35073": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35109": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35115": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35116": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35127": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "35128": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35133": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35134": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35145": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "35158": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35159": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35164": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35165": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35166": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35192": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35193": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35217": {
+      "cache_fixed": 0.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "35218": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35219": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35220": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35252": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 0.9,
+      "stable22": 0.9,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.8999999999999998
+    },
+    "35269": {
+      "cache_fixed": 1.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 1.0
+    },
+    "35270": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35274": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35275": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35285": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35294": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35295": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35307": {
+      "cache_fixed": 1.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35308": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35317": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35341": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35342": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "35349": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35350": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35379": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35380": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35396": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35397": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35407": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35408": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35413": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 0.0,
+      "stable22": 1.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 1.0
+    },
+    "35414": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.9,
+      "stable22": 0.0,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.0
+    },
+    "35477": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35528": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35529": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35530": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.3
+    },
+    "35545": {
+      "cache_fixed": 0.6,
+      "region22": 0.6,
+      "region7": 0.6,
+      "stable22": 0.6,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.6
+    },
+    "35548": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35549": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "35550": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35598": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35599": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 0.9,
+      "stable22": 0.9,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.9
+    },
+    "35607": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35608": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35633": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35634": {
+      "cache_fixed": 0.8999999999999998,
+      "region22": 0.8999999999999998,
+      "region7": 0.8999999999999998,
+      "stable22": 0.8999999999999998,
+      "multiconstraint": 0.8999999999999998,
+      "budget_direct": 0.8999999999999998
+    },
+    "35647": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "35668": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35721": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35722": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35759": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35762": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35803": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35804": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35805": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35808": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35815": {
+      "cache_fixed": 1.0,
+      "region22": 0.9,
+      "region7": 0.9,
+      "stable22": 0.9,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.9
+    },
+    "35816": {
+      "cache_fixed": 0.9,
+      "region22": 0.0,
+      "region7": 0.9,
+      "stable22": 0.0,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.0
+    },
+    "35836": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35844": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35845": {
+      "cache_fixed": 0.8999999999999998,
+      "region22": 0.8999999999999998,
+      "region7": 0.8999999999999998,
+      "stable22": 0.8999999999999998,
+      "multiconstraint": 0.8999999999999998,
+      "budget_direct": 0.8999999999999998
+    },
+    "35850": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35897": {
+      "cache_fixed": 1.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "35898": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "35899": {
+      "cache_fixed": 0.6,
+      "region22": 0.6,
+      "region7": 0.6,
+      "stable22": 0.6,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.6
+    },
+    "35900": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35905": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 0.3,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "35906": {
+      "cache_fixed": 0.3,
+      "region22": 1.0,
+      "region7": 0.3,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.3
+    },
+    "35943": {
+      "cache_fixed": 0.9,
+      "region22": 0.8999999999999998,
+      "region7": 0.0,
+      "stable22": 0.9,
+      "multiconstraint": 0.8999999999999998,
+      "budget_direct": 0.9
+    },
+    "36016": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36017": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36032": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36038": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36039": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "36055": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "36058": {
+      "cache_fixed": 1.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 1.0
+    },
+    "36113": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.6
+    },
+    "36131": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36132": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 1.0
+    },
+    "36134": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36135": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36142": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36150": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "36151": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 1.0
+    },
+    "36166": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36211": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36212": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "36215": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36223": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "36224": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36225": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36293": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36335": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36375": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36376": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "36377": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36378": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36408": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36417": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36418": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36428": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36429": {
+      "cache_fixed": 1.0,
+      "region22": 0.0,
+      "region7": 1.0,
+      "stable22": 0.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36435": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36436": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "36437": {
+      "cache_fixed": 0.3,
+      "region22": 0.0,
+      "region7": 0.3,
+      "stable22": 0.0,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.0
+    },
+    "36438": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "36452": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36454": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36455": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "36471": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "36472": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36483": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36484": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36487": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36490": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "36491": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36492": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36493": {
+      "cache_fixed": 1.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 1.0
+    },
+    "36494": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36495": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36499": {
+      "cache_fixed": 0.5999999999999999,
+      "region22": 0.5999999999999999,
+      "region7": 0.5999999999999999,
+      "stable22": 0.5999999999999999,
+      "multiconstraint": 0.5999999999999999,
+      "budget_direct": 0.5999999999999999
+    },
+    "36500": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36506": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36507": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36564": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36565": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36567": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "36568": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36581": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36582": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36583": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36605": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36606": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36634": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36639": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36640": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36673": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36683": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36684": {
+      "cache_fixed": 1.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 1.0
+    },
+    "36709": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36710": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36728": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36766": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36767": {
+      "cache_fixed": 0.0,
+      "region22": 0.3,
+      "region7": 0.0,
+      "stable22": 0.3,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "36803": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36809": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36810": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 0.9,
+      "stable22": 0.9,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.9
+    },
+    "36821": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "36836": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36837": {
+      "cache_fixed": 0.6,
+      "region22": 0.6,
+      "region7": 0.6,
+      "stable22": 0.6,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.6
+    },
+    "36838": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36883": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "36884": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36893": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36894": {
+      "cache_fixed": 0.6,
+      "region22": 0.6,
+      "region7": 0.3,
+      "stable22": 0.6,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "36932": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36933": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36936": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36937": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 1.0
+    },
+    "36978": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 0.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "36979": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "36980": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36995": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36996": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "36997": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37010": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.9
+    },
+    "37011": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.6
+    },
+    "37013": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37023": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "37030": {
+      "cache_fixed": 0.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37036": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37039": {
+      "cache_fixed": 0.6,
+      "region22": 0.6,
+      "region7": 0.6,
+      "stable22": 0.6,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.6
+    },
+    "37040": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37041": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37042": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37068": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37081": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37082": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37124": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37130": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "37153": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37154": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37155": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37156": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37157": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37159": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37160": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "37221": {
+      "cache_fixed": 0.6000000000000001,
+      "region22": 0.6000000000000001,
+      "region7": 0.6000000000000001,
+      "stable22": 0.6000000000000001,
+      "multiconstraint": 0.6000000000000001,
+      "budget_direct": 0.6000000000000001
+    },
+    "37224": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37225": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37245": {
+      "cache_fixed": 1.0,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.0
+    },
+    "37246": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37251": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 0.0,
+      "stable22": 1.0,
+      "multiconstraint": 0.3,
+      "budget_direct": 1.0
+    },
+    "37267": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37268": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37284": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37285": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37300": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37301": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37307": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37308": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 1.0,
+      "stable22": 0.3,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37326": {
+      "cache_fixed": 0.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37335": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37336": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37344": {
+      "cache_fixed": 0.6,
+      "region22": 0.6,
+      "region7": 0.6,
+      "stable22": 0.6,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.6
+    },
+    "37381": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "37397": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "37429": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37430": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 0.9,
+      "stable22": 0.9,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.9
+    },
+    "37440": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37441": {
+      "cache_fixed": 0.9,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.9
+    },
+    "37465": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37466": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37476": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37477": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37486": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "37487": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "37504": {
+      "cache_fixed": 0.6,
+      "region22": 0.6,
+      "region7": 0.6,
+      "stable22": 0.6,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.6
+    },
+    "37505": {
+      "cache_fixed": 1.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 1.0
+    },
+    "37511": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37512": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37560": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37561": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37564": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "37568": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "37572": {
+      "cache_fixed": 0.0,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "37573": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "37578": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37579": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37605": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37606": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37616": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37617": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37624": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37645": {
+      "cache_fixed": 0.6,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.6
+    },
+    "37646": {
+      "cache_fixed": 0.6,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.6
+    },
+    "37648": {
+      "cache_fixed": 0.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37652": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37656": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37657": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37662": {
+      "cache_fixed": 0.6,
+      "region22": 0.6,
+      "region7": 0.6,
+      "stable22": 0.6,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.6
+    },
+    "37663": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37664": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 0.9,
+      "stable22": 0.9,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.9
+    },
+    "37677": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37678": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37689": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37690": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37702": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37721": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37722": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37737": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37738": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37750": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37751": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37780": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37781": {
+      "cache_fixed": 0.6,
+      "region22": 0.6,
+      "region7": 0.6,
+      "stable22": 0.6,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.6
+    },
+    "37804": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37822": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37823": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37837": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "37838": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "37877": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37884": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37885": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 1.0,
+      "stable22": 0.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "37892": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37893": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37905": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37916": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "37917": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 0.9,
+      "stable22": 0.9,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.9
+    },
+    "37926": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37927": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37955": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "37964": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37965": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37983": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37984": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37986": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37991": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37992": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "37999": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38028": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38052": {
+      "cache_fixed": 0.3,
+      "region22": 0.6,
+      "region7": 0.6,
+      "stable22": 0.6,
+      "multiconstraint": 0.6,
+      "budget_direct": 1.0
+    },
+    "38053": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38054": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38061": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 1.0
+    },
+    "38062": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38078": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38088": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 1.0
+    },
+    "38089": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38090": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38091": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38105": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "38108": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.0
+    },
+    "38121": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "38125": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38126": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38129": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "38150": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "38164": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38165": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38176": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 0.9,
+      "stable22": 0.9,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.9
+    },
+    "38185": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38192": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38218": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38236": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38237": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "38266": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38267": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38300": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.9
+    },
+    "38326": {
+      "cache_fixed": 0.6,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "38327": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38328": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.0
+    },
+    "38329": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38334": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "38335": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 0.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "38351": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38361": {
+      "cache_fixed": 0.6,
+      "region22": 0.6,
+      "region7": 0.6,
+      "stable22": 0.6,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.6
+    },
+    "38384": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38387": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38429": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "38430": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38433": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38444": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.0,
+      "stable22": 0.3,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "38445": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38446": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38484": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "38513": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 1.0
+    },
+    "38518": {
+      "cache_fixed": 1.0,
+      "region22": 0.3,
+      "region7": 0.0,
+      "stable22": 0.3,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.3
+    },
+    "38519": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "38520": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38526": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38527": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38535": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38548": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 0.9,
+      "stable22": 0.9,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.9
+    },
+    "38549": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38553": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "38580": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38616": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38619": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.6
+    },
+    "38620": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38649": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38650": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38710": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38711": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "38717": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38718": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38722": {
+      "cache_fixed": 0.6,
+      "region22": 0.0,
+      "region7": 0.6,
+      "stable22": 0.6,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.6
+    },
+    "38723": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38737": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38738": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.0,
+      "stable22": 0.3,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.9
+    },
+    "38759": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38775": {
+      "cache_fixed": 0.6,
+      "region22": 0.6,
+      "region7": 0.6,
+      "stable22": 0.6,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.6
+    },
+    "38781": {
+      "cache_fixed": 1.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 1.0
+    },
+    "38782": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38837": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38838": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "38841": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "38842": {
+      "cache_fixed": 1.0,
+      "region22": 0.9,
+      "region7": 1.0,
+      "stable22": 0.9,
+      "multiconstraint": 0.9,
+      "budget_direct": 1.0
+    },
+    "38847": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "38859": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "38860": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38891": {
+      "cache_fixed": 0.6,
+      "region22": 0.3,
+      "region7": 0.6,
+      "stable22": 0.3,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.6
+    },
+    "38892": {
+      "cache_fixed": 0.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 1.0
+    },
+    "38905": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 1.0,
+      "stable22": 0.9,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.9
+    },
+    "38906": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "38908": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38926": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38927": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38938": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38939": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38965": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38966": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38986": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "38989": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "38990": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39001": {
+      "cache_fixed": 0.6,
+      "region22": 0.6,
+      "region7": 0.6,
+      "stable22": 0.6,
+      "multiconstraint": 0.6,
+      "budget_direct": 0.9
+    },
+    "39002": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "39020": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 1.0,
+      "stable22": 0.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39056": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "39057": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39066": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39067": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39087": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39088": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39120": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39121": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39122": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.9
+    },
+    "39128": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "39129": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "39140": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 0.0,
+      "stable22": 1.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "39168": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39169": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39179": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39209": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 0.9,
+      "stable22": 0.9,
+      "multiconstraint": 0.9,
+      "budget_direct": 0.0
+    },
+    "39218": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39237": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39255": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39272": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39273": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39304": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39311": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39312": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39313": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 0.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "39323": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39324": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39329": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39330": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.8999999999999998,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "39362": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39372": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39373": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39375": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39376": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39384": {
+      "cache_fixed": 0.9,
+      "region22": 0.9,
+      "region7": 1.0,
+      "stable22": 0.9,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39385": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39388": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "39389": {
+      "cache_fixed": 0.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 0.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "39391": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "39392": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39393": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39394": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39409": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39410": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "39418": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "39419": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39432": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "39433": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 1.0,
+      "stable22": 0.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39482": {
+      "cache_fixed": 1.0,
+      "region22": 0.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 0.0
+    },
+    "39483": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39484": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39491": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "39492": {
+      "cache_fixed": 0.3,
+      "region22": 0.3,
+      "region7": 0.3,
+      "stable22": 0.3,
+      "multiconstraint": 0.3,
+      "budget_direct": 0.3
+    },
+    "39511": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39546": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "39547": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "39551": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39552": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39578": {
+      "cache_fixed": 1.0,
+      "region22": 1.0,
+      "region7": 1.0,
+      "stable22": 1.0,
+      "multiconstraint": 1.0,
+      "budget_direct": 1.0
+    },
+    "39596": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    },
+    "39597": {
+      "cache_fixed": 0.0,
+      "region22": 0.0,
+      "region7": 0.0,
+      "stable22": 0.0,
+      "multiconstraint": 0.0,
+      "budget_direct": 0.0
+    }
+  },
+  "verified_actual_visual_budgets_and_crop_geometry": true,
+  "costs": {
+    "cache_fixed": {
+      "standalone_prefill_visual_tokens": 681.435129740519,
+      "standalone_forward_calls": 5.734530938123752,
+      "standalone_dense_attention_pairs": 513839.45908183634,
+      "accounted_seconds": 0.5648795682527943
+    },
+    "region22": {
+      "standalone_prefill_visual_tokens": 681.435129740519,
+      "standalone_forward_calls": 5.7764471057884235,
+      "standalone_dense_attention_pairs": 513870.3433133733,
+      "accounted_seconds": 0.5763738107218773,
+      "changed_crop_samples": 442
+    },
+    "region7": {
+      "standalone_prefill_visual_tokens": 681.435129740519,
+      "standalone_forward_calls": 5.7844311377245505,
+      "standalone_dense_attention_pairs": 513876.6946107784,
+      "accounted_seconds": 0.5745039312299081,
+      "changed_crop_samples": 455
+    },
+    "stable22": {
+      "standalone_prefill_visual_tokens": 681.435129740519,
+      "standalone_forward_calls": 5.7764471057884235,
+      "standalone_dense_attention_pairs": 513869.8902195609,
+      "accounted_seconds": 0.5691994010190109,
+      "changed_crop_samples": 438
+    },
+    "multiconstraint": {
+      "standalone_prefill_visual_tokens": 681.435129740519,
+      "standalone_forward_calls": 5.770459081836328,
+      "standalone_dense_attention_pairs": 513866.49500998005,
+      "accounted_seconds": 0.575401475790613,
+      "changed_crop_samples": 459
+    },
+    "budget_direct": {
+      "standalone_prefill_visual_tokens": 686.9860279441118,
+      "standalone_forward_calls": 3.8582834331337326,
+      "standalone_dense_attention_pairs": 530415.8463073852,
+      "accounted_seconds": 0.3409542126242748
+    }
+  }
+}

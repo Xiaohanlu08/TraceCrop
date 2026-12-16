@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "cohort": "dev81",
+  "samples": 81,
+  "same_source_image_bytes_as_prior_development": true,
+  "full3N_answers_and_actual_visual_tokens_match_prior_v5": true,
+  "v4_answer_bbox_tokens_and_attention_exact_parity": true,
+  "question_general_layer_grids_finite": true,
+  "crop_bounds_verified": true,
+  "shard_manifest_identities_match": true,
+  "retained_method_failures": []
+}

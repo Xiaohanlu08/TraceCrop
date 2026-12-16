@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "archive_check": {
+    "status": "passed",
+    "files": 8156,
+    "roots": [
+      "region_v6_dev501",
+      "region_v6_dev81"
+    ],
+    "archive_sha256": "70c3092354be1334bb00e37a0011915f0d9f7d8c26a28a5c5f20a7ff0f58eeaf"
+  },
+  "local_regrading_matches_within_absolute_1e_12": {
+    "dev81": true,
+    "dev501": true
+  },
+  "floating_roundoff": {
+    "nonidentical_numeric_fields": 36,
+    "maximum_absolute_difference": 1.942890293094024e-16,
+    "note": "Reference evaluator uses Python sum; Python3.10 server and newer local runtime can differ at floating rounding precision. No scores are rounded or rewritten."
+  },
+  "predictions_sha256": {
+    "dev81": "e2c13c51cb24ab6272a5cfefab9274d2a7215750e57ae9886c29fed3a701efc6",
+    "dev501": "6ba625aab3867f9d2a970ed2ef4dbed6416a8186a5ee9d6560b7a65f42cfd7c2"
+  },
+  "total_development_records": 582,
+  "designated_method_predictions": 3492,
+  "scope": "development only; no new holdout confirmation; no promotion or novelty claim"
+}

@@ -1,0 +1,11 @@
+{
+  "phase":"development-only-region-constraints-v6",
+  "layers":[17,21,22,24,28,31,34],
+  "max_new_tokens":20,
+  "methods":["cache_fixed","region22","region7","stable22","multiconstraint","budget_direct"],
+  "jitter":"center and four axial offsets of half a visual grid cell; shifted boxes remain feasible",
+  "fusion":"median per-layer candidate midranks; equal relevance/stability mean",
+  "regularizer":1e-8,
+  "constraints":"question-vs-general integrated mass lift; regional cross-layer rank agreement; finite spatial jitter robustness; hard V4 geometry and3N visual budget",
+  "scope":"Heuristic hypothesis, not a physical law, novelty claim or confirmed improvement. No edge gate after its failed cross-domain test."
+}
