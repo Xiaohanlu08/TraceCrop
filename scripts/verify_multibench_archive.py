@@ -8,6 +8,7 @@ import tarfile
 parser=argparse.ArgumentParser()
 parser.add_argument("archive")
 parser.add_argument("reports")
+parser.add_argument("--prefix",default="multibench_v1_")
 args=parser.parse_args()
 reports=Path(args.reports)
 expected={}
@@ -15,7 +16,7 @@ for folder in reports.iterdir():
     inventory=folder/"artifact_index.json"
     if not inventory.exists():
         continue
-    name="multibench_v1_"+folder.name+("_sharded" if folder.name=="hrbench4k" else "")
+    name=args.prefix+folder.name+("_sharded" if folder.name=="hrbench4k" else "")
     for entry in json.loads(inventory.read_text()):
         expected[name+"/"+entry["path"]]=entry
 seen=set()
