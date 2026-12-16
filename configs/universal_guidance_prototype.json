@@ -1,0 +1,17 @@
+{
+  "status": "CPU operator prototype; no decoder integration or VLM accuracy result",
+  "training": "No learned parameters; original frozen model",
+  "task_routing": false,
+  "global_cap": 256,
+  "stages": ["soft_nuisance_attenuation", "question_token_guidance", "restarted_visual_graph_propagation"],
+  "suppression": 0.4,
+  "text_mix": 0.5,
+  "restart": 0.5,
+  "neighbors": 8,
+  "temperature": 0.2,
+  "spatial_scale": 0.3,
+  "bias_clip": 2.0,
+  "parameters_note": "Engineering defaults only; not selected against accuracy or claimed optimal",
+  "ablation": ["original", "A", "B", "C", "AB", "AC", "BC", "ABC"],
+  "integration_required": "Apply bounded guidance to actual decoder attention before attention@V; preserve masks, positions, caches and selected-layer policy. Source versions must be frozen before evaluation."
+}

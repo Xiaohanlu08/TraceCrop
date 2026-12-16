@@ -8,6 +8,8 @@ Traceable Visual Evidence Cropping：可追溯视觉证据裁剪与 Training-Fre
 
 阅读 [复现记录](REPRODUCTION.md)、[审计报告](AUDIT_REPORT.md)、[远程资源流程](docs/REMOTE_COMPUTE.md)、[迭代记录](CHANGELOG.md)。
 
+当前主线 [通用三阶段视觉引导](reports/UNIVERSAL_THREE_STAGE_DESIGN.md)：按用户新要求，统一采用软背景/干扰抑制→问题文字增强→固定视觉图传播，不按题型切换推理规则。CPU算子原型和配置已实现，48项测试通过；尚未接入真实decoder，尚无新VLM效果结果。第三模块无可学习参数，保留training-free约束。下文按任务分别处理的建议为此前讨论历史，不是当前主线。
+
 最新 [三agent交叉评审与强方法比较](reports/MULTI_AGENT_RESEARCH_REVIEW.md)：独立审阅理论、原文强方法及本项目失败后，再交叉反驳。优先级改为证据候选覆盖与布局保真，先复现HiDe/组织强对照并做定位×组织消融；假设引导探索居次，复杂critic暂缓。1001题事后诊断776题答案一致、171题候选全零，不能靠固定库重排修复；没有新的GPU成绩或创新成立声明。
 
 新增 [理论驱动的研究分析](reports/THEORY_DRIVEN_RESEARCH.md)：从贝叶斯决策、信息交互、匹配干预与鲁棒风险四个角度推导方法改动；核查FOVEA、Eyegent等直接先例，明确适用假设。可执行反例验证贪心选区、熵下降与局部反事实的局限；尚未实现新的VLM方法或取得新的准确率结果。
