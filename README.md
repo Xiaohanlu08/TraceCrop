@@ -8,7 +8,9 @@ Traceable Visual Evidence Cropping：可追溯视觉证据裁剪与 Training-Fre
 
 阅读 [复现记录](REPRODUCTION.md)、[审计报告](AUDIT_REPORT.md)、[远程资源流程](docs/REMOTE_COMPUTE.md)、[迭代记录](CHANGELOG.md)。
 
-当前主线 [通用三阶段视觉引导](reports/UNIVERSAL_THREE_STAGE_DESIGN.md)：按用户新要求，统一采用软背景/干扰抑制→问题文字增强→固定视觉图传播，不按题型切换推理规则。CPU算子原型和配置已实现，48项测试通过；尚未接入真实decoder，尚无新VLM效果结果。第三模块无可学习参数，保留training-free约束。下文按任务分别处理的建议为此前讨论历史，不是当前主线。
+最新 [真实接入与两轮开发消融](reports/UNIVERSAL_IMPLEMENTATION_RESULTS.md)：已接入Qwen真实attention@V前，完成81+501题的八组组件与五组多层/视觉质量对照。第一版完整ABC74.57与原始持平；第二版完整74.81对原始74.57，探索区间包含零，未超过简单质量增强或只扩层。两版完整审计通过；尚未建立稳定收益，不宣传有效创新或SOTA。
+
+当前主线 [通用三阶段视觉引导](reports/UNIVERSAL_THREE_STAGE_DESIGN.md)：按用户新要求，统一采用软背景/干扰抑制→问题文字增强→固定视觉图传播，不按题型切换推理规则。CPU原型已进一步接入真实decoder并完成开发消融，详见上文最新报告。第三模块无可学习参数，保留training-free约束。下文按任务分别处理的建议为此前讨论历史，不是当前主线。
 
 最新 [三agent交叉评审与强方法比较](reports/MULTI_AGENT_RESEARCH_REVIEW.md)：独立审阅理论、原文强方法及本项目失败后，再交叉反驳。优先级改为证据候选覆盖与布局保真，先复现HiDe/组织强对照并做定位×组织消融；假设引导探索居次，复杂critic暂缓。1001题事后诊断776题答案一致、171题候选全零，不能靠固定库重排修复；没有新的GPU成绩或创新成立声明。
 

@@ -1,0 +1,28 @@
+{
+  "phase": "Previously unblinded development; no independent confirmation",
+  "files": {
+    "scripts/research_universal_v2.py": "bb8f6937f4df03f35fc89b61ff74507f0b46c346d95e93d82b0977b617c3f63b",
+    "tracecrop/universal_guidance.py": "70253a657cbdade205580bf1c81663ca49a2814db224d11f636e96028c128950",
+    "tracecrop/decoder_guidance.py": "9d293549a60aeefb126cdca1eb59a6e9f48ebc1cfda3c5d056f208605cba8c91",
+    "tracecrop/decoder_guidance_v2.py": "dee69a1cd1c2104d2b87a63ef4e163206ec7e1fa312e7fc68381a9030381875a"
+  },
+  "config_sha256": "f3280c88ae2dac8beb147823e1bb5923b0c0e2f50be96f389fb67c7d98a29e1c",
+  "methods": [
+    "original",
+    "mass_only",
+    "ABC_v1_single",
+    "ABC_multilayer_nomass",
+    "ABC_mass_multilayer"
+  ],
+  "all_methods_run_regardless_of_dev81_ranking": true,
+  "gpu_policy": "Any idle GPU with >=20000MiB free, utilization<=10%; do not terminate other processes",
+  "questions_sha256": {
+    "dev501_part0": "d4c088686e53fb07487f670e2838dbcc50dcc4737abbd0a8666aac9367fe735a",
+    "dev501_part1": "d5377360640199fceddd2849dc1bef8e67b453e62f5b322da3cb623b1f313da9",
+    "dev501_part2": "900a893a32e7a06e172890b53eaa4c6e78d63968e16217c36710cf5692f13323",
+    "dev501_part3": "940987d4b2b6202898d754743d516065392e54519e97ed356b9849bc12d7d8a7",
+    "dev81": "ceb12faa5e55d584da460df010dd9cd1f9717f1a25f841fece96145ca4bf39ed"
+  },
+  "labels_never_enter_inference": true,
+  "stopping_rule": "Complete dev81 then all dev501 fragments before grading; no ranking-based stop"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "samples": 81,
+  "frozen_sources_and_configuration": true,
+  "original_and_v1_single_answers_and_tokens_exact": true,
+  "original_inputs_boxes_maps_grids_budget_exact": true,
+  "all_ABC_bias_vectors_reconstructed": true,
+  "normal_global_pixels_runtime_asserted_equal": true,
+  "label_denial_processes_checked": 1,
+  "actual_modified_attention_entries": 183092572,
+  "mass_increase_observations": 266560,
+  "largest_total_mass_roundoff": 0.004463672637939453,
+  "BF16_mass_tolerance": 0.01,
+  "mass_policies_nonvisual_semantics": "Final nonvisual probabilities share a common scale; NOT unchanged probabilities.",
+  "causal_zero_checks": "Assertions inside frozen controller; original forbidden zeros preserved",
+  "predictions_sha256": "5cfe14e8904f297a3658a797a5a94d9f9a940595a86a56fd3af02fa9cbdefdf2",
+  "reference_sha256": "9b6026ded92c6da191d9c04ecdfd50b5211dc11bba13e7d6c2ea5cdda3919caa",
+  "scope": "Engineering/source/runtime audit only, no accuracy or causal guarantee"
+}
