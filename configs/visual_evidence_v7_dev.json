@@ -1,0 +1,14 @@
+{
+  "phase":"fixed-global-resolution-development-visual-evidence-v7",
+  "global_cap":256,
+  "max_new_tokens":20,
+  "methods":["vicrop","query_crop","paired_crop","duplicate_pair","random_select","confidence_select","entropy_select","consensus_only","evidence_gap","single_null_margin","robust_single","robust_evidence","corroborated_evidence"],
+  "top_heads":8,
+  "pair_max_iou":0.5,
+  "numerical_tolerance":1e-6,
+  "nulls":["blur","shuffle"],
+  "global_rule":"All global image tensors must exactly match native256; no V4 resolution increase.",
+  "reader_budget":"Alternative single crop matches original box geometry; pair shares no more than original actual crop tokens.",
+  "scoring":"Own generated tokens including EOS; mean raw teacher-forced log probability; no gold answers.",
+  "scope":"Proposal port plus comparative dual-null gate and complementary view. Hypothesis only, not established novelty; matched-probe selection controls and costs required."
+}

@@ -1,0 +1,16 @@
+{
+  "phase":"frozen-image-disjoint-native-evidence-confirmation",
+  "selected_candidates":["shared_mean","plausible_adaptive"],
+  "selection_reason":"Both have positive development gains over original and point estimates slightly above the strongest self-confidence control; their incremental contribution remains uncertain.",
+  "primary_contrasts":[["shared_mean","vicrop"],["plausible_adaptive","vicrop"],["shared_mean","confidence_select"],["plausible_adaptive","confidence_select"],["plausible_adaptive","shared_mean"]],
+  "family_size":5,
+  "bootstrap_resamples":5000,
+  "seed":20261224,
+  "global_cap":256,
+  "max_new_tokens":20,
+  "policy_change_after_freeze":false,
+  "reader_visual_budget":"same native global pixels; no more than original final crop tokens",
+  "minimum_questions":1000,
+  "exclusion":"all recorded prior image IDs/contents plus inspected original cache and previous frozen validation selections",
+  "inference":"unchanged V7 own-answer bank, followed by unchanged V8 isolated replay; labels and official annotations denied"
+}

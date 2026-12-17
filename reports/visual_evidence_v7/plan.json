@@ -1,0 +1,50 @@
+{
+  "phase": "previously unblinded development, not independent confirmation",
+  "global_cap": 256,
+  "config_sha256": "c31b424bf318f9fe18c4d86e102e98198085c8ced95b848c15459ccfccbb379e",
+  "runner_sha256": "e543b1b67745416bb474f2e091594fd6824b21fd12687f8913a7b2da37b68ed1",
+  "module_sha256": {
+    "tracecrop/visual_evidence.py": "4eff0d15d198f28eebcb48159f6ba9bafae3a1a76fddbe8db3faa553f34e75a7",
+    "tracecrop/attention.py": "9ee5983d81ae415f31808a50083ee55c294fe72790eedd9d2382de8aea352603"
+  },
+  "jobs": [
+    {
+      "name": "dev81",
+      "questions_sha256": "ceb12faa5e55d584da460df010dd9cd1f9717f1a25f841fece96145ca4bf39ed",
+      "samples": 81
+    },
+    {
+      "name": "dev501_shard0",
+      "questions_sha256": "d4c088686e53fb07487f670e2838dbcc50dcc4737abbd0a8666aac9367fe735a",
+      "samples": 125
+    },
+    {
+      "name": "dev501_shard1",
+      "questions_sha256": "d5377360640199fceddd2849dc1bef8e67b453e62f5b322da3cb623b1f313da9",
+      "samples": 125
+    },
+    {
+      "name": "dev501_shard2",
+      "questions_sha256": "900a893a32e7a06e172890b53eaa4c6e78d63968e16217c36710cf5692f13323",
+      "samples": 125
+    },
+    {
+      "name": "dev501_shard3",
+      "questions_sha256": "940987d4b2b6202898d754743d516065392e54519e97ed356b9849bc12d7d8a7",
+      "samples": 126
+    }
+  ],
+  "all_locked_methods_run_on_both_cohorts_regardless_of_dev81_ranking": true,
+  "gpu_pool": [
+    1,
+    3,
+    4,
+    5,
+    7
+  ],
+  "gpu6_excluded": true,
+  "min_free_mib": 18000,
+  "max_util_before_start": 15,
+  "extra_probe_compute_explicitly_accounted": true,
+  "labels_never_enter_inference": true
+}

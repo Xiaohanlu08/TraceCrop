@@ -1,0 +1,103 @@
+{
+  "phase": "frozen image-disjoint confirmation",
+  "samples": 1001,
+  "unique_images": 625,
+  "metric": "MMF standard TextVQA soft VQA;20-token greedy outputs",
+  "accuracy_percent": {
+    "vicrop": 73.22677322677322,
+    "query_crop": 72.99700299700301,
+    "paired_crop": 72.44755244755244,
+    "duplicate_pair": 71.7982017982018,
+    "random_select": 73.33666333666334,
+    "confidence_select": 74.64535464535464,
+    "entropy_select": 73.52647352647352,
+    "consensus_only": 73.72627372627373,
+    "evidence_gap": 73.11688311688312,
+    "single_null_margin": 72.59740259740259,
+    "robust_single": 74.1958041958042,
+    "robust_evidence": 73.61638361638362,
+    "corroborated_evidence": 74.005994005994,
+    "shared_mean": 74.11588411588411,
+    "shared_median": 73.76623376623377,
+    "shared_contrast": 73.82617382617383,
+    "shared_adaptive": 73.67632367632368,
+    "plausible_adaptive": 73.8961038961039,
+    "cross_critic": 73.8961038961039,
+    "cross_critic_adaptive": 73.77622377622377,
+    "joint_critic": 73.58641358641358
+  },
+  "primary_contrasts": {
+    "shared_mean minus vicrop": {
+      "delta_pp": 0.889110889110889,
+      "descriptive_95_percent_pp": [
+        -0.5677290836653359,
+        2.333664349553144
+      ],
+      "familywise_individual_99_percent_pp": [
+        -0.9860557768924139,
+        2.7363184079602143
+      ],
+      "improved_samples": 42,
+      "degraded_samples": 28
+    },
+    "plausible_adaptive minus vicrop": {
+      "delta_pp": 0.6693306693306692,
+      "descriptive_95_percent_pp": [
+        -0.5811623246492981,
+        1.9230769230769273
+      ],
+      "familywise_individual_99_percent_pp": [
+        -0.9494949494949556,
+        2.2677322677322587
+      ],
+      "improved_samples": 31,
+      "degraded_samples": 23
+    },
+    "shared_mean minus confidence_select": {
+      "delta_pp": -0.5294705294705294,
+      "descriptive_95_percent_pp": [
+        -1.4062499999999978,
+        0.33299697275479545
+      ],
+      "familywise_individual_99_percent_pp": [
+        -1.6888433981576356,
+        0.6606606606606613
+      ],
+      "improved_samples": 14,
+      "degraded_samples": 19
+    },
+    "plausible_adaptive minus confidence_select": {
+      "delta_pp": -0.7492507492507493,
+      "descriptive_95_percent_pp": [
+        -1.6374871266735203,
+        0.14955134596211783
+      ],
+      "familywise_individual_99_percent_pp": [
+        -1.8951612903226,
+        0.41247484909456844
+      ],
+      "improved_samples": 12,
+      "degraded_samples": 23
+    },
+    "plausible_adaptive minus shared_mean": {
+      "delta_pp": -0.21978021978021978,
+      "descriptive_95_percent_pp": [
+        -0.8603238866396801,
+        0.41297935103243866
+      ],
+      "familywise_individual_99_percent_pp": [
+        -1.0499999999999954,
+        0.649350649350644
+      ],
+      "improved_samples": 5,
+      "degraded_samples": 11
+    }
+  },
+  "family_size": 5,
+  "individual_interval_level_percent": 99,
+  "bootstrap_resamples": 5000,
+  "seed": 20261224,
+  "predictions_sha256": "cc9130920ce65ef7cd0fb720573c3764f260e9a67514bba979ae80986a689d66",
+  "protocol_sha256": "636caddb8abbf3626415b61cafbf6b4864105b80340f873dbdb08f1d02edb4d5",
+  "scope": "independent of project development images; no assertion about model pretraining or unreproduced paper baselines"
+}

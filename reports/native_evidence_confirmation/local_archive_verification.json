@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "verification": "Local tar members, byte counts and SHA256 match every exported artifact index; archive SHA256 matches server export",
+  "files": 21554,
+  "archives": [
+    {
+      "name": "raw_v7.tar.gz",
+      "files": 7858,
+      "sha256": "3b85fd20cdeb4cda76fafcd491c2fe143771d8961ee6a5e5fe2a1034b4a79df2",
+      "bytes": 635471794
+    },
+    {
+      "name": "raw_v8.tar.gz",
+      "files": 8,
+      "sha256": "874fcf8eddbebf484c720a5f34ef1ac57f3d4202f1aec5d9504b9e0916194c54",
+      "bytes": 653408
+    },
+    {
+      "name": "raw_confirm.tar.gz",
+      "files": 13688,
+      "sha256": "2e1306a03b1db6b8b5d40eb102904dbed8b3749e822d632347a3dd6e6236b886",
+      "bytes": 1103845170
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "samples": 81,
+  "original_answers_boxes_attention_exact_parity": true,
+  "original_input_ids_grids_budget_exact_parity": true,
+  "normal_global_pixels_runtime_asserted_equal": true,
+  "nonvisual_and_unmodified_rows_exact": true,
+  "actual_modified_attention_entries": 71809170,
+  "largest_total_attention_mass_roundoff": 0.0026702880859375,
+  "BF16_mass_tolerance": 0.01,
+  "source_freeze_checked": true,
+  "label_denial_processes_checked": 1,
+  "upstream_forward_sha256": "31b6cb1d2a2a732154db48e4aed6683cd1128553e7b61b4a598b5b844e7f2f5b",
+  "all_seven_bias_vectors_reconstructed_from_frozen_probe_inputs": true,
+  "predictions_sha256": "9b6026ded92c6da191d9c04ecdfd50b5211dc11bba13e7d6c2ea5cdda3919caa",
+  "reference_sha256": "e05fed110b81f216c6e7a0f80b46ad3ba36b06b2ed3eed9a696d1b35b1368314",
+  "scope": "Engineering invariants and original reproduction only; no accuracy or causal guarantee"
+}

@@ -1,0 +1,76 @@
+{
+  "scope": "Posthoc diagnosis of previously unblinded 1001 questions; labels enter only through stored evaluation scores. No new confirmation, tuning or inference.",
+  "source_files": {
+    "predictions.jsonl": {
+      "sha256": "cc9130920ce65ef7cd0fb720573c3764f260e9a67514bba979ae80986a689d66",
+      "LF_normalized_sha256": "cc9130920ce65ef7cd0fb720573c3764f260e9a67514bba979ae80986a689d66"
+    },
+    "scores.json": {
+      "sha256": "a67f31888a35cdf527509fba8e427be99695140d9f143498acfcf9b54b6e92ef",
+      "LF_normalized_sha256": "a67f31888a35cdf527509fba8e427be99695140d9f143498acfcf9b54b6e92ef"
+    }
+  },
+  "groups": {
+    "all": {
+      "samples": 1001,
+      "accuracy_percent": {
+        "vicrop": 73.22677322677322,
+        "query_crop": 72.99700299700301,
+        "paired_crop": 72.44755244755244,
+        "confidence_select": 74.64535464535464,
+        "shared_mean": 74.11588411588411,
+        "plausible_adaptive": 73.8961038961039
+      },
+      "posthoc_candidate_oracle_percent": 77.92207792207793
+    },
+    "identical_answers": {
+      "samples": 776,
+      "accuracy_percent": {
+        "vicrop": 80.05154639175258,
+        "query_crop": 80.05154639175258,
+        "paired_crop": 80.05154639175258,
+        "confidence_select": 80.05154639175258,
+        "shared_mean": 80.05154639175258,
+        "plausible_adaptive": 80.05154639175258
+      },
+      "posthoc_candidate_oracle_percent": 80.05154639175258
+    },
+    "different_answers": {
+      "samples": 225,
+      "accuracy_percent": {
+        "vicrop": 49.68888888888889,
+        "query_crop": 48.666666666666664,
+        "paired_crop": 46.22222222222222,
+        "confidence_select": 56.00000000000001,
+        "shared_mean": 53.64444444444444,
+        "plausible_adaptive": 52.666666666666664
+      },
+      "posthoc_candidate_oracle_percent": 70.57777777777777
+    },
+    "pair_enabled": {
+      "samples": 530,
+      "accuracy_percent": {
+        "vicrop": 72.0377358490566,
+        "query_crop": 70.94339622641509,
+        "paired_crop": 70.56603773584905,
+        "confidence_select": 73.69811320754717,
+        "shared_mean": 72.83018867924528,
+        "plausible_adaptive": 72.45283018867924
+      },
+      "posthoc_candidate_oracle_percent": 78.41509433962264
+    }
+  },
+  "all_three_candidates_zero_samples": 171,
+  "fixed_bank_max_remaining_over_confidence_pp": 3.2767232767232883,
+  "pair_diagnostics": {
+    "better_than_both_single_views": 10,
+    "worse_than_both_single_views": 15,
+    "mean_original_local_tokens": 72.78867924528302,
+    "mean_pair_local_tokens_combined": 69.68301886792453
+  },
+  "interpretation_limits": [
+    "Oracle is not deployable or a promised improvement.",
+    "Candidate agreement and all-zero scores do not identify localization versus recognition or reasoning failure.",
+    "Pair outcome comparisons are descriptive and do not identify causal synergy or the reason for degradation."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "files": 5828,
+  "archive_sha256": "41602e8a4d72ab83326caf1301c3753e72498cf7eb719d934b5d287a9d33bbbf",
+  "server_sha256_matched": true,
+  "archive_path": ".local/raw_v1.tar.gz",
+  "all_members_bytes_and_sha256_match_exported_indexes": true
+}

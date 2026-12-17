@@ -1,0 +1,36 @@
+{
+  "status": "Frozen v2 development policy after v1; no independent confirmation",
+  "training": "No learned parameters; original frozen model",
+  "task_routing": false,
+  "global_cap": 256,
+  "stages": [
+    "soft_nuisance_attenuation",
+    "question_token_guidance",
+    "restarted_visual_graph_propagation"
+  ],
+  "suppression": 0.4,
+  "text_mix": 0.5,
+  "restart": 0.5,
+  "neighbors": 8,
+  "temperature": 0.2,
+  "spatial_scale": 0.3,
+  "bias_clip": 2.0,
+  "parameters_note": "Engineering defaults only; not selected against accuracy or claimed optimal",
+  "integration_required": "Apply bounded guidance to actual decoder attention before attention@V; preserve masks, positions, caches and selected-layer policy. Source versions must be frozen before evaluation.",
+  "layer": 22,
+  "layers": [
+    22,
+    23,
+    24,
+    25
+  ],
+  "mass_bias": 0.5,
+  "methods": [
+    "original",
+    "mass_only",
+    "ABC_v1_single",
+    "ABC_multilayer_nomass",
+    "ABC_mass_multilayer"
+  ],
+  "note": "One ABC prior from frozen layer22 shared across four fixed layers; mass bias0.5 multiplies visual odds by exp(0.5). No accuracy-based layer choice."
+}

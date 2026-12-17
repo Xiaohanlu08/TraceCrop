@@ -1,0 +1,22 @@
+[
+  {
+    "path": "isolation.json",
+    "bytes": 142,
+    "sha256": "76bfdebb3a2089bc8b75f4107d9890e7de28683b21c5d5ef31cca5197d7bbc03"
+  },
+  {
+    "path": "manifest.json",
+    "bytes": 15811,
+    "sha256": "aaa1c164c5aca13c29880a3112b00e12ada7957009e493a52ad72d9694375635"
+  },
+  {
+    "path": "predictions.jsonl",
+    "bytes": 3425903,
+    "sha256": "ef82f80f79988c9c0ad59036d24e13f33b0148a79358976e874aa27d50fde79d"
+  },
+  {
+    "path": "scores.json",
+    "bytes": 344031,
+    "sha256": "846f513c0cc6a96a0dc6aa50232fef1c4e7af4a1501767c183787d55cbffa9f5"
+  }
+]
